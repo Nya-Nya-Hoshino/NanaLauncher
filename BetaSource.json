@@ -1,0 +1,15 @@
+{
+  "sourceCommit": "1f9e009bb0bd1e3134a608728b40019f5f5742fa",
+  "communityTree": "https://api.github.com/repos/kazewwk/FufuLauncher/git/trees/b6927fa363895923b87f68eb9e01c14e4171c10b",
+  "nativeProjects": [
+    "FufuLauncher.UnlockerIsland/FufuLauncher.UnlockerIsland/FufuLauncher.UnlockerIsland.vcxproj",
+    "FufuLauncher.UnlockerIsland/Launcher/Launcher.vcxproj",
+    "FufuLauncher.UnlockerIsland/Launcher_2/Launcher_2.vcxproj"
+  ],
+  "pluginSubmodules": [],
+  "bundledPluginFiles": [
+    "Plugins/FuFuPlugin/config.ini"
+  ],
+  "nativeBuildVerified": false,
+  "gameVerified": false
+}
