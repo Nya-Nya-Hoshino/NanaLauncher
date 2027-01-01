@@ -39,7 +39,7 @@ dotnet test FufuLauncher.PluginTests/FufuLauncher.PluginTests.csproj -c Release 
 | announcement.json | 可选。Info 为本仓库 Release 下的公告 HTML 地址，留空无公告。 |
 | CutsceneNames.json | 可选。没有本地缓存时，过场动画名称更新使用该目录。 |
 
-Beta 5 起，便携包内置 7.3 主插件 `Plugins/FuFuPlugin/FufuLauncher.UnlockerIsland.dll` 和带 `File`/`GameVersion` 的配置。主插件哈希与证据记录在 `Assets/Plugins/hooks-7.3.0.json`。发布附件仍可额外提供 FuFuPlugin.zip 与 .sha256 供迁移/更新使用；只有实际完成兼容性验证的包才适合发布，校验文件第一列是 64 位十六进制摘要。
+Beta 5 起，便携包内置 7.3 主插件 `Plugins/FuFuPlugin/FufuLauncher.UnlockerIsland.dll` 和带 `File`/`GameVersion` 的配置。主插件哈希与证据记录在 `Assets/Plugins/hooks-7.3.0.json`。发布脚本同时上传 `FuFuPlugin.zip` 与 `.sha256`，供应用内主插件下载/更新使用；只有实际完成兼容性验证的包才适合发布，校验文件第一列是 64 位十六进制摘要。
 
 Beta 版本检测只从配置的仓库读取版本号，更新按钮打开 GitHub Releases。独立旧版升级器未参加打包。LICENSE 和 BetaSource.json 保留上游项目出处。分支的使用说明见 BETA.md。
 

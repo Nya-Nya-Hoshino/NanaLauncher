@@ -38,6 +38,14 @@ Copy-Item "$dist/Update.json" -Destination $assets
 Copy-Item "$PSScriptRoot/ReleaseFiles/*" -Destination $assets
 Copy-Item "$source/Plugins/FuFuPlugin/config.ini" -Destination "$assets/config.ini"
 (Get-Content "$assets/config.ini" -Raw).Replace('@LauncherVersion@', $version).TrimEnd() | Set-Content "$assets/config.ini" -Encoding utf8NoBOM
+$pluginArchive = Join-Path $assets 'FuFuPlugin.zip'
+$pluginSource = Join-Path $source 'Plugins/FuFuPlugin'
+if (!(Test-Path $pluginArchive)) {
+    [IO.Compression.ZipFile]::CreateFromDirectory($pluginSource, $pluginArchive,
+        [IO.Compression.CompressionLevel]::Optimal, $true)
+}
+(Get-FileHash -Algorithm SHA256 $pluginArchive).Hash.ToLowerInvariant() + '  ' + (Split-Path $pluginArchive -Leaf) |
+    Set-Content -Encoding ascii "$pluginArchive.sha256"
 $archive = Join-Path $assets "NanaLauncher-$version-win-x64.zip"
 [IO.Compression.ZipFile]::CreateFromDirectory($dist,$archive,[IO.Compression.CompressionLevel]::Optimal,$true)
 (Get-FileHash -Algorithm SHA256 $archive).Hash.ToLowerInvariant() + '  ' + (Split-Path $archive -Leaf) |
