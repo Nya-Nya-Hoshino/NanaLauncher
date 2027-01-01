@@ -37,14 +37,8 @@ namespace FufuLauncher.Services
             try
             {
                 var appThemeColorObj = await _localSettingsService.ReadSettingAsync("AppThemeColor");
-                if (appThemeColorObj != null)
-                {
-                    string appThemeColor = appThemeColorObj.ToString();
-                    if (!string.IsNullOrEmpty(appThemeColor))
-                    {
-                        ThemeHelper.ApplyThemeColor(appThemeColor);
-                    }
-                }
+                var saved = appThemeColorObj?.ToString();
+                ThemeHelper.ApplyThemeColor(string.IsNullOrWhiteSpace(saved) ? ThemeHelper.NahidaAccent : saved);
             }
             catch
             {

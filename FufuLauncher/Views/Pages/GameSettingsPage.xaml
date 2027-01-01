@@ -13,7 +13,7 @@
         <ResourceDictionary>
             <ResourceDictionary.ThemeDictionaries>
                 <ResourceDictionary x:Key="Light">
-                    <AcrylicBrush x:Key="SafeGlassBrush" FallbackColor="#E5FFFFFF" TintColor="#FFFFFF"
+                    <AcrylicBrush x:Key="SafeGlassBrush" FallbackColor="#EDF5FCEB" TintColor="#F5FCEB"
                                   TintOpacity="0.6" />
                     <SolidColorBrush x:Key="SafeCardBrush" Color="#0A000000" />
                     <SolidColorBrush x:Key="SafeBorderBrush" Color="#1A000000" />
@@ -25,8 +25,8 @@
                 <ResourceDictionary x:Key="Default">
                     <AcrylicBrush
                         x:Key="SafeGlassBrush"
-                        FallbackColor="#CC000000"
-                        TintColor="#000000"
+                        FallbackColor="#DF102D24"
+                        TintColor="#102D24"
                         TintOpacity="0.15" />
                     <SolidColorBrush x:Key="SafeCardBrush" Color="#14FFFFFF" />
                     <SolidColorBrush x:Key="SafeBorderBrush" Color="#20FFFFFF" />
@@ -238,7 +238,7 @@
                 <StackPanel Spacing="18" HorizontalAlignment="Stretch">
                     <Grid Margin="0,0,0,6" Translation="0,0,32">
                         <StackPanel Orientation="Horizontal" Spacing="16" VerticalAlignment="Center">
-                            <Image Source="/Assets/WindowIcon.ico" Width="36" Height="36" />
+                            <Image Source="/Assets/icon.png" Width="36" Height="36" />
                             <StackPanel VerticalAlignment="Center">
                                 <TextBlock Text="{helpers:Loc Key=PageTitle_GameSettings}" FontSize="32"
                                            FontWeight="SemiBold"

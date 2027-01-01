@@ -222,6 +222,14 @@ public sealed partial class MainWindow
                 }
             }
 
+            if (await LocalSettingsService.UseNahidaWallpaperAsync(_localSettingsService))
+            {
+                var wallpaper = await _backgroundRenderer.GetFallbackBackgroundAsync();
+                if (wallpaper != null && version == _backgroundLoadVersion && !_isExit)
+                    await ApplyGlobalBackgroundAsync(new BackgroundRenderResult { ImageSource = wallpaper.ImageSource }, version);
+                return;
+            }
+
             var preferVideoObj = await _localSettingsService.ReadSettingAsync("PreferVideoBackground");
             var preferVideo = preferVideoObj != null && Convert.ToBoolean(preferVideoObj) &&
                               _devBuildDetectionService.IsDevBuild;

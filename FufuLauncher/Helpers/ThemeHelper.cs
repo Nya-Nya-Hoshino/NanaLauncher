@@ -13,6 +13,9 @@ namespace FufuLauncher.Helpers
 {
     public static class ThemeHelper
     {
+        public const string NahidaAccent = "#287555";
+        public static Color NahidaColor => ParseColor(NahidaAccent);
+
         public static void ApplyThemeColor(string hexColor)
         {
             try

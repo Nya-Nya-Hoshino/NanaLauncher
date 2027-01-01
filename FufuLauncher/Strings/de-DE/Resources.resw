@@ -329,7 +329,7 @@ Wenn du fortfährst, wird diese Warnung ignoriert und der Hash dieser Vorgabe au
     <value>Über</value>
   </data>
   <data name="SectionSecurityAuth" xml:space="preserve">
-    <value>Entwicklerlizenz-Authentifizierung</value>
+    <value>Developer and plugin trust</value>
   </data>
   <data name="ThemeTitle" xml:space="preserve">
     <value>Anwendungsdesign</value>
@@ -914,7 +914,7 @@ Wenn du fortfährst, wird diese Warnung ignoriert und der Hash dieser Vorgabe au
     <value>Über uns</value>
   </data>
   <data name="SecurityAuthCaption" xml:space="preserve">
-    <value>Erhalte durch die Entwicklerlizenz-Authentifizierung Zugriff auf bestimmte Sonderfunktionen.</value>
+    <value>Developer verification is unavailable in the local edition. Manage local plugin trust below.</value>
   </data>
   <data name="SecurityAuthBtn" xml:space="preserve">
     <value>Entwicklerlizenz-Authentifizierung durchführen</value>
@@ -1359,7 +1359,7 @@ Oder Startbefehl kopieren: Vollständigen Befehl für Steam oder Skripte abrufen
     <value>Genshin Impact schnell starten.lnk</value>
   </data>
   <data name="Desc_ShortcutDescription" xml:space="preserve">
-    <value>Genshin Impact über FufuLauncher mit Injektion starten</value>
+    <value>Genshin Impact über NanaLauncher mit Injektion starten</value>
   </data>
   <data name="Title_ShortcutCreated" xml:space="preserve">
     <value>Verknüpfung erstellt</value>
@@ -1653,7 +1653,7 @@ Jetzt zur Microsoft-Website gehen und herunterladen?</value>
     <value>Warnung ignorieren</value>
   </data>
   <data name="AppDisplayNameAdmin" xml:space="preserve">
-    <value>FufuLauncher [Administrator]</value>
+    <value>NanaLauncher [Administrator]</value>
   </data>
   <data name="HiddenFeatureTitle" xml:space="preserve">
     <value>Kein Zugriff</value>
@@ -2142,13 +2142,13 @@ Jetzt zur Microsoft-Website gehen und herunterladen?</value>
     <value>Ressourcenverwaltung</value>
   </data>
   <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>Spielerforum, Austausch und Feedback</value>
+    <value>Project feedback and HoYoLAB</value>
   </data>
   <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>Tausche dich im Spielerforum aus und finde Hilfe</value>
+    <value>View known issues and report bugs on GitHub</value>
   </data>
   <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
+    <value>GitHub Issues</value>
   </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>Verwaltung und Ressourcenbeschaffung</value>
@@ -2247,7 +2247,7 @@ Jetzt zur Microsoft-Website gehen und herunterladen?</value>
     <value>Unterstützen</value>
   </data>
   <data name="StarPrompt_Message" xml:space="preserve">
-    <value>Wenn dir FufuLauncher geholfen hat, gib dem Projekt doch einen kostenlosen Stern auf GitHub – deine Unterstützung ist die größte Motivation für die Entwicklung!</value>
+    <value>Wenn dir NanaLauncher geholfen hat, gib dem Projekt doch einen kostenlosen Stern auf GitHub – deine Unterstützung ist die größte Motivation für die Entwicklung!</value>
   </data>
   <data name="StarPrompt_GoToGitHub" xml:space="preserve">
     <value>Zu GitHub gehen</value>
@@ -2556,7 +2556,7 @@ Jetzt zur Microsoft-Website gehen und herunterladen?</value>
     <value>Anhaltend hohe Ressourcenauslastung erkannt</value>
   </data>
   <data name="HighCpuUsage_Description" xml:space="preserve">
-    <value>Ohne dass OBS erkannt wurde, lag die CPU-Auslastung von FufuLauncher für 5 Minuten konstant über 30 %. Dies ist in der Regel nicht normal.</value>
+    <value>Ohne dass OBS erkannt wurde, lag die CPU-Auslastung von NanaLauncher für 5 Minuten konstant über 30 %. Dies ist in der Regel nicht normal.</value>
   </data>
   <data name="HighCpuUsage_SuggestedAction" xml:space="preserve">
     <value>Empfohlene Maßnahme</value>
@@ -2932,7 +2932,7 @@ Jetzt zur Microsoft-Website gehen und herunterladen?</value>
     <value>Nutzungsvereinbarung</value>
   </data>
   <data name="AgreementPage_Welcome" xml:space="preserve">
-    <value>Willkommen bei FufuLauncher! Bitte lies die folgenden Vereinbarungen sorgfältig durch.</value>
+    <value>Willkommen bei NanaLauncher! Bitte lies die folgenden Vereinbarungen sorgfältig durch.</value>
   </data>
   <data name="AgreementPage_AgreeCheck" xml:space="preserve">
     <value>Ich habe die Nutzungsvereinbarung gelesen und stimme zu (I have read and agree)</value>
@@ -4351,7 +4351,7 @@ Gesuchte Datei:
     <value>Ungültiges Fenster-Handle. Bitte im normalen Benutzermodus ausführen oder erneut versuchen.</value>
   </data>
   <data name="Crash_Title" xml:space="preserve">
-    <value>FufuLauncher hat ein Problem festgestellt</value>
+    <value>NanaLauncher hat ein Problem festgestellt</value>
   </data>
   <data name="Crash_Message" xml:space="preserve">
     <value>Die Anwendung hat einen Fehler festgestellt
@@ -4369,7 +4369,7 @@ Stacktrace:
     <value>Fehler im Injektionsprozess: {0}</value>
   </data>
   <data name="Program_ErrorTitle" xml:space="preserve">
-    <value>FufuLauncher Fehler</value>
+    <value>NanaLauncher Fehler</value>
   </data>
   <data name="IniFile_AccessDenied" xml:space="preserve">
     <value>Zugriff verweigert. Bitte überprüfe, ob die Datei oder der Ordner als „schreibgeschützt" markiert ist, oder versuche, den Launcher als Administrator auszuführen.</value>
@@ -4437,7 +4437,7 @@ Rückmeldung: {0}</value>
     <value>Installation abbrechen</value>
   </data>
   <data name="PluginStoreEmptyHint" xml:space="preserve">
-    <value>Probieren Sie eine andere Kategorie oder passen Sie die Suchbegriffe an</value>
+    <value>Check installed plugins in the plugin manager.</value>
   </data>
   <data name="PluginStoreResetFilters" xml:space="preserve">
     <value>Filter zurücksetzen</value>
@@ -4953,7 +4953,7 @@ Rückmeldung: {0}</value>
     <value>PDF-Dokument</value>
   </data>
   <data name="DataPage_Exporting" xml:space="preserve">
-    <value>FufuLauncher-Analysebericht wird erstellt…</value>
+    <value>NanaLauncher-Analysebericht wird erstellt…</value>
   </data>
   <data name="DataPage_Exported" xml:space="preserve">
     <value>PDF-Bericht exportiert: {0}</value>
@@ -5241,7 +5241,7 @@ Rückmeldung: {0}</value>
     <value>Keine passenden Plugins gefunden</value>
   </data>
   <data name="PluginStoreNoAvailable" xml:space="preserve">
-    <value>Derzeit keine Plugins verfügbar</value>
+    <value>No public plugins have been published on GitHub yet.</value>
   </data>
   <data name="PluginStoreTotalPlugins" xml:space="preserve">
     <value>Insgesamt {0} Plugins</value>
@@ -5250,7 +5250,7 @@ Rückmeldung: {0}</value>
     <value>Verbindung fehlgeschlagen</value>
   </data>
   <data name="PluginStoreLoadFailed" xml:space="preserve">
-    <value>Plugin-Liste konnte nicht geladen werden. Bitte versuchen Sie es später erneut.</value>
+    <value>Could not read the public plugin catalog. Check the GitHub connection in settings.</value>
   </data>
   <data name="PluginStoreInstallComplete" xml:space="preserve">
     <value>Installation abgeschlossen</value>
@@ -6123,7 +6123,7 @@ Klicke auf die Schaltfläche unten, um den Browser zum manuellen Download zu öf
     <value>Beim Systemstart starten</value>
   </data>
   <data name="RunAtStartupCaption" xml:space="preserve">
-    <value>FufuLauncher automatisch starten, wenn Sie sich bei Windows anmelden</value>
+    <value>NanaLauncher automatisch starten, wenn Sie sich bei Windows anmelden</value>
   </data>
   <data name="RunAtStartupFailedTitle" xml:space="preserve">
     <value>Autostart konnte nicht aktiviert werden</value>
@@ -7403,7 +7403,7 @@ Fehlermeldung: {0}</value>
     <value>Zugriff verweigert</value>
   </data>
   <data name="BanCheck_KilledMessage" xml:space="preserve">
-    <value>Dieses Gerät wurde für die Nutzung von FufuLauncher gesperrt.{0}{0}UID: {1}{0}Grund: {2}{0}{0}Wenn du glaubst, dass es sich um ein Versehen handelt, kannst du unter folgender Adresse Einspruch einlegen (wenn die UID als „-“ angezeigt wird, lasse das Feld im Formular leer):{0}{3}{0}{0}Einspruchsseite jetzt öffnen? Bei Auswahl von „Nein“ wird der Launcher geschlossen.</value>
+    <value>Dieses Gerät wurde für die Nutzung von NanaLauncher gesperrt.{0}{0}UID: {1}{0}Grund: {2}{0}{0}Wenn du glaubst, dass es sich um ein Versehen handelt, kannst du unter folgender Adresse Einspruch einlegen (wenn die UID als „-“ angezeigt wird, lasse das Feld im Formular leer):{0}{3}{0}{0}Einspruchsseite jetzt öffnen? Bei Auswahl von „Nein“ wird der Launcher geschlossen.</value>
   </data>
   <data name="BanCheck_RevokedReason" xml:space="preserve">
     <value>Zugriff wurde vom Server widerrufen</value>
@@ -8736,7 +8736,7 @@ Details: {0}</value>
     <value>Zufallsbereich</value>
   </data>
   <data name="ImageSource_RandomHint" xml:space="preserve">
-    <value>Die Pfeiltasten laden ein neues zufälliges BlueArchive-Bild und legen es als Haupthintergrund fest.</value>
+    <value>Uses locally cached pictures. Choose Nahida for the built-in wallpaper.</value>
   </data>
   <data name="ImageSource_BingChangeOnStartup" xml:space="preserve">
     <value>Bing-Hintergrundbild beim Start ändern</value>
@@ -9381,7 +9381,7 @@ Details: {0}</value>
     <value>Sicherheitsüberprüfung</value>
   </data>
   <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>Sicherheitsüberprüfung - FufuLauncher</value>
+    <value>Sicherheitsüberprüfung - NanaLauncher</value>
   </data>
   <data name="CloudSync_CloseBtn" xml:space="preserve">
     <value>Schließen</value>
@@ -10293,10 +10293,10 @@ Details: {0}</value>
     <value>Nur Buchstaben, Ziffern, Unterstriche, Bindestriche oder Punkte</value>
   </data>
   <data name="HutaoSync_PickExistingSlotHeader" xml:space="preserve">
-    <value>Vorhandenes FufuLauncher-Gebetsarchiv</value>
+    <value>Vorhandenes NanaLauncher-Gebetsarchiv</value>
   </data>
   <data name="HutaoSync_PickExistingSlotPlaceholder" xml:space="preserve">
-    <value>Vorhandenes FufuLauncher-Gebetsarchiv auswählen</value>
+    <value>Vorhandenes NanaLauncher-Gebetsarchiv auswählen</value>
   </data>
   <data name="HutaoSync_MergeExistingCheck" xml:space="preserve">
     <value>Vorhandene Einträge in diesem FufuLauncher-Cloud-Archiv zusammenführen und behalten (Empfohlen)</value>
@@ -10326,7 +10326,7 @@ Details: {0}</value>
     <value>Wählen Sie ein gespeichertes FufuLauncher-Gebetsarchiv, lesen Sie die Figurendaten aus und laden Sie sie zu Hutao Cloud hoch.</value>
   </data>
   <data name="HutaoSync_SelectFufuGachaArchivePlaceholder" xml:space="preserve">
-    <value>FufuLauncher-Gebetsarchiv auswählen</value>
+    <value>NanaLauncher-Gebetsarchiv auswählen</value>
   </data>
   <data name="HutaoSync_RefreshFufuArchiveBtn" xml:space="preserve">
     <value>Liste aktualisieren</value>
@@ -10335,7 +10335,7 @@ Details: {0}</value>
     <value>Archivinhalt laden</value>
   </data>
   <data name="HutaoSync_PushGachaEmptyHint" xml:space="preserve">
-    <value>Die Auswahl eines FufuLauncher-Gebetsarchivs lädt Einträge automatisch oder klicken Sie auf Archivinhalt laden.</value>
+    <value>Die Auswahl eines NanaLauncher-Gebetsarchivs lädt Einträge automatisch oder klicken Sie auf Archivinhalt laden.</value>
   </data>
   <data name="HutaoSync_PushGachaActionBtn" xml:space="preserve">
     <value>Auswahl in Hutao Cloud hochladen</value>
@@ -10347,10 +10347,10 @@ Details: {0}</value>
     <value>Wählen Sie ein FufuLauncher-Herausforderungsarchiv (nur aktuelle Perioden unterstützt). Hutao Cloud nimmt nur Uploads für globale Statistiken an und bietet keinen Download persönlicher Kampfrekorde.</value>
   </data>
   <data name="HutaoSync_SelectFufuChallengeArchivePlaceholder" xml:space="preserve">
-    <value>FufuLauncher-Herausforderungsarchiv auswählen</value>
+    <value>NanaLauncher-Herausforderungsarchiv auswählen</value>
   </data>
   <data name="HutaoSync_ChallengeInspectEmptyHint" xml:space="preserve">
-    <value>Die Auswahl eines FufuLauncher-Herausforderungsarchivs lädt Einträge automatisch oder klicken Sie auf Archivinhalt laden.</value>
+    <value>Die Auswahl eines NanaLauncher-Herausforderungsarchivs lädt Einträge automatisch oder klicken Sie auf Archivinhalt laden.</value>
   </data>
   <data name="HutaoSync_ChallengeActionBtn" xml:space="preserve">
     <value>Auswahl in Hutao Cloud hochladen</value>
@@ -10509,7 +10509,7 @@ Details: {0}</value>
     <value>Keine herunterladbaren Gebetsdaten auf Hutao Cloud gefunden</value>
   </data>
   <data name="HutaoSync_ErrNoSupportedChallengeRecords" xml:space="preserve">
-    <value>Keine Abgrund- oder Theater-Daten im ausgewählten FufuLauncher-Herausforderungsarchiv gefunden</value>
+    <value>Keine Abgrund- oder Theater-Daten im ausgewählten NanaLauncher-Herausforderungsarchiv gefunden</value>
   </data>
   <data name="HutaoSync_ErrSelectChallengeFirst" xml:space="preserve">
     <value>Bitte wählen Sie mindestens eine Herausforderungsaufzeichnung zum Hochladen aus</value>
@@ -10887,7 +10887,7 @@ Details: {0}</value>
     <value>K{0} {1}</value>
   </data>
   <data name="HutaoSync_PullNoExistingHint" xml:space="preserve">
-    <value>Kein vorhandenes FufuLauncher-Gebetsarchiv gefunden. Es wird ein neues erstellt.</value>
+    <value>Kein vorhandenes NanaLauncher-Gebetsarchiv gefunden. Es wird ein neues erstellt.</value>
   </data>
   <data name="HutaoSync_StatsPeriodLast" xml:space="preserve">
     <value>Vorherig</value>
@@ -11618,7 +11618,7 @@ Details: {0}</value>
     <value>Jetzt einlösen</value>
   </data>
   <data name="MiyousheShop_PlanHint" xml:space="preserve">
-    <value>Geplante Einlösungen bestellen 1 Artikel zum Verkaufsstart. Lassen Sie FufuLauncher geöffnet oder im Infobereich minimiert.</value>
+    <value>Geplante Einlösungen bestellen 1 Artikel zum Verkaufsstart. Lassen Sie NanaLauncher geöffnet oder im Infobereich minimiert.</value>
   </data>
   <data name="MiyousheShop_EmptyPlans" xml:space="preserve">
     <value>Keine Einlösepläne vorhanden.</value>
@@ -11943,7 +11943,7 @@ Bio konnte nicht geladen werden.</value>
     <value>Mitwirkende konnten nicht abgerufen werden. Prüfe deine Netzwerkverbindung oder den API-Status.</value>
   </data>
   <data name="About_WindowTitle" xml:space="preserve">
-    <value>Über FufuLauncher</value>
+    <value>Über NanaLauncher</value>
   </data>
   <data name="Account_CannotExtractId" xml:space="preserve">
     <value>Konto-ID konnte nicht extrahiert werden</value>
@@ -12211,7 +12211,7 @@ Fortfahren?</value>
     <value>Nach dem Neustart einsatzbereit</value>
   </data>
   <data name="Agreement_WelcomeTitle" xml:space="preserve">
-    <value>Willkommen bei FufuLauncher</value>
+    <value>Willkommen bei NanaLauncher</value>
   </data>
   <data name="App_UpdateNoticeTitle_Format" xml:space="preserve">
     <value>Update-Hinweise – v{0}</value>
@@ -13164,7 +13164,7 @@ Globale Nutzer können den Gebetsverlauf weiterhin über „Per URL abrufen“ i
     <value>In der Plattform-Zulassungsliste aufgeführt: {0}</value>
   </data>
   <data name="ModTrust_ReasonTrustedPlatform_Format" xml:space="preserve">
-    <value>Signiert von der FufuLauncher-Codesignatur-CA: {0}</value>
+    <value>Signiert von der NanaLauncher-Codesignatur-CA: {0}</value>
   </data>
   <data name="ModTrust_ReasonUnsigned" xml:space="preserve">
     <value>Nicht signiert: Herausgeber kann nicht überprüft werden</value>
@@ -13317,7 +13317,7 @@ Globale Nutzer können den Gebetsverlauf weiterhin über „Per URL abrufen“ i
     <value>Warnung bei hoher CPU-Auslastung deaktiviert</value>
   </data>
   <data name="Settings_IndependentDeploymentDesc" xml:space="preserve">
-    <value>Diese eigenständige Bereitstellung wird unabhängig von einem PR-Mitwirkenden entwickelt und bereitgestellt. FufuLauncher übernimmt keine Garantie für Sicherheit, Stabilität oder laufende Wartung; bitte schätze die Risiken selbst ein.
+    <value>Diese eigenständige Bereitstellung wird unabhängig von einem PR-Mitwirkenden entwickelt und bereitgestellt. NanaLauncher übernimmt keine Garantie für Sicherheit, Stabilität oder laufende Wartung; bitte schätze die Risiken selbst ein.
 
 Zur Projektseite fortfahren?</value>
   </data>
@@ -13328,7 +13328,7 @@ Zur Projektseite fortfahren?</value>
     <value>Betriebsstatus aller Dienste auf GitHub anzeigen</value>
   </data>
   <data name="StarPrompt_Title" xml:space="preserve">
-    <value>FufuLauncher unterstützen</value>
+    <value>NanaLauncher unterstützen</value>
   </data>
   <data name="Startup_ErrOpenRegistryKey" xml:space="preserve">
     <value>Autostart-Registrierungsschlüssel konnte nicht geöffnet werden</value>
@@ -13349,7 +13349,7 @@ Zur Projektseite fortfahren?</value>
     <value>Update-Server derzeit nicht erreichbar; Update-Prüfung übersprungen.</value>
   </data>
   <data name="UpdateService_UpToDate" xml:space="preserve">
-    <value>FufuLauncher ist auf dem neuesten Stand.</value>
+    <value>NanaLauncher ist auf dem neuesten Stand.</value>
   </data>
   <data name="Yae_ErrConfigNotFound_Format" xml:space="preserve">
     <value>Keine Yae-Konfiguration für diese Spielversion gefunden (Hash 0x{0:X8}). Bitte aktualisiere das Spiel oder warte auf Metadaten-Updates.</value>
@@ -13494,5 +13494,14 @@ Zur Projektseite fortfahren?</value>
   </data>
   <data name="Mcp_ClientCopyFailed" xml:space="preserve">
     <value>Konfigurations-Snippet konnte nicht in die Zwischenablage kopiert werden.</value>
+  </data>
+  <data name="ImageSource_Nahida" xml:space="preserve">
+    <value>Nahida</value>
+  </data>
+  <data name="ImageSource_NahidaCaption" xml:space="preserve">
+    <value>Sumeru Forest · Built-in wallpaper</value>
+  </data>
+  <data name="Nana_LocalEdition" xml:space="preserve">
+    <value>Original launcher authentication and cloud archives are unavailable in the local edition. Use local import and export.</value>
   </data>
 </root>

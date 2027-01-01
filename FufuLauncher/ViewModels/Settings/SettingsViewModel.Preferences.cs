@@ -25,12 +25,12 @@ public partial class SettingsViewModel
 
         if (string.IsNullOrWhiteSpace(AppThemeColor))
         {
-            _appThemeColorObj = GetSystemAccentColor();
+            _appThemeColorObj = ThemeHelper.NahidaColor;
             OnPropertyChanged(nameof(AppThemeColorObj));
         }
 
         var launchOverlayColorJson = await _localSettingsService.ReadSettingAsync("LaunchButtonOverlayColor");
-        LaunchButtonOverlayColor = launchOverlayColorJson?.ToString() ?? "#0078D7";
+        LaunchButtonOverlayColor = launchOverlayColorJson?.ToString() ?? ThemeHelper.NahidaAccent;
 
         var autoThemeColorJson = await _localSettingsService.ReadSettingAsync(AutoThemeColorService.SettingKey);
         IsAutoThemeColorEnabled = autoThemeColorJson != null && Convert.ToBoolean(autoThemeColorJson);

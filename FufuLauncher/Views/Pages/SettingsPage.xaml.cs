@@ -4,6 +4,7 @@ Licensed under the MIT License.
 */
 
 using System.Diagnostics;
+using FufuLauncher.Constants;
 using FufuLauncher.Helpers;
 using FufuLauncher.ViewModels;
 using Microsoft.UI.Xaml;
@@ -56,7 +57,9 @@ public sealed partial class SettingsPage : Page
         ViewModel = App.GetService<SettingsViewModel>();
         DataContext = ViewModel;
         InitializeComponent();
-        NanaRepositoryBox.Text = FufuLauncher.Constants.NanaRelease.Repository;
+        NanaRepositoryBox.Text = NanaRelease.Repository;
+        NanaMirrorBox.Text = NanaRelease.Mirror;
+        NanaConnection.SelectedIndex = NanaRelease.Mirror.Length == 0 ? 0 : 1;
         NanaRepositoryStatus.Text = FufuLauncher.Constants.NanaRelease.Configured
             ? "来源 " + FufuLauncher.Constants.NanaRelease.Releases : "未配置更新源";
 
@@ -66,7 +69,72 @@ public sealed partial class SettingsPage : Page
 
     private void SaveNanaRepository(object sender, RoutedEventArgs args)
     {
-        NanaRepositoryStatus.Text = FufuLauncher.Constants.NanaRelease.Save(NanaRepositoryBox.Text);
+        if (NanaConnection.SelectedIndex == 1 && string.IsNullOrWhiteSpace(NanaMirrorBox.Text))
+        {
+            NanaRepositoryStatus.Text = "请填写镜像前缀或切换到 GitHub 直连。";
+            return;
+        }
+        NanaRepositoryStatus.Text = NanaRelease.Save(NanaRepositoryBox.Text, SelectedMirror);
+    }
+
+    private string SelectedMirror => NanaConnection.SelectedIndex == 1 ? NanaMirrorBox.Text.Trim() : "";
+
+    private void OnNanaConnectionChanged(object sender, SelectionChangedEventArgs e)
+    {
+        if (NanaMirrorBox != null) NanaMirrorBox.IsEnabled = NanaConnection.SelectedIndex == 1;
+    }
+
+    private async void TestNanaConnection(object sender, RoutedEventArgs args)
+    {
+        await ProbeNanaConnectionAsync(false);
+    }
+
+    private async void CopyNanaDownload(object sender, RoutedEventArgs args)
+    {
+        await ProbeNanaConnectionAsync(true);
+    }
+
+    private async Task ProbeNanaConnectionAsync(bool copyDownload)
+    {
+        if (NanaConnection.SelectedIndex == 1 && string.IsNullOrWhiteSpace(NanaMirrorBox.Text))
+        {
+            NanaRepositoryStatus.Text = "请填写镜像前缀或切换到 GitHub 直连。";
+            return;
+        }
+        NanaProbeButton.IsEnabled = NanaCopyDownloadButton.IsEnabled = false;
+        NanaConnection.IsEnabled = NanaRepositoryBox.IsEnabled = NanaMirrorBox.IsEnabled = false;
+        NanaRepositoryStatus.Text = "正在读取 GitHub 版本清单…";
+        try
+        {
+            var repo = NanaRepositoryBox.Text.Trim();
+            var prefix = SelectedMirror;
+            string version = "";
+            NanaRepositoryStatus.Text = await NanaRelease.ProbeAsync(repo, prefix, value => version = value);
+            if (copyDownload && version.Length != 0)
+            {
+                var url = NanaRelease.PackageUrl(repo, prefix, version);
+                if (url.Length == 0)
+                {
+                    NanaRepositoryStatus.Text = "版本号与 Windows x64 的发布规则不匹配，请查看 GitHub Releases。";
+                    return;
+                }
+                var data = new Windows.ApplicationModel.DataTransfer.DataPackage();
+                data.SetText(url);
+                Windows.ApplicationModel.DataTransfer.Clipboard.SetContent(data);
+                NanaRepositoryStatus.Text = $"已复制 v{version} 下载链接。请在浏览器打开，用 GitHub 发布页的 SHA-256 核对压缩包。";
+            }
+        }
+        catch (Exception ex)
+        {
+            DebugLog.Info("SettingsPage", $"GitHub route test: {ex.GetType().Name}");
+            NanaRepositoryStatus.Text = "本次操作未完成，请重新测试或打开 GitHub Releases。";
+        }
+        finally
+        {
+            NanaProbeButton.IsEnabled = NanaCopyDownloadButton.IsEnabled = true;
+            NanaConnection.IsEnabled = NanaRepositoryBox.IsEnabled = true;
+            NanaMirrorBox.IsEnabled = NanaConnection.SelectedIndex == 1;
+        }
     }
 
     protected async override void OnNavigatedTo(Microsoft.UI.Xaml.Navigation.NavigationEventArgs e)

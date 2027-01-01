@@ -24,7 +24,7 @@
                 <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="*" />
             </Grid.ColumnDefinitions>
-            <Image Source="/Assets/WindowIcon.ico" Height="16" Width="16" Margin="16,0,12,0" />
+            <Image Source="/Assets/icon.png" Height="16" Width="16" Margin="16,0,12,0" />
             <TextBlock Grid.Column="1" Text="{helpers:Loc Key=BBSWindow_Title}" VerticalAlignment="Center"
                        Style="{StaticResource CaptionTextBlockStyle}" />
         </Grid>

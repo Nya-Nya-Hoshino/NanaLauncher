@@ -114,10 +114,10 @@ public sealed partial class ControlPanelPage : Page
         CutsceneResourcesWindow.Show();
     }
 
-    private void OnOpenCommunityClick(object sender, RoutedEventArgs e)
+    private async void OnOpenCommunityClick(object sender, RoutedEventArgs e)
     {
-        var window = new CommunityWindow();
-        window.Activate();
+        var url = FufuLauncher.Constants.ApiEndpoints.CommunityForumUrl;
+        await Windows.System.Launcher.LaunchUriAsync(new Uri(url));
     }
 
     private void OnOpenMiyousheClick(object sender, RoutedEventArgs e)

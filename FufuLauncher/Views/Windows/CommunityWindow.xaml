@@ -36,7 +36,7 @@
 
         <Grid x:Name="AppTitleBar" Height="32">
             <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="16,0,0,0">
-                <Image Source="/Assets/WindowIcon.ico" Width="16" Height="16" Margin="0,0,12,0" />
+                <Image Source="/Assets/icon.png" Width="16" Height="16" Margin="0,0,12,0" />
                 <TextBlock Text="{helpers:Loc Key=CommunityWindow_Title}"
                            Style="{StaticResource CaptionTextBlockStyle}"
                            VerticalAlignment="Center" />
@@ -71,7 +71,6 @@
                       Source="{x:Bind constants:ApiEndpoints.ToUri(constants:ApiEndpoints.CommunityForumUrl)}"
                       HorizontalAlignment="Stretch"
                       VerticalAlignment="Stretch"
-                      Loaded="CommunityWebView_Loaded"
                       NavigationStarting="CommunityWebView_NavigationStarting"
                       NavigationCompleted="CommunityWebView_NavigationCompleted" />
 

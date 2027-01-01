@@ -392,9 +392,7 @@ namespace FufuLauncher.Constants
         public static string AuthorGithubUrl => NanaRelease.Home;
         public const string AuthorAvatarUrl = GithubAvatarsBase + "/u/249788103?v=4";
         public static string ServiceStatusWebUrl => "https://www.githubstatus.com/";
-        public static string CommunityForumUrl => NanaRelease.Home;
-        public const string StatsMonitorListUrl = NanaRelease.Disabled;
-        public const string StatsMonitorDetailUrl = NanaRelease.Disabled;
+        public static string CommunityForumUrl => NanaRelease.Configured ? GithubIssuesUrl : NanaRelease.Home;
         public const string IpCountryCodeUrl = "http://ip-api.com/line/?fields=countryCode";
 
         public const string ActUploadWidgetIconBase = "https://act-upload.mihoyo.com/ys-obc/2025/01/21/73740358";
@@ -656,11 +654,7 @@ namespace FufuLauncher.Constants
 
         public static Uri ToUri(string url) => new(url);
 
-        public static string GetStatsMonitorListUrl(int page) =>
-            $"{StatsMonitorListUrl}?page={page}";
 
-        public static string GetStatsMonitorDetailUrl(int monitorId) =>
-            $"{StatsMonitorDetailUrl}?m={monitorId}&region=_default";
 
         public static string GetBingWallpaperArchiveUrl(int count, string market) =>
             $"{BingBase}{BingWallpaperArchivePath}?format=js&idx=0&n={count}&mkt={Uri.EscapeDataString(market)}";

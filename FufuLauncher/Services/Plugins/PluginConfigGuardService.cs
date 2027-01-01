@@ -46,7 +46,10 @@ public sealed class PluginConfigGuardService
 
                 try
                 {
-                    var bytes = await client.GetByteArrayAsync(url, cancellationToken).ConfigureAwait(false);
+                    using var response = await client.GetAsync(url, cancellationToken).ConfigureAwait(false);
+                    if (response.StatusCode == System.Net.HttpStatusCode.NotFound) return false;
+                    response.EnsureSuccessStatusCode();
+                    var bytes = await response.Content.ReadAsByteArrayAsync(cancellationToken).ConfigureAwait(false);
                     var baseline = CreateBaseline(url, Decode(bytes));
                     if (baseline == null)
                     {

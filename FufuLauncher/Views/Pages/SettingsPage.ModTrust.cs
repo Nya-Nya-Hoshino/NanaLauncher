@@ -73,7 +73,7 @@ public sealed partial class SettingsPage
 
             if (ModTrustSyncButton != null)
             {
-                ModTrustSyncButton.IsEnabled = CodeSigningTrustService.GetPinnedRootThumbprint() != null;
+                ModTrustSyncButton.IsEnabled = false;
             }
         }
         catch (Exception ex)
@@ -109,7 +109,8 @@ public sealed partial class SettingsPage
         }
 
         var text = string.Format("ModTrust_StatusFormat".GetLocalized(), installed,
-            status.SyncEndpoint ?? CodeSigningTrustService.DefaultSyncEndpoint);
+            status.SyncEndpoint == null || status.SyncEndpoint == CodeSigningTrustService.DefaultSyncEndpoint
+                ? "本地信任清单" : status.SyncEndpoint);
 
         if (status.MachineProvidesTrust && !status.UserScopeManaged)
         {

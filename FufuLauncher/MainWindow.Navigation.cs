@@ -86,12 +86,6 @@ public sealed partial class MainWindow
 
             _ = Task.Run(async () =>
             {
-                var starService = new StarPromotionService(_localSettingsService, dispatcherQueue);
-                await starService.CheckAndShowPromptAsync();
-            });
-
-            _ = Task.Run(async () =>
-            {
                 try
                 {
                     var accountManager = App.GetService<AccountManager>();

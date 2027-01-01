@@ -25,6 +25,13 @@ public partial class ImageSourceViewModel
         {
             switch (tab)
             {
+                case ImageSourceTab.Nahida:
+                    await SaveSourceFlagsAsync(tab, requestVersion);
+                    if (requestVersion != _requestVersion) return;
+                    StartLoading(requestVersion);
+                    RefreshBackground();
+                    break;
+
                 case ImageSourceTab.Official:
                     await SaveSourceFlagsAsync(ImageSourceTab.Official, requestVersion);
                     if (requestVersion != _requestVersion) return;
@@ -172,6 +179,7 @@ public partial class ImageSourceViewModel
             var slideshow = tab == ImageSourceTab.Slideshow;
             var custom = tab is ImageSourceTab.Custom or ImageSourceTab.Slideshow;
 
+            await _localSettingsService.SaveSettingAsync(LocalSettingsService.NahidaWallpaperKey, tab == ImageSourceTab.Nahida);
             await _localSettingsService.SaveSettingAsync("IsRandomBackgroundEnabled", random);
             await _localSettingsService.SaveSettingAsync("IsBingBackgroundEnabled", bing);
             await _localSettingsService.SaveSettingAsync("IsBackgroundSlideshowEnabled", slideshow);

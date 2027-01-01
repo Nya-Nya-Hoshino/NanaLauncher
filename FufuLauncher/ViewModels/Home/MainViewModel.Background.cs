@@ -116,6 +116,7 @@ public partial class MainViewModel
             return;
         }
 
+        await _localSettingsService.SaveSettingAsync(LocalSettingsService.NahidaWallpaperKey, false);
         await _localSettingsService.SaveSettingAsync("IsRandomBackgroundEnabled", false);
         await _localSettingsService.SaveSettingAsync("IsBingBackgroundEnabled", false);
         await _localSettingsService.SaveSettingAsync("IsBackgroundSlideshowEnabled", false);
@@ -179,12 +180,14 @@ public partial class MainViewModel
         try
         {
             BackgroundRenderResult bgResult = null;
-            if (HasCustomBackground && !string.IsNullOrEmpty(CustomBackgroundPath) && File.Exists(CustomBackgroundPath))
+            var customEnabled = await _localSettingsService.ReadSettingAsync(LocalSettingsService.IsBackgroundEnabledKey);
+            if ((customEnabled == null || Convert.ToBoolean(customEnabled)) &&
+                HasCustomBackground && !string.IsNullOrEmpty(CustomBackgroundPath) && File.Exists(CustomBackgroundPath))
             {
                 bgResult = await _backgroundRenderer.GetCustomBackgroundAsync(CustomBackgroundPath);
             }
 
-            if (bgResult == null)
+            if (bgResult == null && !await LocalSettingsService.UseNahidaWallpaperAsync(_localSettingsService))
             {
                 var serverJson = await _localSettingsService.ReadSettingAsync("BackgroundServerKey");
                 var server = Models.ServerType.CN;

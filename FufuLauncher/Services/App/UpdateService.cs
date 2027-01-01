@@ -36,7 +36,7 @@ public class UpdateService : IUpdateService
             Timeout = TimeSpan.FromSeconds(30),
             DefaultRequestHeaders =
             {
-                UserAgent = { new System.Net.Http.Headers.ProductInfoHeaderValue("Fufu-Launcher", CurrentVersion) },
+                UserAgent = { new System.Net.Http.Headers.ProductInfoHeaderValue("NanaLauncher", CurrentVersion) },
                 Accept = { new System.Net.Http.Headers.MediaTypeWithQualityHeaderValue("application/json") }
             }
         };
@@ -157,7 +157,7 @@ public class UpdateService : IUpdateService
             var updateInfo = await FetchManifestAsync().WaitAsync(TimeSpan.FromSeconds(40), cancellationToken);
             if (updateInfo == null)
             {
-                result.Message = "UpdateService_Unreachable".GetLocalized();
+                result.Message = "更新已关闭。可在「设置 → 版本更新」填写 GitHub 仓库。";
                 return result;
             }
 
@@ -186,6 +186,10 @@ public class UpdateService : IUpdateService
         {
             result.Message = "UpdateService_CancelledOrTimeout".GetLocalized();
         }
+        catch (HttpRequestException ex) when (ex.StatusCode == System.Net.HttpStatusCode.NotFound)
+        {
+            result.Message = "GitHub 仓库尚未发布 Update.json，请在「设置 → 版本更新」检查仓库和线路。";
+        }
         catch (Exception ex)
         {
             DebugLog.Info("UpdateService", $"[UpdateService] Probe failed: {ex.GetType().Name} - {ex.Message}");
@@ -198,7 +202,9 @@ public class UpdateService : IUpdateService
     private async Task<UpdateInfo?> FetchManifestAsync()
     {
         if (!NanaRelease.Configured) return null;
-        var json = await _httpClient.GetStringAsync(ApiEndpoints.UpdateJsonUrl);
+        using var response = await _httpClient.GetAsync(NanaRelease.Route(ApiEndpoints.UpdateJsonUrl));
+        response.EnsureSuccessStatusCode();
+        var json = await response.Content.ReadAsStringAsync();
         DebugLog.Info("UpdateService", $"[UpdateService] Server response: {json}");
 
         var info = JsonSerializer.Deserialize<UpdateInfo>(json);

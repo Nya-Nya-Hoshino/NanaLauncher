@@ -25,7 +25,7 @@
 
         <Grid x:Name="AppTitleBar" Grid.Row="0" Height="32" Background="Transparent">
             <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="12,0,0,0" Spacing="8">
-                <Image Source="/Assets/WindowIcon.ico" Width="16" Height="16" />
+                <Image Source="/Assets/icon.png" Width="16" Height="16" />
                 <TextBlock Text="{helpers:Loc Key=ScreenshotGallery_Title}" FontSize="12" VerticalAlignment="Center" />
             </StackPanel>
         </Grid>

@@ -82,7 +82,7 @@ public sealed partial class AboutPage : Page
             var allContributors = new Dictionary<string, ContributorItem>(StringComparer.OrdinalIgnoreCase);
             bool anySuccess = false;
 
-            foreach (var apiUrl in apiUrls)
+            foreach (var apiUrl in apiUrls.Where(url => url != NanaRelease.Disabled).Distinct())
             {
                 try
                 {

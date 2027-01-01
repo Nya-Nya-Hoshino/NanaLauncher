@@ -15,21 +15,21 @@
                 <ResourceDictionary.ThemeDictionaries>
                     <ResourceDictionary x:Key="Light">
                         <AcrylicBrush x:Key="IosGlassBrush"
-                                      TintColor="#FFFFFF"
+                                      TintColor="#F5FCEB"
                                       TintOpacity="0.6"
-                                      FallbackColor="#E5FFFFFF" />
+                                      FallbackColor="#EDF5FCEB" />
                     </ResourceDictionary>
                     <ResourceDictionary x:Key="Default">
                         <AcrylicBrush x:Key="IosGlassBrush"
-                                      TintColor="#000000"
+                                      TintColor="#102D24"
                                       TintOpacity="0.15"
-                                      FallbackColor="#CC000000" />
+                                      FallbackColor="#DF102D24" />
                     </ResourceDictionary>
                     <ResourceDictionary x:Key="Dark">
                         <AcrylicBrush x:Key="IosGlassBrush"
-                                      TintColor="#000000"
+                                      TintColor="#102D24"
                                       TintOpacity="0.15"
-                                      FallbackColor="#CC000000" />
+                                      FallbackColor="#DF102D24" />
                     </ResourceDictionary>
                 </ResourceDictionary.ThemeDictionaries>
             </ResourceDictionary>
@@ -95,23 +95,23 @@
                     <ResourceDictionary.ThemeDictionaries>
                         <ResourceDictionary x:Key="Light">
                             <AcrylicBrush x:Key="NavigationViewDefaultPaneBackground"
-                                          TintColor="#FFFFFF"
+                                          TintColor="#F5FCEB"
                                           TintOpacity="0.6"
-                                          FallbackColor="#E5FFFFFF" />
+                                          FallbackColor="#EDF5FCEB" />
                             <AcrylicBrush x:Key="NavigationViewExpandedPaneBackground"
-                                          TintColor="#FFFFFF"
+                                          TintColor="#F5FCEB"
                                           TintOpacity="0.6"
-                                          FallbackColor="#E5FFFFFF" />
+                                          FallbackColor="#EDF5FCEB" />
                         </ResourceDictionary>
                         <ResourceDictionary x:Key="Dark">
                             <AcrylicBrush x:Key="NavigationViewDefaultPaneBackground"
-                                          TintColor="#000000"
+                                          TintColor="#102D24"
                                           TintOpacity="0.15"
-                                          FallbackColor="#CC000000" />
+                                          FallbackColor="#DF102D24" />
                             <AcrylicBrush x:Key="NavigationViewExpandedPaneBackground"
-                                          TintColor="#000000"
+                                          TintColor="#102D24"
                                           TintOpacity="0.15"
-                                          FallbackColor="#CC000000" />
+                                          FallbackColor="#DF102D24" />
                         </ResourceDictionary>
                     </ResourceDictionary.ThemeDictionaries>
 
@@ -560,9 +560,9 @@
 
             <Border CornerRadius="20" BorderThickness="1" BorderBrush="#1A000000">
                 <Border.Background>
-                    <AcrylicBrush TintColor="#000000"
+                    <AcrylicBrush TintColor="#102D24"
                                   TintOpacity="0.0"
-                                  FallbackColor="#CC000000"
+                                  FallbackColor="#DF102D24"
                                   Opacity="0.6" />
                 </Border.Background>
 
@@ -663,16 +663,9 @@
                     BorderThickness="1">
 
                 <StackPanel Orientation="Horizontal" Spacing="0">
-                    <Image x:Name="TitleBarIcon" Visibility="Collapsed" helpers:ImageFadeInHelper.IsFadeInEnabled="False" Width="20"
-                           Height="20" Margin="0,0,8,0" VerticalAlignment="Center" />
-                    <Viewbox Width="21" Height="21" Margin="0,0,8,0" IsHitTestVisible="False">
-                        <Grid Width="76" Height="76">
-                            <Ellipse Fill="#165B49"/>
-                            <Path Fill="#C0EFA2" Data="M38 11 C23 25 24 34 38 46 C51 32 53 26 38 11 Z"/>
-                            <Path Fill="#F4FFE2" Data="M11 29 Q36 30 36 55 Q13 54 11 29 Z M65 29 Q40 30 40 55 Q63 54 65 29 Z"/>
-                            <Path Fill="#F2D482" Data="M38 45 L42 54 L52 56 L42 59 L38 68 L34 59 L24 56 L34 54 Z"/>
-                        </Grid>
-                    </Viewbox>
+                    <Image x:Name="TitleBarIcon" Source="ms-appx:///Assets/icon.png"
+                           helpers:ImageFadeInHelper.IsFadeInEnabled="False"
+                           Width="26" Height="26" Margin="0,0,8,0" VerticalAlignment="Center" />
                     <TextBlock x:Name="TitleBarText"
                                Text="{helpers:Loc Key=AppDisplayName}"
                                FontSize="12"
@@ -684,7 +677,7 @@
                                FontWeight="SemiBold"
                                VerticalAlignment="Center"
                                Margin="8,0,0,0"
-                               Foreground="#FFD700"
+                               Foreground="{ThemeResource TextFillColorSecondaryBrush}"
                                Visibility="Collapsed" />
                 </StackPanel>
             </Border>

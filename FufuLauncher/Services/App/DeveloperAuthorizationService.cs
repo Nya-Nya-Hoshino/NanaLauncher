@@ -224,7 +224,7 @@ public sealed partial class DeveloperAuthorizationService
             {
                 Ok = false,
                 HttpStatusCode = 0,
-                Code = "NETWORK_ERROR",
+                Code = "LOCAL_EDITION",
                 Message = "Settings_NetworkError".GetLocalized(),
                 Authorized = false,
                 Status = "unknown"
@@ -356,6 +356,7 @@ public sealed partial class DeveloperAuthorizationService
 
         return code switch
         {
+            "LOCAL_EDITION" => "Nana_LocalEdition".GetLocalized(),
             "ALREADY_APPROVED" => "DevAuth_ErrAlreadyApproved".GetLocalized(),
             "ALREADY_PENDING" => "DevAuth_ErrAlreadyPending".GetLocalized(),
             "APPLICATION_REJECTED" => "DevAuth_ErrRejected".GetLocalized(),
@@ -415,7 +416,7 @@ public sealed partial class DeveloperAuthorizationService
 
     private static Task<RawHttpResponse> SendWithTransientRetryAsync(
         Func<HttpRequestMessage> requestFactory, bool retryOnTransientFailure) =>
-        Task.FromResult(new RawHttpResponse { IsNetworkError = true, NetworkErrorMessage = "纳纳 Beta 暂不提供此项云服务。" });
+        Task.FromResult(new RawHttpResponse { IsNetworkError = true, NetworkErrorMessage = "本地版暂不支持原站开发者认证。" });
 
     private static HttpRequestMessage CreateJsonRequest(HttpMethod method, string absoluteOrRelativeUrl, string jsonPayload)
     {
@@ -468,7 +469,7 @@ public sealed partial class DeveloperAuthorizationService
         {
             Ok = false,
             HttpStatusCode = 0,
-            Code = "NETWORK_ERROR",
+            Code = "LOCAL_EDITION",
             Message = message ?? "Settings_NetworkError".GetLocalized()
         };
 

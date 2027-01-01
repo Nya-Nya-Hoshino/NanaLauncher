@@ -16,6 +16,7 @@ namespace FufuLauncher.ViewModels;
 
 public enum ImageSourceTab
 {
+    Nahida,
     Official,
     RandomBlueArchive,
     Bing,
@@ -130,7 +131,7 @@ public partial class ImageSourceViewModel : ObservableObject
 
     public bool IsSlideshowSelected => SelectedTab == ImageSourceTab.Slideshow;
 
-    public bool CanStep => SelectedTab != ImageSourceTab.Custom;
+    public bool CanStep => SelectedTab is not (ImageSourceTab.Custom or ImageSourceTab.Nahida);
 
     public bool IsBusy => _isStepping;
 
@@ -222,7 +223,8 @@ public partial class ImageSourceViewModel : ObservableObject
         bool IsBackgroundEnabled,
         bool IsSlideshow,
         int BingYear,
-        bool IsBingOfficial);
+        bool IsBingOfficial,
+        bool UseNahida);
 
     public async Task InitializeAsync()
     {
@@ -259,7 +261,7 @@ public partial class ImageSourceViewModel : ObservableObject
                         ? ImageSourceTab.Slideshow
                         : snapshot.IsBackgroundEnabled && HasCustomBackground
                             ? ImageSourceTab.Custom
-                            : ImageSourceTab.Official;
+                            : snapshot.UseNahida ? ImageSourceTab.Nahida : ImageSourceTab.Official;
         }
         finally
         {
@@ -323,7 +325,8 @@ public partial class ImageSourceViewModel : ObservableObject
             isBackgroundEnabled,
             isSlideshow,
             bingYear,
-            isBingOfficial);
+            isBingOfficial,
+            await LocalSettingsService.UseNahidaWallpaperAsync(_localSettingsService));
     }
 
     private async Task<bool> ReadBoolSettingAsync(string key, bool fallback = false)

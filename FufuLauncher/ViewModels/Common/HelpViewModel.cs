@@ -162,13 +162,13 @@ public partial class HelpViewModel : ObservableObject
 
     public Task InitializeAsync()
     {
-        var entry = new DocItem { Title = "Beta 1 使用指南", File = "start.md", Category = "纳纳启动器", Author = "NanaLauncher" };
+        var entry = new DocItem { Title = "Beta 2 本地版使用指南", File = "start.md", Category = "纳纳启动器", Author = "NanaLauncher" };
         var section = new DocCategory { CategoryName = entry.Category };
         section.Items.Add(entry);
         AllCategories.Clear();
         AllCategories.Add(section);
         PreloadedContents[entry] = """
-            # 纳纳启动器 · Beta 1
+            # 纳纳启动器 · Beta 2
 
             ### 第一次启动
             在游戏设置中选择本机游戏目录。建议先测试普通启动。账号、游戏路径和插件目录与旧版分开保存。
@@ -177,10 +177,10 @@ public partial class HelpViewModel : ObservableObject
             在账户设置中使用米游社或 HoYoLAB 登录。角色、签到和便笺直接连接对应的游戏服务，按页面提示完成登录验证。
 
             ### 更新与插件
-            在设置中心的版本更新页填写公开 GitHub 仓库名（owner/repo）并保存。打开 GitHub Releases 下载新版并解压到新目录。插件商城读取同一仓库的公开目录，未配置时目录为空。本次测试包未包含原版的核心 DLL。
+            在设置中心的版本更新页选择 GitHub 直连或自定义 HTTPS 镜像。测试连接后保存，镜像地址采用前缀拼接完整 GitHub 链接。打开 GitHub Releases 下载新版并解压到新目录。插件商城读取同一仓库的公开目录，未配置时目录为空。本次测试包未包含原版的核心 DLL。
 
             ### 备份
-            保留本地导入导出。原站的云同步、私有插件与开发者认证已停用。旧版安装目录与数据目录请保持独立。
+            保留本地导入导出。本地版暂不支持原站的启动器账号、云存档、私有插件与开发者认证。可通过控制面板的 GitHub 反馈提交问题。旧版安装目录与数据目录请保持独立。
             """;
         return LoadDocumentAsync(entry);
     }

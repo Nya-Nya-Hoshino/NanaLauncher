@@ -329,7 +329,7 @@ Pull Requestを送信することは、コード開発能力を持つユーザ�
     <value>このアプリについて</value>
   </data>
   <data name="SectionSecurityAuth" xml:space="preserve">
-    <value>開発者ライセンス認証</value>
+    <value>Developer and plugin trust</value>
   </data>
   <data name="ThemeTitle" xml:space="preserve">
     <value>アプリテーマ</value>
@@ -914,7 +914,7 @@ Pull Requestを送信することは、コード開発能力を持つユーザ�
     <value>私たちについて</value>
   </data>
   <data name="SecurityAuthCaption" xml:space="preserve">
-    <value>開発者ライセンス認証で一部機能の使用権限を取得</value>
+    <value>Developer verification is unavailable in the local edition. Manage local plugin trust below.</value>
   </data>
   <data name="SecurityAuthBtn" xml:space="preserve">
     <value>開発者ライセンス認証を実行</value>
@@ -1359,7 +1359,7 @@ Pull Requestを送信することは、コード開発能力を持つユーザ�
     <value>原神を起動.lnk</value>
   </data>
   <data name="Desc_ShortcutDescription" xml:space="preserve">
-    <value>FufuLauncherの注入で原神を起動</value>
+    <value>NanaLauncherの注入で原神を起動</value>
   </data>
   <data name="Title_ShortcutCreated" xml:space="preserve">
     <value>ショートカット作成完了</value>
@@ -1653,7 +1653,7 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
     <value>警告を無視</value>
   </data>
   <data name="AppDisplayNameAdmin" xml:space="preserve">
-    <value>FufuLauncher [管理者]</value>
+    <value>NanaLauncher [管理者]</value>
   </data>
   <data name="HiddenFeatureTitle" xml:space="preserve">
     <value>アクセス不可</value>
@@ -2142,13 +2142,13 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
     <value>リソース管理</value>
   </data>
   <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>プレイヤーフォーラム、交流、フィードバック</value>
+    <value>Project feedback and HoYoLAB</value>
   </data>
   <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>プレイヤーフォーラムで情報交換や質問ができます</value>
+    <value>View known issues and report bugs on GitHub</value>
   </data>
   <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
+    <value>GitHub Issues</value>
   </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>管理とリソース取得</value>
@@ -2247,7 +2247,7 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
     <value>応援する</value>
   </data>
   <data name="StarPrompt_Message" xml:space="preserve">
-    <value>FufuLauncherがお役に立ちましたか？GitHubで⭐をお願いします！</value>
+    <value>NanaLauncherがお役に立ちましたか？GitHubで⭐をお願いします！</value>
   </data>
   <data name="StarPrompt_GoToGitHub" xml:space="preserve">
     <value>GitHubでスター</value>
@@ -2556,7 +2556,7 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
     <value>異常な長期リソース使用を検出</value>
   </data>
   <data name="HighCpuUsage_Description" xml:space="preserve">
-    <value>OBS未検出の状態で、FufuLauncherのCPU使用率が5分間30%を超えています。通常これは正常ではありません。</value>
+    <value>OBS未検出の状態で、NanaLauncherのCPU使用率が5分間30%を超えています。通常これは正常ではありません。</value>
   </data>
   <data name="HighCpuUsage_SuggestedAction" xml:space="preserve">
     <value>推奨アクション</value>
@@ -2932,7 +2932,7 @@ MicrosoftのWebサイトからダウンロードしてインストールしま�
     <value>利用規約</value>
   </data>
   <data name="AgreementPage_Welcome" xml:space="preserve">
-    <value>FufuLauncherへようこそ！以下の規約をよくお読みください。</value>
+    <value>NanaLauncherへようこそ！以下の規約をよくお読みください。</value>
   </data>
   <data name="AgreementPage_AgreeCheck" xml:space="preserve">
     <value>利用規約を読み、同意しました</value>
@@ -4351,7 +4351,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>ウィンドウハンドルが無効です。通常ユーザーモードで実行するか再試行してください。</value>
   </data>
   <data name="Crash_Title" xml:space="preserve">
-    <value>FufuLauncherでエラーが発生しました</value>
+    <value>NanaLauncherでエラーが発生しました</value>
   </data>
   <data name="Crash_Message" xml:space="preserve">
     <value>アプリケーションでエラーが発生しました
@@ -4369,7 +4369,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>注入プロセス例外: {0}</value>
   </data>
   <data name="Program_ErrorTitle" xml:space="preserve">
-    <value>FufuLauncher エラー</value>
+    <value>NanaLauncher エラー</value>
   </data>
   <data name="IniFile_AccessDenied" xml:space="preserve">
     <value>アクセス拒否。ファイル/フォルダが「読み取り専用」になっていないか確認するか、管理者として実行してください。</value>
@@ -4437,7 +4437,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>インストールを中止</value>
   </data>
   <data name="PluginStoreEmptyHint" xml:space="preserve">
-    <value>別のカテゴリを選ぶか、検索キーワードを見直してみてください</value>
+    <value>Check installed plugins in the plugin manager.</value>
   </data>
   <data name="PluginStoreResetFilters" xml:space="preserve">
     <value>絞り込みをリセット</value>
@@ -4953,7 +4953,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>PDF ドキュメント</value>
   </data>
   <data name="DataPage_Exporting" xml:space="preserve">
-    <value>FufuLauncher 分析レポートを作成しています…</value>
+    <value>NanaLauncher 分析レポートを作成しています…</value>
   </data>
   <data name="DataPage_Exported" xml:space="preserve">
     <value>PDFレポートをエクスポートしました: {0}</value>
@@ -5241,7 +5241,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>一致するプラグインが見つかりません</value>
   </data>
   <data name="PluginStoreNoAvailable" xml:space="preserve">
-    <value>利用可能なプラグインがありません</value>
+    <value>No public plugins have been published on GitHub yet.</value>
   </data>
   <data name="PluginStoreTotalPlugins" xml:space="preserve">
     <value>合計 {0} 件のプラグイン</value>
@@ -5250,7 +5250,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>接続に失敗しました</value>
   </data>
   <data name="PluginStoreLoadFailed" xml:space="preserve">
-    <value>プラグイン一覧の読み込みに失敗しました。しばらくしてから再度お試しください</value>
+    <value>Could not read the public plugin catalog. Check the GitHub connection in settings.</value>
   </data>
   <data name="PluginStoreInstallComplete" xml:space="preserve">
     <value>インストール完了</value>
@@ -6123,7 +6123,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>起動時に自動起動</value>
   </data>
   <data name="RunAtStartupCaption" xml:space="preserve">
-    <value>Windows へのサインイン時に FufuLauncher を自動的に起動します</value>
+    <value>Windows へのサインイン時に NanaLauncher を自動的に起動します</value>
   </data>
   <data name="RunAtStartupFailedTitle" xml:space="preserve">
     <value>自動起動を有効にできません</value>
@@ -7405,7 +7405,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>アクセスが拒否されました</value>
   </data>
   <data name="BanCheck_KilledMessage" xml:space="preserve">
-    <value>このデバイスはFufuLauncherの使用が禁止されています。{0}{0}UID: {1}{0}理由: {2}{0}{0}誤判定と思われる場合は、以下のアドレスから異議申し立てを提出できます（UIDが「-」と表示されている場合は未記入で構いません）:{0}{3}{0}{0}今すぐ異議申し立てページを開きますか？「いいえ」を選択するとランチャーを終了します。</value>
+    <value>このデバイスはNanaLauncherの使用が禁止されています。{0}{0}UID: {1}{0}理由: {2}{0}{0}誤判定と思われる場合は、以下のアドレスから異議申し立てを提出できます（UIDが「-」と表示されている場合は未記入で構いません）:{0}{3}{0}{0}今すぐ異議申し立てページを開きますか？「いいえ」を選択するとランチャーを終了します。</value>
   </data>
   <data name="BanCheck_RevokedReason" xml:space="preserve">
     <value>サーバーによりアクセスが取り消されました</value>
@@ -8738,7 +8738,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>ランダム範囲</value>
   </data>
   <data name="ImageSource_RandomHint" xml:space="preserve">
-    <value>左右の矢印ボタンで新しいランダム BlueArchive 画像を読み込み、メイン背景に適用します。</value>
+    <value>Uses locally cached pictures. Choose Nahida for the built-in wallpaper.</value>
   </data>
   <data name="ImageSource_BingChangeOnStartup" xml:space="preserve">
     <value>起動時にBingの壁紙を変更</value>
@@ -9224,7 +9224,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>クラウド管理</value>
   </data>
   <data name="CloudSync_AccountFullBtn" xml:space="preserve">
-    <value>FufuLauncher クラウドアーカイブ</value>
+    <value>NanaLauncher クラウドアーカイブ</value>
   </data>
   <data name="CloudSync_AccountSectionSubtitle" xml:space="preserve">
     <value>登録メール、保護状態、およびセキュリティ設定を確認します</value>
@@ -9263,16 +9263,16 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>アチーブメント {0} 件 · 合計 {1}/{2} · 容量 {3}/{4}</value>
   </data>
   <data name="CloudSync_AchievementNotSignedInMsg" xml:space="preserve">
-    <value>先に FufuLauncher クラウドへログインしてください。</value>
+    <value>先に NanaLauncher クラウドへログインしてください。</value>
   </data>
   <data name="CloudSync_AchievementStatusSyncedFormat" xml:space="preserve">
     <value>「{0}」から {1} 件を同期しました</value>
   </data>
   <data name="CloudSync_AchievementTitle" xml:space="preserve">
-    <value>アチーブメント · FufuLauncher クラウドアーカイブ</value>
+    <value>アチーブメント · NanaLauncher クラウドアーカイブ</value>
   </data>
   <data name="CloudSync_AchievementTooltip" xml:space="preserve">
-    <value>FufuLauncher クラウドのアチーブメントアーカイブを管理（アップロード / インポート / 上書き / 削除）</value>
+    <value>NanaLauncher クラウドのアチーブメントアーカイブを管理（アップロード / インポート / 上書き / 削除）</value>
   </data>
   <data name="CloudSync_AchievementUploadBtn" xml:space="preserve">
     <value>現在の達成状況をアップロード</value>
@@ -9332,7 +9332,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>ログインすると、複数デバイス間でアチーブメントと祈願記録を安全にバックアップ・同期できます。</value>
   </data>
   <data name="CloudSync_AuthTitle" xml:space="preserve">
-    <value>FufuLauncher クラウドにログインまたは登録</value>
+    <value>NanaLauncher クラウドにログインまたは登録</value>
   </data>
   <data name="CloudSync_AutoLoginDesc" xml:space="preserve">
     <value>この端末にログイン状態が安全に保存されています</value>
@@ -9383,7 +9383,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>セキュリティ認証</value>
   </data>
   <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>セキュリティ認証 - FufuLauncher</value>
+    <value>セキュリティ認証 - NanaLauncher</value>
   </data>
   <data name="CloudSync_CloseBtn" xml:space="preserve">
     <value>閉じる</value>
@@ -9455,7 +9455,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>選択した範囲にアップロード可能なローカル周期挑戦記録がありません。</value>
   </data>
   <data name="CloudSync_CycleChallengeNotSignedInMsg" xml:space="preserve">
-    <value>周期挑戦データのアップロードや同期を行う前に、FufuLauncherクラウドアーカイブへサインインしてください。</value>
+    <value>周期挑戦データのアップロードや同期を行う前に、NanaLauncherクラウドアーカイブへサインインしてください。</value>
   </data>
   <data name="CloudSync_CycleChallengeSourceAllUids" xml:space="preserve">
     <value>すべての UID（合計 {0} 件）</value>
@@ -9467,7 +9467,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>UID {0}（深境螺旋 {1} / 幻想シアター {2} / 幽境の激戦 {3}）</value>
   </data>
   <data name="CloudSync_CycleChallengeTitle" xml:space="preserve">
-    <value>周期挑戦 · FufuLauncher クラウドアーカイブ</value>
+    <value>周期挑戦 · NanaLauncher クラウドアーカイブ</value>
   </data>
   <data name="CloudSync_CycleChallengeUploadBtn" xml:space="preserve">
     <value>選択した周期挑戦記録をクラウドへアップロード</value>
@@ -9683,13 +9683,13 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>有効な祈願履歴がありません。</value>
   </data>
   <data name="CloudSync_GachaNotSignedInMsg" xml:space="preserve">
-    <value>先に FufuLauncher クラウドへログインしてください。</value>
+    <value>先に NanaLauncher クラウドへログインしてください。</value>
   </data>
   <data name="CloudSync_GachaSourceHeader" xml:space="preserve">
     <value>アップロードするアカウント</value>
   </data>
   <data name="CloudSync_GachaTitle" xml:space="preserve">
-    <value>祈願分析 · FufuLauncher クラウドアーカイブ</value>
+    <value>祈願分析 · NanaLauncher クラウドアーカイブ</value>
   </data>
   <data name="CloudSync_GachaToolbarBtn" xml:space="preserve">
     <value>クラウド管理</value>
@@ -9755,7 +9755,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>ログアウト</value>
   </data>
   <data name="CloudSync_LogoutConfirmText" xml:space="preserve">
-    <value>現在の FufuLauncher クラウドアカウントからログアウトしますか？</value>
+    <value>現在の NanaLauncher クラウドアカウントからログアウトしますか？</value>
   </data>
   <data name="CloudSync_LogoutRevokeAllCheck" xml:space="preserve">
     <value>他の端末のログイン状態も同時に無効化する</value>
@@ -9857,7 +9857,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>未ログイン</value>
   </data>
   <data name="CloudSync_NotSignedInDialogTitle" xml:space="preserve">
-    <value>FufuLauncher クラウド未ログイン</value>
+    <value>NanaLauncher クラウド未ログイン</value>
   </data>
   <data name="CloudSync_OpenBtn" xml:space="preserve">
     <value>開く</value>
@@ -9947,7 +9947,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>ダウンロード時は既存のローカル記録に加算統合されます。プレイ時間が減ることはなく、重複する時間帯は自動的に重複排除されます。</value>
   </data>
   <data name="CloudSync_PlayTimeNotSignedInMsg" xml:space="preserve">
-    <value>プレイ時間記録をアップロードまたは同期する前に、FufuLauncher クラウドアーカイブへログインしてください。</value>
+    <value>プレイ時間記録をアップロードまたは同期する前に、NanaLauncher クラウドアーカイブへログインしてください。</value>
   </data>
   <data name="CloudSync_PlayTimeSyncBtn" xml:space="preserve">
     <value>クラウド同期</value>
@@ -9956,7 +9956,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>クラウド上のプレイ時間アーカイブのアップロードまたは加算統合</value>
   </data>
   <data name="CloudSync_PlayTimeTitle" xml:space="preserve">
-    <value>プレイ時間 · FufuLauncher クラウドアーカイブ</value>
+    <value>プレイ時間 · NanaLauncher クラウドアーカイブ</value>
   </data>
   <data name="CloudSync_PlayTimeUploadBtn" xml:space="preserve">
     <value>現在のプレイ時間をアップロード</value>
@@ -10085,7 +10085,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>クラウドアカウントや容量・日次クォータを管理し、アチーブメントと祈願履歴を同期します</value>
   </data>
   <data name="CloudSync_SettingsTitle" xml:space="preserve">
-    <value>FufuLauncher クラウドアーカイブ</value>
+    <value>NanaLauncher クラウドアーカイブ</value>
   </data>
   <data name="CloudSync_SizeSummaryFormat" xml:space="preserve">
     <value>{0}（元サイズ {1}）</value>
@@ -10172,7 +10172,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>祈願履歴</value>
   </data>
   <data name="CloudSync_WindowTitle" xml:space="preserve">
-    <value>FufuLauncher クラウドアーカイブ</value>
+    <value>NanaLauncher クラウドアーカイブ</value>
   </data>
   <data name="CloudSync_NavHutao" xml:space="preserve">
     <value>胡桃クラウド</value>
@@ -10181,22 +10181,22 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>胡桃クラウド</value>
   </data>
   <data name="HutaoSync_SectionSubtitle" xml:space="preserve">
-    <value>胡桃クラウドと FufuLauncher クラウドアーカイブ間で祈願記録と周期挑戦記録を同期します</value>
+    <value>胡桃クラウドと NanaLauncher クラウドアーカイブ間で祈願記録と周期挑戦記録を同期します</value>
   </data>
   <data name="HutaoSync_BridgeRuleTitle" xml:space="preserve">
     <value>同期ガイド</value>
   </data>
   <data name="HutaoSync_BridgeRuleDesc" xml:space="preserve">
-    <value>胡桃クラウドから取得したデータは FufuLauncher クラウドアーカイブに保存され、「クラウドアーカイブ」からエクスポートまたはインポートできます。胡桃クラウドへのアップロード時は FufuLauncher クラウドアーカイブから直接読み込みます。</value>
+    <value>胡桃クラウドから取得したデータは NanaLauncher クラウドアーカイブに保存され、「クラウドアーカイブ」からエクスポートまたはインポートできます。胡桃クラウドへのアップロード時は NanaLauncher クラウドアーカイブから直接読み込みます。</value>
   </data>
   <data name="HutaoSync_AchievementNotice" xml:space="preserve">
     <value>アチーブメントに関する注意：胡桃クラウドはアチーブメントの同期に対応していません。ローカルのアチーブメントプロファイルは引き続き「アチーブメント」ウィンドウまたは「クラウドアーカイブ」でバックアップ・エクスポート・インポートしてください。</value>
   </data>
   <data name="HutaoSync_FufuRequiredBannerTitle" xml:space="preserve">
-    <value>同期するには FufuLauncher クラウド同期にログインしてロック解除してください</value>
+    <value>同期するには NanaLauncher クラウド同期にログインしてロック解除してください</value>
   </data>
   <data name="HutaoSync_FufuRequiredBannerMsg" xml:space="preserve">
-    <value>ここでは胡桃クラウドのアカウント・統計ランキング・支援情報を確認できます。FufuLauncher クラウドアーカイブへの保存や胡桃クラウドへのアップロードを行うには、「アカウントとセキュリティ」でログインしロック解除してください。</value>
+    <value>ここでは胡桃クラウドのアカウント・統計ランキング・支援情報を確認できます。NanaLauncher クラウドアーカイブへの保存や胡桃クラウドへのアップロードを行うには、「アカウントとセキュリティ」でログインしロック解除してください。</value>
   </data>
   <data name="HutaoSync_GotoFufuAccountBtn" xml:space="preserve">
     <value>アカウントとセキュリティへ</value>
@@ -10205,7 +10205,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>胡桃クラウドアカウント</value>
   </data>
   <data name="HutaoSync_AccountSubtitle" xml:space="preserve">
-    <value>胡桃クラウドにログインしてアカウント情報・有効期限・ログイン端末を確認します。FufuLauncher クラウドアーカイブとの同期には FufuLauncher クラウドアカウントのログインが必要です。</value>
+    <value>胡桃クラウドにログインしてアカウント情報・有効期限・ログイン端末を確認します。NanaLauncher クラウドアーカイブとの同期には NanaLauncher クラウドアカウントのログインが必要です。</value>
   </data>
   <data name="HutaoSync_ModeLogin" xml:space="preserve">
     <value>ログイン</value>
@@ -10277,10 +10277,10 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>ログアウト</value>
   </data>
   <data name="HutaoSync_PullSectionTitle" xml:space="preserve">
-    <value>胡桃クラウドから FufuLauncher クラウドアーカイブへ同期（祈願履歴）</value>
+    <value>胡桃クラウドから NanaLauncher クラウドアーカイブへ同期（祈願履歴）</value>
   </data>
   <data name="HutaoSync_PullSectionDesc" xml:space="preserve">
-    <value>胡桃クラウドに保存された祈願履歴を読み込み、FufuLauncher クラウドアーカイブに新規作成または統合して保存します。</value>
+    <value>胡桃クラウドに保存された祈願履歴を読み込み、NanaLauncher クラウドアーカイブに新規作成または統合して保存します。</value>
   </data>
   <data name="HutaoSync_LoadHutaoListBtn" xml:space="preserve">
     <value>胡桃クラウド一覧を読み込む</value>
@@ -10289,25 +10289,25 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>すべて選択 / 解除</value>
   </data>
   <data name="HutaoSync_TargetSlotHeader" xml:space="preserve">
-    <value>新しい FufuLauncher クラウドアーカイブ名</value>
+    <value>新しい NanaLauncher クラウドアーカイブ名</value>
   </data>
   <data name="HutaoSync_TargetSlotPlaceholder" xml:space="preserve">
     <value>半角英数字・_・-・. のみ使用可能</value>
   </data>
   <data name="HutaoSync_PickExistingSlotHeader" xml:space="preserve">
-    <value>既存の FufuLauncher 祈願クラウドアーカイブ</value>
+    <value>既存の NanaLauncher 祈願クラウドアーカイブ</value>
   </data>
   <data name="HutaoSync_PickExistingSlotPlaceholder" xml:space="preserve">
-    <value>既存の FufuLauncher 祈願クラウドアーカイブを選択</value>
+    <value>既存の NanaLauncher 祈願クラウドアーカイブを選択</value>
   </data>
   <data name="HutaoSync_MergeExistingCheck" xml:space="preserve">
-    <value>この FufuLauncher クラウドアーカイブの既存レコードを統合して保持（推奨）</value>
+    <value>この NanaLauncher クラウドアーカイブの既存レコードを統合して保持（推奨）</value>
   </data>
   <data name="HutaoSync_PullEmptyHint" xml:space="preserve">
     <value>上の「胡桃クラウド一覧を読み込む」をクリックして、胡桃クラウドに保存されているキャラクターを表示します</value>
   </data>
   <data name="HutaoSync_PullActionBtn" xml:space="preserve">
-    <value>選択したキャラを FufuLauncher クラウドアーカイブへ同期</value>
+    <value>選択したキャラを NanaLauncher クラウドアーカイブへ同期</value>
   </data>
   <data name="HutaoSync_DeleteHutaoUidBtn" xml:space="preserve">
     <value>胡桃クラウドから削除</value>
@@ -10316,19 +10316,19 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>胡桃クラウド記録の削除確認</value>
   </data>
   <data name="HutaoSync_ConfirmDeleteUidMsgFormat" xml:space="preserve">
-    <value>胡桃クラウド上の UID {0} の祈願履歴をすべて完全削除しますか？この操作は元に戻せませんが、ローカルおよび FufuLauncher クラウドアーカイブには影響しません。</value>
+    <value>胡桃クラウド上の UID {0} の祈願履歴をすべて完全削除しますか？この操作は元に戻せませんが、ローカルおよび NanaLauncher クラウドアーカイブには影響しません。</value>
   </data>
   <data name="HutaoSync_GachaEntryCountFormat" xml:space="preserve">
     <value>祈願記録 {0} 件</value>
   </data>
   <data name="HutaoSync_PushGachaTitle" xml:space="preserve">
-    <value>FufuLauncher クラウドアーカイブから胡桃クラウドへアップロード（祈願履歴）</value>
+    <value>NanaLauncher クラウドアーカイブから胡桃クラウドへアップロード（祈願履歴）</value>
   </data>
   <data name="HutaoSync_PushGachaDesc" xml:space="preserve">
-    <value>保存済みの FufuLauncher 祈願クラウドアーカイブを選択し、キャラ履歴を読み込んで胡桃クラウドへアップロードします。</value>
+    <value>保存済みの NanaLauncher 祈願クラウドアーカイブを選択し、キャラ履歴を読み込んで胡桃クラウドへアップロードします。</value>
   </data>
   <data name="HutaoSync_SelectFufuGachaArchivePlaceholder" xml:space="preserve">
-    <value>FufuLauncher 祈願クラウドアーカイブを選択</value>
+    <value>NanaLauncher 祈願クラウドアーカイブを選択</value>
   </data>
   <data name="HutaoSync_RefreshFufuArchiveBtn" xml:space="preserve">
     <value>一覧を更新</value>
@@ -10337,22 +10337,22 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>アーカイブ内容を読み込む</value>
   </data>
   <data name="HutaoSync_PushGachaEmptyHint" xml:space="preserve">
-    <value>上の FufuLauncher 祈願クラウドアーカイブを選択すると自動的に読み込みます。「アーカイブ内容を読み込む」で再読み込みも可能です</value>
+    <value>上の NanaLauncher 祈願クラウドアーカイブを選択すると自動的に読み込みます。「アーカイブ内容を読み込む」で再読み込みも可能です</value>
   </data>
   <data name="HutaoSync_PushGachaActionBtn" xml:space="preserve">
     <value>選択したキャラを胡桃クラウドへアップロード</value>
   </data>
   <data name="HutaoSync_ChallengeTitle" xml:space="preserve">
-    <value>FufuLauncher クラウドアーカイブから胡桃クラウドへアップロード（深境螺旋・幻想シアター）</value>
+    <value>NanaLauncher クラウドアーカイブから胡桃クラウドへアップロード（深境螺旋・幻想シアター）</value>
   </data>
   <data name="HutaoSync_ChallengeDesc" xml:space="preserve">
-    <value>保存済みの FufuLauncher 挑戦クラウドアーカイブを選択すると自動的に読み込みます（今期の深境螺旋・幻想シアターのみアップロード可能）。胡桃クラウドは全体統計向けのアップロードのみを受け付け、個人記録のダウンロードや復元は提供しません。</value>
+    <value>保存済みの NanaLauncher 挑戦クラウドアーカイブを選択すると自動的に読み込みます（今期の深境螺旋・幻想シアターのみアップロード可能）。胡桃クラウドは全体統計向けのアップロードのみを受け付け、個人記録のダウンロードや復元は提供しません。</value>
   </data>
   <data name="HutaoSync_SelectFufuChallengeArchivePlaceholder" xml:space="preserve">
-    <value>FufuLauncher 挑戦クラウドアーカイブを選択</value>
+    <value>NanaLauncher 挑戦クラウドアーカイブを選択</value>
   </data>
   <data name="HutaoSync_ChallengeInspectEmptyHint" xml:space="preserve">
-    <value>上の FufuLauncher 挑戦クラウドアーカイブを選択すると自動的に読み込みます。「アーカイブ内容を読み込む」で再読み込みも可能です</value>
+    <value>上の NanaLauncher 挑戦クラウドアーカイブを選択すると自動的に読み込みます。「アーカイブ内容を読み込む」で再読み込みも可能です</value>
   </data>
   <data name="HutaoSync_ChallengeActionBtn" xml:space="preserve">
     <value>選択した記録を胡桃クラウドへアップロード</value>
@@ -10427,16 +10427,16 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>胡桃クラウドから {0} 名のキャラクターの祈願履歴を読み込みました</value>
   </data>
   <data name="HutaoSync_MsgFufuUigfLoadedFormat" xml:space="preserve">
-    <value>FufuLauncher クラウドアーカイブから {0} 名分の祈願履歴を読み込みました</value>
+    <value>NanaLauncher クラウドアーカイブから {0} 名分の祈願履歴を読み込みました</value>
   </data>
   <data name="HutaoSync_MsgFufuChallengeLoadedFormat" xml:space="preserve">
-    <value>FufuLauncher クラウドアーカイブから {0} 件の螺旋・シアター記録を読み込みました</value>
+    <value>NanaLauncher クラウドアーカイブから {0} 件の螺旋・シアター記録を読み込みました</value>
   </data>
   <data name="HutaoSync_MsgDeleteUidSuccessFormat" xml:space="preserve">
     <value>胡桃クラウドから UID {0} の祈願記録 {1} 件を削除しました</value>
   </data>
   <data name="HutaoSync_MsgPullGachaSuccess" xml:space="preserve">
-    <value>{0} 名のキャラクターの祈願記録 {1} 件を FufuLauncher クラウドアーカイブ「{2}」に保存しました（合計 {3} 件）。「クラウドアーカイブ」画面からエクスポートまたはソフトウェアへインポートできます</value>
+    <value>{0} 名のキャラクターの祈願記録 {1} 件を NanaLauncher クラウドアーカイブ「{2}」に保存しました（合計 {3} 件）。「クラウドアーカイブ」画面からエクスポートまたはソフトウェアへインポートできます</value>
   </data>
   <data name="HutaoSync_MsgPushGachaSuccess" xml:space="preserve">
     <value>{0} 名のキャラクターの新規祈願記録（合計 {1} 件）を胡桃クラウドへアップロードしました</value>
@@ -10496,22 +10496,22 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>先に胡桃クラウドアカウントにログインしてください</value>
   </data>
   <data name="HutaoSync_ErrFufuLoginRequired" xml:space="preserve">
-    <value>先に「アカウントとセキュリティ」で FufuLauncher クラウド同期アカウントにログインしてください</value>
+    <value>先に「アカウントとセキュリティ」で NanaLauncher クラウド同期アカウントにログインしてください</value>
   </data>
   <data name="HutaoSync_ErrSelectUidFirst" xml:space="preserve">
     <value>少なくとも1つのキャラクター UID を選択してください</value>
   </data>
   <data name="HutaoSync_ErrSelectFufuArchive" xml:space="preserve">
-    <value>先に FufuLauncher クラウドアーカイブを選択してください</value>
+    <value>先に NanaLauncher クラウドアーカイブを選択してください</value>
   </data>
   <data name="HutaoSync_ErrArchiveNoValidRecords" xml:space="preserve">
-    <value>選択した FufuLauncher クラウドアーカイブに有効な記録が見つかりません</value>
+    <value>選択した NanaLauncher クラウドアーカイブに有効な記録が見つかりません</value>
   </data>
   <data name="HutaoSync_ErrNoHutaoGachaData" xml:space="preserve">
     <value>胡桃クラウドからダウンロード可能な祈願履歴が見つかりませんでした</value>
   </data>
   <data name="HutaoSync_ErrNoSupportedChallengeRecords" xml:space="preserve">
-    <value>選択した FufuLauncher 挑戦クラウドアーカイブに深境螺旋または幻想シアターの記録が見つかりません</value>
+    <value>選択した NanaLauncher 挑戦クラウドアーカイブに深境螺旋または幻想シアターの記録が見つかりません</value>
   </data>
   <data name="HutaoSync_ErrSelectChallengeFirst" xml:space="preserve">
     <value>アップロードする挑戦記録を少なくとも1件選択してください</value>
@@ -10592,7 +10592,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>胡桃クラウドアカウント</value>
   </data>
   <data name="CloudSync_AccountHutaoDesc" xml:space="preserve">
-    <value>ここで胡桃クラウドアカウントのログインと管理を行えます。記録のクラウドアーカイブ保存やクラウドアーカイブからのアップロードには、引き続き FufuLauncher クラウド同期アカウントのログインとロック解除が必要です。</value>
+    <value>ここで胡桃クラウドアカウントのログインと管理を行えます。記録のクラウドアーカイブ保存やクラウドアーカイブからのアップロードには、引き続き NanaLauncher クラウド同期アカウントのログインとロック解除が必要です。</value>
   </data>
   <data name="CloudSync_AccountHutaoSignedOut" xml:space="preserve">
     <value>胡桃クラウドに未ログイン</value>
@@ -10793,7 +10793,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>胡桃アカウント未ログインでも深境螺旋・幻想シアターの全体統計を閲覧できます。連携キャラを選ぶと今期の個人ランキングも確認できます。</value>
   </data>
   <data name="HutaoSync_PullConflictMsgFormat" xml:space="preserve">
-    <value>FufuLauncher クラウドアーカイブ「{0}」は既に存在します。保存方法を選択してください：</value>
+    <value>NanaLauncher クラウドアーカイブ「{0}」は既に存在します。保存方法を選択してください：</value>
   </data>
   <data name="HutaoSync_StatsCatTheater" xml:space="preserve">
     <value>幻想シアター出場率</value>
@@ -10805,7 +10805,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>総提出プレイヤー数</value>
   </data>
   <data name="HutaoSync_PullSaveModeExisting" xml:space="preserve">
-    <value>既存の FufuLauncher クラウドアーカイブへ同期</value>
+    <value>既存の NanaLauncher クラウドアーカイブへ同期</value>
   </data>
   <data name="HutaoSync_StatsRoleCombatRecordCountFormat" xml:space="preserve">
     <value>全体サンプル {0} 件</value>
@@ -10820,7 +10820,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>更新日時</value>
   </data>
   <data name="HutaoSync_PullSaveModeNew" xml:space="preserve">
-    <value>新しい FufuLauncher クラウドアーカイブを作成</value>
+    <value>新しい NanaLauncher クラウドアーカイブを作成</value>
   </data>
   <data name="HutaoSync_StatsCatAttend" xml:space="preserve">
     <value>深境螺旋出場率</value>
@@ -10880,7 +10880,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>シアター集計サンプル</value>
   </data>
   <data name="HutaoSync_PullConflictTitle" xml:space="preserve">
-    <value>FufuLauncher クラウドアーカイブが既に存在します</value>
+    <value>NanaLauncher クラウドアーカイブが既に存在します</value>
   </data>
   <data name="HutaoSync_StatsFloorFormat" xml:space="preserve">
     <value>第 {0} 層</value>
@@ -10889,13 +10889,13 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>{0}凸 {1}</value>
   </data>
   <data name="HutaoSync_PullNoExistingHint" xml:space="preserve">
-    <value>既存の FufuLauncher 祈願クラウドアーカイブが見つからないため、新規作成します。</value>
+    <value>既存の NanaLauncher 祈願クラウドアーカイブが見つからないため、新規作成します。</value>
   </data>
   <data name="HutaoSync_StatsPeriodLast" xml:space="preserve">
     <value>前期</value>
   </data>
   <data name="HutaoSync_PullSaveModeHeader" xml:space="preserve">
-    <value>FufuLauncher クラウド保存方法</value>
+    <value>NanaLauncher クラウド保存方法</value>
   </data>
   <data name="HutaoSync_StatsTitle" xml:space="preserve">
     <value>胡桃クラウド 全体統計とランキング</value>
@@ -11945,7 +11945,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>貢献者の取得に失敗しました。ネットワーク接続または API の状態を確認してください</value>
   </data>
   <data name="About_WindowTitle" xml:space="preserve">
-    <value>FufuLauncher について</value>
+    <value>NanaLauncher について</value>
   </data>
   <data name="Account_CannotExtractId" xml:space="preserve">
     <value>アカウント ID を抽出できません</value>
@@ -12213,7 +12213,7 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
     <value>再起動後すぐにご利用いただけます</value>
   </data>
   <data name="Agreement_WelcomeTitle" xml:space="preserve">
-    <value>FufuLauncher へようこそ</value>
+    <value>NanaLauncher へようこそ</value>
   </data>
   <data name="App_UpdateNoticeTitle_Format" xml:space="preserve">
     <value>アップデートのお知らせ - v{0}</value>
@@ -13330,7 +13330,7 @@ UID {1} 用の新しいデータアーカイブを作成しますか？</value>
     <value>GitHub 上のすべてのサービスの稼働状態を表示します</value>
   </data>
   <data name="StarPrompt_Title" xml:space="preserve">
-    <value>FufuLauncher を応援する</value>
+    <value>NanaLauncher を応援する</value>
   </data>
   <data name="Startup_ErrOpenRegistryKey" xml:space="preserve">
     <value>スタートアップ項目のレジストリキーを開けません</value>
@@ -13496,5 +13496,14 @@ UID {1} 用の新しいデータアーカイブを作成しますか？</value>
   </data>
   <data name="Mcp_ClientCopyFailed" xml:space="preserve">
     <value>設定スニペットのクリップボードへのコピーに失敗しました。</value>
+  </data>
+  <data name="ImageSource_Nahida" xml:space="preserve">
+    <value>ナヒーダ</value>
+  </data>
+  <data name="ImageSource_NahidaCaption" xml:space="preserve">
+    <value>スメールの森 · 内蔵壁紙</value>
+  </data>
+  <data name="Nana_LocalEdition" xml:space="preserve">
+    <value>Original launcher authentication and cloud archives are unavailable in the local edition. Use local import and export.</value>
   </data>
 </root>

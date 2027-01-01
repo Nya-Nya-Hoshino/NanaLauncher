@@ -13,7 +13,7 @@ public sealed partial class ColorPickerButton : UserControl
 {
     private static readonly string[] PaletteHexes =
     {
-        "#FF0078D7", "#FF00B7C3", "#FF00CC6A", "#FF107C10",
+        "#FF287555", "#FF70BD83", "#FFBDE690", "#FFE3BF68",
         "#FFFFB900", "#FFFF8C00", "#FFE81123", "#FFE3008C",
         "#FF8764B8", "#FF5C2D91", "#FF6B69D6", "#FF8E8E93",
         "#FFB4B4B4", "#FFFFFFFF", "#FF1F1F1F", "#FF000000"
@@ -55,7 +55,7 @@ public sealed partial class ColorPickerButton : UserControl
         nameof(Color),
         typeof(Windows.UI.Color),
         typeof(ColorPickerButton),
-        new PropertyMetadata(Windows.UI.Color.FromArgb(255, 0, 120, 215), OnColorChanged));
+        new PropertyMetadata(Windows.UI.Color.FromArgb(255, 40, 117, 85), OnColorChanged));
 
     public static readonly DependencyProperty HeaderProperty = DependencyProperty.Register(
         nameof(Header),

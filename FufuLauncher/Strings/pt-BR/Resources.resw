@@ -329,7 +329,7 @@ Se continuar, este aviso será ignorado e o Hash desta predefinição será atua
     <value>Sobre</value>
   </data>
   <data name="SectionSecurityAuth" xml:space="preserve">
-    <value>Autenticação de licença de desenvolvedor</value>
+    <value>Developer and plugin trust</value>
   </data>
   <data name="ThemeTitle" xml:space="preserve">
     <value>Tema do aplicativo</value>
@@ -914,7 +914,7 @@ Se continuar, este aviso será ignorado e o Hash desta predefinição será atua
     <value>Sobre nós</value>
   </data>
   <data name="SecurityAuthCaption" xml:space="preserve">
-    <value>Complete a autenticação de licença de desenvolvedor para desbloquear certos recursos</value>
+    <value>Developer verification is unavailable in the local edition. Manage local plugin trust below.</value>
   </data>
   <data name="SecurityAuthBtn" xml:space="preserve">
     <value>Iniciar autenticação de licença de desenvolvedor</value>
@@ -1359,7 +1359,7 @@ Ou copiar o comando de inicialização para usar com Steam ou scripts?</value>
     <value>Iniciar Genshin Impact.lnk</value>
   </data>
   <data name="Desc_ShortcutDescription" xml:space="preserve">
-    <value>Iniciar Genshin Impact via injeção do FufuLauncher</value>
+    <value>Iniciar Genshin Impact via injeção do NanaLauncher</value>
   </data>
   <data name="Title_ShortcutCreated" xml:space="preserve">
     <value>Atalho criado</value>
@@ -1653,7 +1653,7 @@ Ir para o site da Microsoft para baixar e instalar?</value>
     <value>Ignorar aviso</value>
   </data>
   <data name="AppDisplayNameAdmin" xml:space="preserve">
-    <value>FufuLauncher [Administrador]</value>
+    <value>NanaLauncher [Administrador]</value>
   </data>
   <data name="HiddenFeatureTitle" xml:space="preserve">
     <value>Inacessível</value>
@@ -2142,13 +2142,13 @@ Ir para o site da Microsoft para baixar e instalar?</value>
     <value>Gerenciamento de recursos</value>
   </data>
   <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>Fórum de jogadores, trocas e feedback</value>
+    <value>Project feedback and HoYoLAB</value>
   </data>
   <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>Participe do fórum de jogadores para compartilhar dicas e obter ajuda</value>
+    <value>View known issues and report bugs on GitHub</value>
   </data>
   <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
+    <value>GitHub Issues</value>
   </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>Biblioteca de mídia e recursos</value>
@@ -2247,7 +2247,7 @@ Ir para o site da Microsoft para baixar e instalar?</value>
     <value>Apoie-nos</value>
   </data>
   <data name="StarPrompt_Message" xml:space="preserve">
-    <value>Gostou do FufuLauncher? Dê uma ⭐ no GitHub — significa muito para nós!</value>
+    <value>Gostou do NanaLauncher? Dê uma ⭐ no GitHub — significa muito para nós!</value>
   </data>
   <data name="StarPrompt_GoToGitHub" xml:space="preserve">
     <value>Dar estrela no GitHub</value>
@@ -2556,7 +2556,7 @@ Ir para o site da Microsoft para baixar e instalar?</value>
     <value>Uso anormal de recursos de longo prazo detectado</value>
   </data>
   <data name="HighCpuUsage_Description" xml:space="preserve">
-    <value>Sem OBS detectado, o uso da CPU do FufuLauncher permaneceu acima de 30% por 5 minutos. Isso geralmente não é normal.</value>
+    <value>Sem OBS detectado, o uso da CPU do NanaLauncher permaneceu acima de 30% por 5 minutos. Isso geralmente não é normal.</value>
   </data>
   <data name="HighCpuUsage_SuggestedAction" xml:space="preserve">
     <value>Ação recomendada</value>
@@ -2932,7 +2932,7 @@ Ir para o site da Microsoft para baixar e instalar?</value>
     <value>Acordo do usuário</value>
   </data>
   <data name="AgreementPage_Welcome" xml:space="preserve">
-    <value>Bem-vindo ao FufuLauncher! Por favor, leia o acordo a seguir com atenção.</value>
+    <value>Bem-vindo ao NanaLauncher! Por favor, leia o acordo a seguir com atenção.</value>
   </data>
   <data name="AgreementPage_AgreeCheck" xml:space="preserve">
     <value>Eu li e concordo com o Acordo do Usuário</value>
@@ -4351,7 +4351,7 @@ Arquivos pesquisados:
     <value>O identificador da janela é inválido. Execute no modo de usuário normal ou tente novamente.</value>
   </data>
   <data name="Crash_Title" xml:space="preserve">
-    <value>O FufuLauncher encontrou um erro</value>
+    <value>O NanaLauncher encontrou um erro</value>
   </data>
   <data name="Crash_Message" xml:space="preserve">
     <value>O aplicativo encontrou um erro
@@ -4369,7 +4369,7 @@ Rastreamento de pilha:
     <value>Exceção no processo de injeção: {0}</value>
   </data>
   <data name="Program_ErrorTitle" xml:space="preserve">
-    <value>Erro do FufuLauncher</value>
+    <value>Erro do NanaLauncher</value>
   </data>
   <data name="IniFile_AccessDenied" xml:space="preserve">
     <value>Acesso negado. Verifique se o arquivo ou pasta está definido como "somente leitura" ou tente executar o launcher como administrador.</value>
@@ -4437,7 +4437,7 @@ Detalhes: {0}</value>
     <value>Cancelar instalação</value>
   </data>
   <data name="PluginStoreEmptyHint" xml:space="preserve">
-    <value>Tente outra categoria ou ajuste as palavras-chave da busca</value>
+    <value>Check installed plugins in the plugin manager.</value>
   </data>
   <data name="PluginStoreResetFilters" xml:space="preserve">
     <value>Redefinir filtros</value>
@@ -4953,7 +4953,7 @@ Detalhes: {0}</value>
     <value>Documento PDF</value>
   </data>
   <data name="DataPage_Exporting" xml:space="preserve">
-    <value>Criando relatório de análise do FufuLauncher…</value>
+    <value>Criando relatório de análise do NanaLauncher…</value>
   </data>
   <data name="DataPage_Exported" xml:space="preserve">
     <value>Relatório PDF exportado: {0}</value>
@@ -5241,7 +5241,7 @@ Detalhes: {0}</value>
     <value>Nenhum plugin correspondente encontrado</value>
   </data>
   <data name="PluginStoreNoAvailable" xml:space="preserve">
-    <value>Nenhum plugin disponível no momento</value>
+    <value>No public plugins have been published on GitHub yet.</value>
   </data>
   <data name="PluginStoreTotalPlugins" xml:space="preserve">
     <value>Total de {0} plugins</value>
@@ -5250,7 +5250,7 @@ Detalhes: {0}</value>
     <value>Falha na conexão</value>
   </data>
   <data name="PluginStoreLoadFailed" xml:space="preserve">
-    <value>Falha ao carregar a lista de plugins. Tente novamente mais tarde</value>
+    <value>Could not read the public plugin catalog. Check the GitHub connection in settings.</value>
   </data>
   <data name="PluginStoreInstallComplete" xml:space="preserve">
     <value>Instalação concluída</value>
@@ -6123,7 +6123,7 @@ Clique no botão abaixo para abrir o navegador e baixar manualmente.</value>
     <value>Iniciar com o Windows</value>
   </data>
   <data name="RunAtStartupCaption" xml:space="preserve">
-    <value>Iniciar o FufuLauncher automaticamente ao entrar no Windows</value>
+    <value>Iniciar o NanaLauncher automaticamente ao entrar no Windows</value>
   </data>
   <data name="RunAtStartupFailedTitle" xml:space="preserve">
     <value>Não foi possível ativar a inicialização automática</value>
@@ -7403,7 +7403,7 @@ Erro: {0}</value>
     <value>Acesso negado</value>
   </data>
   <data name="BanCheck_KilledMessage" xml:space="preserve">
-    <value>Este dispositivo foi bloqueado e não pode usar o FufuLauncher.{0}{0}UID: {1}{0}Motivo: {2}{0}{0}Se você acredita que isso foi um engano, acesse o link abaixo para enviar uma apelação (se o UID aparecer como "-", deixe em branco no formulário):{0}{3}{0}{0}Deseja abrir a página de apelação agora? Escolher "Não" fechará o launcher.</value>
+    <value>Este dispositivo foi bloqueado e não pode usar o NanaLauncher.{0}{0}UID: {1}{0}Motivo: {2}{0}{0}Se você acredita que isso foi um engano, acesse o link abaixo para enviar uma apelação (se o UID aparecer como "-", deixe em branco no formulário):{0}{3}{0}{0}Deseja abrir a página de apelação agora? Escolher "Não" fechará o launcher.</value>
   </data>
   <data name="BanCheck_RevokedReason" xml:space="preserve">
     <value>acesso revogado pelo servidor</value>
@@ -8736,7 +8736,7 @@ Detalhes: {0}</value>
     <value>Escopo aleatório</value>
   </data>
   <data name="ImageSource_RandomHint" xml:space="preserve">
-    <value>Os botões de seta carregam uma nova imagem aleatória de BlueArchive e a aplicam ao plano de fundo principal.</value>
+    <value>Uses locally cached pictures. Choose Nahida for the built-in wallpaper.</value>
   </data>
   <data name="ImageSource_BingChangeOnStartup" xml:space="preserve">
     <value>Alterar o plano de fundo do Bing ao iniciar</value>
@@ -9222,7 +9222,7 @@ Detalhes: {0}</value>
     <value>Arquivo Nuvem</value>
   </data>
   <data name="CloudSync_AccountFullBtn" xml:space="preserve">
-    <value>Arquivo na Nuvem do FufuLauncher</value>
+    <value>Arquivo na Nuvem do NanaLauncher</value>
   </data>
   <data name="CloudSync_AccountSectionSubtitle" xml:space="preserve">
     <value>Veja o e-mail vinculado, status e segurança</value>
@@ -9261,16 +9261,16 @@ Detalhes: {0}</value>
     <value>{0} conquistas · {1}/{2} total · {3}/{4}</value>
   </data>
   <data name="CloudSync_AchievementNotSignedInMsg" xml:space="preserve">
-    <value>Entre no FufuLauncher Nuvem primeiro.</value>
+    <value>Entre no NanaLauncher Nuvem primeiro.</value>
   </data>
   <data name="CloudSync_AchievementStatusSyncedFormat" xml:space="preserve">
     <value>{1} conquistas sincronizadas de "{0}"</value>
   </data>
   <data name="CloudSync_AchievementTitle" xml:space="preserve">
-    <value>Conquistas · Arquivo Nuvem FufuLauncher</value>
+    <value>Conquistas · Arquivo Nuvem NanaLauncher</value>
   </data>
   <data name="CloudSync_AchievementTooltip" xml:space="preserve">
-    <value>Gerenciar arquivos de conquistas na nuvem do FufuLauncher (Enviar / Importar / Sobrescrever / Excluir)</value>
+    <value>Gerenciar arquivos de conquistas na nuvem do NanaLauncher (Enviar / Importar / Sobrescrever / Excluir)</value>
   </data>
   <data name="CloudSync_AchievementUploadBtn" xml:space="preserve">
     <value>Enviar conquistas atuais</value>
@@ -9330,7 +9330,7 @@ Detalhes: {0}</value>
     <value>Entre para salvar e sincronizar conquistas e histórico de orações entre dispositivos.</value>
   </data>
   <data name="CloudSync_AuthTitle" xml:space="preserve">
-    <value>Entrar ou registrar no FufuLauncher Nuvem</value>
+    <value>Entrar ou registrar no NanaLauncher Nuvem</value>
   </data>
   <data name="CloudSync_AutoLoginDesc" xml:space="preserve">
     <value>Sessão salva com segurança neste dispositivo</value>
@@ -9381,7 +9381,7 @@ Detalhes: {0}</value>
     <value>Verificação de segurança</value>
   </data>
   <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>Verificação - FufuLauncher</value>
+    <value>Verificação - NanaLauncher</value>
   </data>
   <data name="CloudSync_CloseBtn" xml:space="preserve">
     <value>Fechar</value>
@@ -9453,7 +9453,7 @@ Detalhes: {0}</value>
     <value>Nenhum registro local de desafio encontrado para o escopo selecionado.</value>
   </data>
   <data name="CloudSync_CycleChallengeNotSignedInMsg" xml:space="preserve">
-    <value>Faça login no Arquivo na Nuvem FufuLauncher antes de enviar ou sincronizar registros de desafios.</value>
+    <value>Faça login no Arquivo na Nuvem NanaLauncher antes de enviar ou sincronizar registros de desafios.</value>
   </data>
   <data name="CloudSync_CycleChallengeSourceAllUids" xml:space="preserve">
     <value>Todos os UIDs ({0} registros)</value>
@@ -9465,7 +9465,7 @@ Detalhes: {0}</value>
     <value>UID {0} (Abismo {1} / Teatro {2} / Estígio {3})</value>
   </data>
   <data name="CloudSync_CycleChallengeTitle" xml:space="preserve">
-    <value>Desafio periódico · Arquivo na Nuvem FufuLauncher</value>
+    <value>Desafio periódico · Arquivo na Nuvem NanaLauncher</value>
   </data>
   <data name="CloudSync_CycleChallengeUploadBtn" xml:space="preserve">
     <value>Enviar desafios selecionados para a nuvem</value>
@@ -9681,13 +9681,13 @@ Detalhes: {0}</value>
     <value>Nenhum registro válido para esta conta.</value>
   </data>
   <data name="CloudSync_GachaNotSignedInMsg" xml:space="preserve">
-    <value>Entre no FufuLauncher Nuvem primeiro.</value>
+    <value>Entre no NanaLauncher Nuvem primeiro.</value>
   </data>
   <data name="CloudSync_GachaSourceHeader" xml:space="preserve">
     <value>Conta local para enviar</value>
   </data>
   <data name="CloudSync_GachaTitle" xml:space="preserve">
-    <value>Análise de Orações · FufuLauncher Nuvem</value>
+    <value>Análise de Orações · NanaLauncher Nuvem</value>
   </data>
   <data name="CloudSync_GachaToolbarBtn" xml:space="preserve">
     <value>Nuvem</value>
@@ -9753,7 +9753,7 @@ Detalhes: {0}</value>
     <value>Sair</value>
   </data>
   <data name="CloudSync_LogoutConfirmText" xml:space="preserve">
-    <value>Sair da conta FufuLauncher Nuvem neste dispositivo?</value>
+    <value>Sair da conta NanaLauncher Nuvem neste dispositivo?</value>
   </data>
   <data name="CloudSync_LogoutRevokeAllCheck" xml:space="preserve">
     <value>Também desconectar outros dispositivos</value>
@@ -9855,7 +9855,7 @@ Detalhes: {0}</value>
     <value>Desconectado</value>
   </data>
   <data name="CloudSync_NotSignedInDialogTitle" xml:space="preserve">
-    <value>Desconectado do FufuLauncher Nuvem</value>
+    <value>Desconectado do NanaLauncher Nuvem</value>
   </data>
   <data name="CloudSync_OpenBtn" xml:space="preserve">
     <value>Abrir</value>
@@ -9945,7 +9945,7 @@ Detalhes: {0}</value>
     <value>O download mescla de forma aditiva com os registros locais: o tempo existente nunca diminui e intervalos repetidos são removidos automaticamente.</value>
   </data>
   <data name="CloudSync_PlayTimeNotSignedInMsg" xml:space="preserve">
-    <value>Faça login primeiro no Arquivo Nuvem FufuLauncher para enviar ou sincronizar registros de tempo de jogo.</value>
+    <value>Faça login primeiro no Arquivo Nuvem NanaLauncher para enviar ou sincronizar registros de tempo de jogo.</value>
   </data>
   <data name="CloudSync_PlayTimeSyncBtn" xml:space="preserve">
     <value>Sincronizar Nuvem</value>
@@ -9954,7 +9954,7 @@ Detalhes: {0}</value>
     <value>Enviar ou mesclar aditivamente arquivos de tempo de jogo na nuvem</value>
   </data>
   <data name="CloudSync_PlayTimeTitle" xml:space="preserve">
-    <value>Tempo de jogo · Arquivo Nuvem FufuLauncher</value>
+    <value>Tempo de jogo · Arquivo Nuvem NanaLauncher</value>
   </data>
   <data name="CloudSync_PlayTimeUploadBtn" xml:space="preserve">
     <value>Enviar tempo de jogo atual</value>
@@ -10083,7 +10083,7 @@ Detalhes: {0}</value>
     <value>Gerencie sua conta na nuvem, cotas diárias e sincronize conquistas e orações</value>
   </data>
   <data name="CloudSync_SettingsTitle" xml:space="preserve">
-    <value>Arquivo na Nuvem do FufuLauncher</value>
+    <value>Arquivo na Nuvem do NanaLauncher</value>
   </data>
   <data name="CloudSync_SizeSummaryFormat" xml:space="preserve">
     <value>{0} (original {1})</value>
@@ -10170,7 +10170,7 @@ Detalhes: {0}</value>
     <value>Histórico de Orações</value>
   </data>
   <data name="CloudSync_WindowTitle" xml:space="preserve">
-    <value>Arquivo na Nuvem do FufuLauncher</value>
+    <value>Arquivo na Nuvem do NanaLauncher</value>
   </data>
   <data name="CloudSync_NavHutao" xml:space="preserve">
     <value>Hutao Cloud</value>
@@ -10191,7 +10191,7 @@ Detalhes: {0}</value>
     <value>Aviso sobre conquistas: o Hutao Cloud não oferece suporte à sincronização de conquistas. Continue usando a janela de Conquistas ou Arquivos na Nuvem para fazer backup, exportar ou importar perfis de conquistas.</value>
   </data>
   <data name="HutaoSync_FufuRequiredBannerTitle" xml:space="preserve">
-    <value>Entre e desbloqueie o Arquivo na Nuvem do FufuLauncher para transferir</value>
+    <value>Entre e desbloqueie o Arquivo na Nuvem do NanaLauncher para transferir</value>
   </data>
   <data name="HutaoSync_FufuRequiredBannerMsg" xml:space="preserve">
     <value>Aqui você pode gerenciar conta Hutao Cloud, estatísticas e apoio. Para sincronizar com arquivos na nuvem do FufuLauncher, entre em Conta e Segurança.</value>
@@ -10287,25 +10287,25 @@ Detalhes: {0}</value>
     <value>Selecionar / Desmarcar tudo</value>
   </data>
   <data name="HutaoSync_TargetSlotHeader" xml:space="preserve">
-    <value>Nome do novo arquivo na nuvem do FufuLauncher</value>
+    <value>Nome do novo arquivo na nuvem do NanaLauncher</value>
   </data>
   <data name="HutaoSync_TargetSlotPlaceholder" xml:space="preserve">
     <value>Apenas letras, números, sublinhados, hifens ou pontos</value>
   </data>
   <data name="HutaoSync_PickExistingSlotHeader" xml:space="preserve">
-    <value>Arquivo na nuvem de orações do FufuLauncher existente</value>
+    <value>Arquivo na nuvem de orações do NanaLauncher existente</value>
   </data>
   <data name="HutaoSync_PickExistingSlotPlaceholder" xml:space="preserve">
-    <value>Selecionar arquivo na nuvem FufuLauncher existente</value>
+    <value>Selecionar arquivo na nuvem NanaLauncher existente</value>
   </data>
   <data name="HutaoSync_MergeExistingCheck" xml:space="preserve">
-    <value>Mesclar e manter registros existentes neste arquivo na nuvem do FufuLauncher (Recomendado)</value>
+    <value>Mesclar e manter registros existentes neste arquivo na nuvem do NanaLauncher (Recomendado)</value>
   </data>
   <data name="HutaoSync_PullEmptyHint" xml:space="preserve">
     <value>Clique em 'Carregar lista do Hutao Cloud' acima para ver os personagens salvos no Hutao Cloud</value>
   </data>
   <data name="HutaoSync_PullActionBtn" xml:space="preserve">
-    <value>Sincronizar para Arquivo na Nuvem do FufuLauncher</value>
+    <value>Sincronizar para Arquivo na Nuvem do NanaLauncher</value>
   </data>
   <data name="HutaoSync_DeleteHutaoUidBtn" xml:space="preserve">
     <value>Excluir do Hutao</value>
@@ -10326,7 +10326,7 @@ Detalhes: {0}</value>
     <value>Selecione um arquivo de orações na nuvem do FufuLauncher, carregue os registros dos personagens e envie ao Hutao Cloud.</value>
   </data>
   <data name="HutaoSync_SelectFufuGachaArchivePlaceholder" xml:space="preserve">
-    <value>Selecionar arquivo de orações do FufuLauncher</value>
+    <value>Selecionar arquivo de orações do NanaLauncher</value>
   </data>
   <data name="HutaoSync_RefreshFufuArchiveBtn" xml:space="preserve">
     <value>Atualizar lista</value>
@@ -10335,7 +10335,7 @@ Detalhes: {0}</value>
     <value>Carregar conteúdo do arquivo</value>
   </data>
   <data name="HutaoSync_PushGachaEmptyHint" xml:space="preserve">
-    <value>Ao selecionar um arquivo na nuvem do FufuLauncher o conteúdo será lido automaticamente.</value>
+    <value>Ao selecionar um arquivo na nuvem do NanaLauncher o conteúdo será lido automaticamente.</value>
   </data>
   <data name="HutaoSync_PushGachaActionBtn" xml:space="preserve">
     <value>Enviar selecionados para o Hutao Cloud</value>
@@ -10347,10 +10347,10 @@ Detalhes: {0}</value>
     <value>Selecione um arquivo na nuvem de desafios periódicos do FufuLauncher para carregar os registros automaticamente (suporta envio apenas do Abismo do Espiral e do Teatro Imaginário do período atual). O Hutao Cloud aceita envios somente para estatísticas globais e não oferece download ou restauração de registros pessoais; seus backups pessoais permanecem nos Arquivos na Nuvem do FufuLauncher.</value>
   </data>
   <data name="HutaoSync_SelectFufuChallengeArchivePlaceholder" xml:space="preserve">
-    <value>Selecionar arquivo de desafios FufuLauncher</value>
+    <value>Selecionar arquivo de desafios NanaLauncher</value>
   </data>
   <data name="HutaoSync_ChallengeInspectEmptyHint" xml:space="preserve">
-    <value>Ao selecionar um arquivo de desafios do FufuLauncher o conteúdo será lido automaticamente.</value>
+    <value>Ao selecionar um arquivo de desafios do NanaLauncher o conteúdo será lido automaticamente.</value>
   </data>
   <data name="HutaoSync_ChallengeActionBtn" xml:space="preserve">
     <value>Enviar selecionados para o Hutao Cloud</value>
@@ -10425,16 +10425,16 @@ Detalhes: {0}</value>
     <value>Histórico de orações carregado para {0} personagem(ns) no Hutao Cloud</value>
   </data>
   <data name="HutaoSync_MsgFufuUigfLoadedFormat" xml:space="preserve">
-    <value>Registros de orações de {0} personagem(ns) carregados do Arquivo na Nuvem do FufuLauncher</value>
+    <value>Registros de orações de {0} personagem(ns) carregados do Arquivo na Nuvem do NanaLauncher</value>
   </data>
   <data name="HutaoSync_MsgFufuChallengeLoadedFormat" xml:space="preserve">
-    <value>{0} registro(s) carregados do arquivo na nuvem do FufuLauncher</value>
+    <value>{0} registro(s) carregados do arquivo na nuvem do NanaLauncher</value>
   </data>
   <data name="HutaoSync_MsgDeleteUidSuccessFormat" xml:space="preserve">
     <value>{1} registros de orações do UID {0} excluídos do Hutao Cloud</value>
   </data>
   <data name="HutaoSync_MsgPullGachaSuccess" xml:space="preserve">
-    <value>{1} registro(s) de oração de {0} personagem(ns) salvo(s) no Arquivo na Nuvem do FufuLauncher '{2}' ({3} no total). Você pode exportá-lo ou importá-lo na página Arquivos na Nuvem.</value>
+    <value>{1} registro(s) de oração de {0} personagem(ns) salvo(s) no Arquivo na Nuvem do NanaLauncher '{2}' ({3} no total). Você pode exportá-lo ou importá-lo na página Arquivos na Nuvem.</value>
   </data>
   <data name="HutaoSync_MsgPushGachaSuccess" xml:space="preserve">
     <value>{1} novos registros de orações de {0} personagem(ns) enviados ao Hutao Cloud</value>
@@ -10494,16 +10494,16 @@ Detalhes: {0}</value>
     <value>Entre na sua conta Hutao Cloud primeiro</value>
   </data>
   <data name="HutaoSync_ErrFufuLoginRequired" xml:space="preserve">
-    <value>Entre primeiro na sua conta do Arquivo na Nuvem do FufuLauncher em Conta e Segurança</value>
+    <value>Entre primeiro na sua conta do Arquivo na Nuvem do NanaLauncher em Conta e Segurança</value>
   </data>
   <data name="HutaoSync_ErrSelectUidFirst" xml:space="preserve">
     <value>Selecione pelo menos um UID de personagem</value>
   </data>
   <data name="HutaoSync_ErrSelectFufuArchive" xml:space="preserve">
-    <value>Selecione primeiro um arquivo na nuvem do FufuLauncher</value>
+    <value>Selecione primeiro um arquivo na nuvem do NanaLauncher</value>
   </data>
   <data name="HutaoSync_ErrArchiveNoValidRecords" xml:space="preserve">
-    <value>Nenhum registro válido no arquivo na nuvem do FufuLauncher selecionado</value>
+    <value>Nenhum registro válido no arquivo na nuvem do NanaLauncher selecionado</value>
   </data>
   <data name="HutaoSync_ErrNoHutaoGachaData" xml:space="preserve">
     <value>Nenhum histórico de orações disponível para download encontrado no Hutao Cloud</value>
@@ -10791,7 +10791,7 @@ Detalhes: {0}</value>
     <value>Veja estatísticas globais do Abismo do Espiral e do Teatro Imaginário sem entrar no Hutao Cloud. Escolha um personagem vinculado para ver também sua classificação pessoal do período atual.</value>
   </data>
   <data name="HutaoSync_PullConflictMsgFormat" xml:space="preserve">
-    <value>O arquivo na nuvem do FufuLauncher '{0}' já existe. Como deseja prosseguir?</value>
+    <value>O arquivo na nuvem do NanaLauncher '{0}' já existe. Como deseja prosseguir?</value>
   </data>
   <data name="HutaoSync_StatsCatTheater" xml:space="preserve">
     <value>Presença no Teatro</value>
@@ -10803,7 +10803,7 @@ Detalhes: {0}</value>
     <value>Total de envios</value>
   </data>
   <data name="HutaoSync_PullSaveModeExisting" xml:space="preserve">
-    <value>Sincronizar com arquivo na nuvem do FufuLauncher existente</value>
+    <value>Sincronizar com arquivo na nuvem do NanaLauncher existente</value>
   </data>
   <data name="HutaoSync_StatsRoleCombatRecordCountFormat" xml:space="preserve">
     <value>{0} amostras</value>
@@ -10818,7 +10818,7 @@ Detalhes: {0}</value>
     <value>Atualizado</value>
   </data>
   <data name="HutaoSync_PullSaveModeNew" xml:space="preserve">
-    <value>Criar novo arquivo na nuvem do FufuLauncher</value>
+    <value>Criar novo arquivo na nuvem do NanaLauncher</value>
   </data>
   <data name="HutaoSync_StatsCatAttend" xml:space="preserve">
     <value>Presença no Abismo</value>
@@ -10878,7 +10878,7 @@ Detalhes: {0}</value>
     <value>Amostras Teatro</value>
   </data>
   <data name="HutaoSync_PullConflictTitle" xml:space="preserve">
-    <value>Arquivo na nuvem do FufuLauncher já existe</value>
+    <value>Arquivo na nuvem do NanaLauncher já existe</value>
   </data>
   <data name="HutaoSync_StatsFloorFormat" xml:space="preserve">
     <value>Andar {0}</value>
@@ -10887,13 +10887,13 @@ Detalhes: {0}</value>
     <value>C{0} {1}</value>
   </data>
   <data name="HutaoSync_PullNoExistingHint" xml:space="preserve">
-    <value>Nenhum arquivo de orações do FufuLauncher encontrado; um novo arquivo na nuvem será criado.</value>
+    <value>Nenhum arquivo de orações do NanaLauncher encontrado; um novo arquivo na nuvem será criado.</value>
   </data>
   <data name="HutaoSync_StatsPeriodLast" xml:space="preserve">
     <value>Anterior</value>
   </data>
   <data name="HutaoSync_PullSaveModeHeader" xml:space="preserve">
-    <value>Modo do arquivo na nuvem do FufuLauncher</value>
+    <value>Modo do arquivo na nuvem do NanaLauncher</value>
   </data>
   <data name="HutaoSync_StatsTitle" xml:space="preserve">
     <value>Estatísticas Globais e Ranking Hutao Cloud</value>
@@ -11624,7 +11624,7 @@ Detalhes: {0}</value>
     <value>Resgatar agora</value>
   </data>
   <data name="MiyousheShop_PlanHint" xml:space="preserve">
-    <value>Os planos agendados enviam uma solicitação para 1 item na abertura da venda. Mantenha o FufuLauncher aberto ou na bandeja do sistema.</value>
+    <value>Os planos agendados enviam uma solicitação para 1 item na abertura da venda. Mantenha o NanaLauncher aberto ou na bandeja do sistema.</value>
   </data>
   <data name="MiyousheShop_EmptyPlans" xml:space="preserve">
     <value>Não há planos de resgate.</value>
@@ -11949,7 +11949,7 @@ Falha ao carregar bio.</value>
     <value>Falha ao buscar colaboradores. Verifique sua conexão de rede ou o status da API.</value>
   </data>
   <data name="About_WindowTitle" xml:space="preserve">
-    <value>Sobre o FufuLauncher</value>
+    <value>Sobre o NanaLauncher</value>
   </data>
   <data name="Account_CannotExtractId" xml:space="preserve">
     <value>Não foi possível extrair o ID da conta</value>
@@ -12217,7 +12217,7 @@ Continuar?</value>
     <value>Pronto após reiniciar</value>
   </data>
   <data name="Agreement_WelcomeTitle" xml:space="preserve">
-    <value>Bem-vindo ao FufuLauncher</value>
+    <value>Bem-vindo ao NanaLauncher</value>
   </data>
   <data name="App_UpdateNoticeTitle_Format" xml:space="preserve">
     <value>Notas da atualização - v{0}</value>
@@ -13164,7 +13164,7 @@ Usuários do Servidor Global ainda podem importar o histórico de orações usan
     <value>Listado na lista de permissões de confiança da plataforma: {0}</value>
   </data>
   <data name="ModTrust_ReasonTrustedPlatform_Format" xml:space="preserve">
-    <value>Assinado pela AC de assinatura de código do FufuLauncher: {0}</value>
+    <value>Assinado pela AC de assinatura de código do NanaLauncher: {0}</value>
   </data>
   <data name="ModTrust_ReasonUnsigned" xml:space="preserve">
     <value>Não assinado: não é possível verificar o editor</value>
@@ -13317,7 +13317,7 @@ Usuários do Servidor Global ainda podem importar o histórico de orações usan
     <value>Aviso de uso elevado da CPU desativado</value>
   </data>
   <data name="Settings_IndependentDeploymentDesc" xml:space="preserve">
-    <value>Esta implantação independente é desenvolvida e fornecida de forma autônoma por um colaborador via PR. O FufuLauncher não oferece garantias quanto à segurança, estabilidade ou manutenção contínua; avalie os riscos por conta própria.
+    <value>Esta implantação independente é desenvolvida e fornecida de forma autônoma por um colaborador via PR. O NanaLauncher não oferece garantias quanto à segurança, estabilidade ou manutenção contínua; avalie os riscos por conta própria.
 
 Continuar para a página do projeto?</value>
   </data>
@@ -13328,7 +13328,7 @@ Continuar para a página do projeto?</value>
     <value>Ver o status operacional de todos os serviços em GitHub</value>
   </data>
   <data name="StarPrompt_Title" xml:space="preserve">
-    <value>Apoie o FufuLauncher</value>
+    <value>Apoie o NanaLauncher</value>
   </data>
   <data name="Startup_ErrOpenRegistryKey" xml:space="preserve">
     <value>Não foi possível abrir a chave de inicialização no Registro</value>
@@ -13349,7 +13349,7 @@ Continuar para a página do projeto?</value>
     <value>Não foi possível acessar o servidor de atualizações no momento; a verificação foi ignorada.</value>
   </data>
   <data name="UpdateService_UpToDate" xml:space="preserve">
-    <value>O FufuLauncher está atualizado.</value>
+    <value>O NanaLauncher está atualizado.</value>
   </data>
   <data name="Yae_ErrConfigNotFound_Format" xml:space="preserve">
     <value>Nenhuma configuração do Yae encontrada para esta versão do jogo (hash 0x{0:X8}). Atualize o jogo ou aguarde atualizações de metadados.</value>
@@ -13494,5 +13494,14 @@ Continuar para a página do projeto?</value>
   </data>
   <data name="Mcp_ClientCopyFailed" xml:space="preserve">
     <value>Falha ao copiar o trecho de configuração para a área de transferência.</value>
+  </data>
+  <data name="ImageSource_Nahida" xml:space="preserve">
+    <value>Nahida</value>
+  </data>
+  <data name="ImageSource_NahidaCaption" xml:space="preserve">
+    <value>Sumeru Forest · Built-in wallpaper</value>
+  </data>
+  <data name="Nana_LocalEdition" xml:space="preserve">
+    <value>Original launcher authentication and cloud archives are unavailable in the local edition. Use local import and export.</value>
   </data>
 </root>

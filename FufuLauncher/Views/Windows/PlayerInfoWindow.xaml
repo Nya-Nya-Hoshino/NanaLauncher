@@ -22,7 +22,7 @@
 
         <Grid x:Name="AppTitleBar" Height="32" VerticalAlignment="Top">
             <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="16,0,0,0">
-                <Image Source="/Assets/WindowIcon.ico" Width="16" Height="16" Margin="0,0,12,0" />
+                <Image Source="/Assets/icon.png" Width="16" Height="16" Margin="0,0,12,0" />
                 <TextBlock Text="{helpers:Loc Key=PlayerInfo_Title}"
                            Style="{StaticResource CaptionTextBlockStyle}"
                            FontFamily="{StaticResource AppGlobalFont}" />

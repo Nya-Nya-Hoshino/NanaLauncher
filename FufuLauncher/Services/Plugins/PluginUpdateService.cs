@@ -99,8 +99,13 @@ namespace FufuLauncher.Services
 
                 using (var client = new HttpClient { Timeout = TimeSpan.FromMinutes(2) })
                 {
-                    using var response = await client.GetAsync(ApiEndpoints.PluginProxyUrl,
+                    using var response = await client.GetAsync(NanaRelease.Route(ApiEndpoints.PluginProxyUrl),
                         HttpCompletionOption.ResponseHeadersRead, cancellationToken);
+                    if (response.StatusCode == System.Net.HttpStatusCode.NotFound)
+                    {
+                        logBuilder?.AppendLine("当前 GitHub 版本尚未提供主插件，请查看发布说明。");
+                        return false;
+                    }
                     response.EnsureSuccessStatusCode();
                     using (var stream = await response.Content.ReadAsStreamAsync(cancellationToken))
                     using (var fileStream = new FileStream(tempPath, FileMode.Create, FileAccess.Write, FileShare.None,

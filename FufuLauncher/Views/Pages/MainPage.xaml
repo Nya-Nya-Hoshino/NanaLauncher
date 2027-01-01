@@ -23,11 +23,11 @@
 
             <ResourceDictionary.ThemeDictionaries>
                 <ResourceDictionary x:Key="Light">
-                    <SolidColorBrush x:Key="CustomPanelBackgroundBrush" Color="#E5FFFFFF" />
+                    <SolidColorBrush x:Key="CustomPanelBackgroundBrush" Color="#EDF5FCEB" />
                     <AcrylicBrush
                         x:Key="IosGlassBrush"
-                        FallbackColor="#E5FFFFFF"
-                        TintColor="#FFFFFF"
+                        FallbackColor="#EDF5FCEB"
+                        TintColor="#F5FCEB"
                         TintOpacity="0.6" />
                     <SolidColorBrush x:Key="CardButtonBackgroundBrush" Color="#0D000000" />
                     <SolidColorBrush x:Key="CardButtonHoverBrush" Color="#14000000" />
@@ -36,11 +36,11 @@
                 </ResourceDictionary>
 
                 <ResourceDictionary x:Key="Default">
-                    <SolidColorBrush x:Key="CustomPanelBackgroundBrush" Color="#D9101010" />
+                    <SolidColorBrush x:Key="CustomPanelBackgroundBrush" Color="#E010251F" />
                     <AcrylicBrush
                         x:Key="IosGlassBrush"
-                        FallbackColor="#CC000000"
-                        TintColor="#000000"
+                        FallbackColor="#DF102D24"
+                        TintColor="#102D24"
                         TintOpacity="0.15" />
                     <SolidColorBrush x:Key="CardButtonBackgroundBrush" Color="#1AFFFFFF" />
                     <SolidColorBrush x:Key="CardButtonHoverBrush" Color="#26FFFFFF" />
@@ -49,8 +49,8 @@
                 </ResourceDictionary>
 
                 <ResourceDictionary x:Key="Dark">
-                    <SolidColorBrush x:Key="CustomPanelBackgroundBrush" Color="#D9101010" />
-                    <AcrylicBrush x:Key="IosGlassBrush" FallbackColor="#CC000000" TintColor="#000000"
+                    <SolidColorBrush x:Key="CustomPanelBackgroundBrush" Color="#E010251F" />
+                    <AcrylicBrush x:Key="IosGlassBrush" FallbackColor="#DF102D24" TintColor="#102D24"
                                   TintOpacity="0.15" />
                     <SolidColorBrush x:Key="CardButtonBackgroundBrush" Color="#1AFFFFFF" />
                     <SolidColorBrush x:Key="CardButtonHoverBrush" Color="#26FFFFFF" />
@@ -61,8 +61,8 @@
 
             <AcrylicBrush
                 x:Key="LaunchButtonBackgroundBrush"
-                FallbackColor="#CC000000"
-                TintColor="#000000"
+                FallbackColor="#DF102D24"
+                TintColor="#102D24"
                 TintOpacity="0.15" />
             <SolidColorBrush x:Key="LaunchButtonHoverBrush" Color="#26FFFFFF" />
 

@@ -1,0 +1,11 @@
+# 纳纳启动器 · Beta 2 美术记录
+
+使用内置 imagegen 生成。图标和壁纸原图分别保存在 [icon.png](../FufuLauncher/Assets/icon.png) 和 [bg.png](../FufuLauncher/Assets/bg.png)。PNG 头像、多尺寸 ICO 由透明图标缩放打包。
+
+## 猫猫纳西妲
+
+为纳纳启动器创作一张正方形透明背景 PNG 单体应用图标。图一是用户的姿势参考，图二是原图标的整体构图与画风参考，编辑对象是第二张图。按第二张图的镜头、可爱简洁程度和粗深色手绘描线重画，角色换成《原神》里的草神纳西妲 Nahida，做成同系列的Q版猫猫纳西妲。占画布宽度约90%，居中，完整露出箱子下方，留极少透明边距。保留一只困倦得很幸福的小猫脑袋趴在纸箱沿上、闭眼月牙睫毛、羞红的脸颊、小小的ω嘴、两只小白猫爪搭在箱沿、右侧举起一根弯弯蓬松白猫尾巴。她最明显的辨识特征：蓬松雪白短发，薄荷青绿色渐变发尖，侧马尾，猫耳和藏在白发里的细长精灵耳，头顶一根弯弯的草芽，画面右侧耳边戴纳西妲标志性的翠绿色与金色四叶花叶发夹，额前一枚小绿菱形。新鲜浅绿和白色为主调，粗深墨绿近黑描边，头顶两三颗小嫩绿色四叶星光。一个轮廓简洁的暖棕色瓦楞纸箱，箱子正面有一个小绿芽印章，贴近参考的原画：清爽日系表情包、扁平赛璐璐上色，极简高辨识度，无文字，无蓝蝴蝶结、无水滴符号、无帽子、无棋盘格、无画框、无 app 背景方块。请输出真正有透明 alpha 的一张完整抠图 PNG。
+
+## 须弥林间
+
+Create a new wide 16:9 landscape 2560x1440 illustrated wallpaper for a Windows game launcher, full bleed, no text, no UI. Use the supplied desk scene only as a reference for how the original app places a pool of light and empty space, replace the content completely with the botanical world of Nahida from Genshin Impact. Dreamlike high-end anime environment illustration: a quiet elevated garden sanctuary above Sumeru, forest of giant emerald trees, curling boughs, distant arched white and gold botanical architecture, fine leaf tracery and motes of golden sunlight. A single unmistakable Nahida, the tiny white-haired grass archon with leaf-green eyes, pointed elf ears, white hair fading to mint in an asymmetric side ponytail, white ceremonial dress bordered with gold and jade, is perched on a leafy vine swing holding an open botanical book, with a tiny floating four-leaf glowing sigil over it. Compose her on center-right at 64 percent across and 45 percent down, head and shoulders near the middle-right, silhouette clearly readable, occupying about 48% of image height. She looks down slightly with a quiet happy smile. Painterly 2D cel illustration, airy layered atmospheric perspective, lush canopy and dappled mint light, warm pale gold highlights. Frame her with a few broad dark jade leaves in the corners. Deliberately keep LEFT third and bottom quarter calm, darker and softly painted for launcher overlays and unobstructed typography. Detailed original illustration as a desktop background, no letters, no logos, no UI, no captions, no watermark, no ocean blues. 弥漫柔和的浅草色荧光和金色光尘，纳西妲在树下看书，清雅宁静。

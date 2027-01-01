@@ -365,6 +365,7 @@ public partial class OfficialBackgroundViewModel : ObservableObject
 
         try
         {
+            await _localSettingsService.SaveSettingAsync(LocalSettingsService.NahidaWallpaperKey, false);
             await _localSettingsService.SaveSettingAsync("IsRandomBackgroundEnabled", false);
             await _localSettingsService.SaveSettingAsync("IsBingBackgroundEnabled", false);
             await _localSettingsService.SaveSettingAsync("IsBackgroundSlideshowEnabled", false);

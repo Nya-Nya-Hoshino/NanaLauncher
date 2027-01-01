@@ -253,7 +253,7 @@
     <value>关于</value>
   </data>
   <data name="SectionSecurityAuth" xml:space="preserve">
-    <value>开发者许可认证</value>
+    <value>开发者与插件信任</value>
   </data>
   <data name="ThemeTitle" xml:space="preserve">
     <value>应用主题</value>
@@ -928,7 +928,7 @@
     <value>关于我们</value>
   </data>
   <data name="SecurityAuthCaption" xml:space="preserve">
-    <value>通过开发者许可认证获取部分特殊功能的使用权限</value>
+    <value>本地版暂不支持芙芙原站的开发者认证和临时授权。可在下方管理本地插件信任。</value>
   </data>
   <data name="SecurityAuthBtn" xml:space="preserve">
     <value>进行开发者许可认证</value>
@@ -1510,7 +1510,7 @@
     <value>自定义名称(不含 .lnk,留空用默认)</value>
   </data>
   <data name="Desc_ShortcutDescription" xml:space="preserve">
-    <value>通过FufuLauncher注入启动原神</value>
+    <value>通过NanaLauncher注入启动原神</value>
   </data>
   <data name="Title_ShortcutCreated" xml:space="preserve">
     <value>快捷方式已创建</value>
@@ -2407,13 +2407,13 @@
     <value>资源管理</value>
   </data>
   <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>玩家论坛、交流分享与问题反馈</value>
+    <value>项目反馈与米游社</value>
   </data>
   <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>进入玩家论坛，交流游戏心得与获取帮助</value>
+    <value>查看已知问题，提交建议或错误报告</value>
   </data>
   <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
+    <value>GitHub 反馈</value>
   </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>浏览视频与管理本地过场动画</value>
@@ -5083,7 +5083,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>没有找到匹配的插件</value>
   </data>
   <data name="PluginStoreNoAvailable" xml:space="preserve">
-    <value>暂无可用的插件</value>
+    <value>GitHub 暂无公开插件，可继续使用本地插件。</value>
   </data>
   <data name="PluginStoreTotalPlugins" xml:space="preserve">
     <value>共 {0} 个插件</value>
@@ -5092,7 +5092,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>连接失败</value>
   </data>
   <data name="PluginStoreLoadFailed" xml:space="preserve">
-    <value>加载插件列表失败，请稍后重试</value>
+    <value>读取 GitHub 公开插件目录失败，请在设置中测试 GitHub 连接。</value>
   </data>
   <data name="PluginStoreInstallComplete" xml:space="preserve">
     <value>安装完成</value>
@@ -5283,7 +5283,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>私密插件</value>
   </data>
   <data name="PluginStorePrivatePluginTooltip" xml:space="preserve">
-    <value>Beta 1 仅支持 GitHub 公开插件。</value>
+    <value>Beta 2 仅支持 GitHub 公开插件。</value>
   </data>
   <data name="PluginStorePrivateBadge" xml:space="preserve">
     <value>私密</value>
@@ -5295,7 +5295,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>取消安装</value>
   </data>
   <data name="PluginStoreEmptyHint" xml:space="preserve">
-    <value>换个分类，或调整一下搜索关键词试试</value>
+    <value>可在插件管理页查看本地插件。</value>
   </data>
   <data name="PluginStoreResetFilters" xml:space="preserve">
     <value>重置筛选</value>
@@ -5811,7 +5811,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>PDF文档</value>
   </data>
   <data name="DataPage_Exporting" xml:space="preserve">
-    <value>正在生成FufuLauncher数据分析报告…</value>
+    <value>正在生成NanaLauncher数据分析报告…</value>
   </data>
   <data name="DataPage_Exported" xml:space="preserve">
     <value>PDF报告已导出：{0}</value>
@@ -9188,7 +9188,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>切换角色</value>
   </data>
   <data name="BgSourceRandomBackground" xml:space="preserve">
-    <value>随机 BlueArchive 图</value>
+    <value>本地缓存</value>
   </data>
   <data name="BgSourceRandomModeAll" xml:space="preserve">
     <value>全局随机（约70%是大厅、30%是剧情CG）</value>
@@ -9212,7 +9212,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>官方背景</value>
   </data>
   <data name="ImageSource_SourceRandom" xml:space="preserve">
-    <value>随机 BlueArchive</value>
+    <value>本地缓存</value>
   </data>
   <data name="ImageSource_SourceBing" xml:space="preserve">
     <value>Bing 壁纸</value>
@@ -9236,7 +9236,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>随机范围</value>
   </data>
   <data name="ImageSource_RandomHint" xml:space="preserve">
-    <value>左右按钮会拉取一张新的随机 BlueArchive 图片并应用为主背景。</value>
+    <value>从本机已有缓存中读取图片。点击纳西妲图标可恢复内置壁纸。</value>
   </data>
   <data name="ImageSource_BingChangeOnStartup" xml:space="preserve">
     <value>启动时更换 Bing 壁纸</value>
@@ -10049,7 +10049,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>成就追踪 -旧版云存档管理</value>
   </data>
   <data name="CloudSync_AchievementTooltip" xml:space="preserve">
-    <value>管理 FufuLauncher 云端成就存档（上传 / 导入 / 覆盖 / 删除）</value>
+    <value>管理 NanaLauncher 云端成就存档（上传 / 导入 / 覆盖 / 删除）</value>
   </data>
   <data name="CloudSync_AchievementUploadBtn" xml:space="preserve">
     <value>上传当前成就进度到云端</value>
@@ -10160,7 +10160,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>安全验证</value>
   </data>
   <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>安全验证 -FufuLauncher</value>
+    <value>安全验证 · 纳纳启动器</value>
   </data>
   <data name="CloudSync_CloseBtn" xml:space="preserve">
     <value>关闭</value>
@@ -11967,7 +11967,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>获取贡献者失败，请检查网络连接或 API 状态</value>
   </data>
   <data name="About_WindowTitle" xml:space="preserve">
-    <value>关于 FufuLauncher</value>
+    <value>关于纳纳启动器</value>
   </data>
   <data name="Account_CannotExtractId" xml:space="preserve">
     <value>无法提取账户 ID</value>
@@ -13367,7 +13367,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>查看 GitHub 上的所有服务运行状态</value>
   </data>
   <data name="StarPrompt_Title" xml:space="preserve">
-    <value>支持 FufuLauncher</value>
+    <value>支持 NanaLauncher</value>
   </data>
   <data name="Startup_ErrOpenRegistryKey" xml:space="preserve">
     <value>无法打开启动项注册表键</value>
@@ -14202,7 +14202,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>报告元数据</value>
   </data>
   <data name="DataCenterPdf_ExportedFmt" xml:space="preserve">
-    <value>导出时间：{0}  ·  FufuLauncher {1}</value>
+    <value>导出时间：{0}  ·  NanaLauncher {1}</value>
   </data>
   <data name="DataCenterPdf_SnapshotFmt" xml:space="preserve">
     <value>数据快照：{0}</value>
@@ -14217,7 +14217,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>01  核心总览    02  角色分析    03  深境螺旋    04  幽境危战    05  祈愿与复刻    06  方法论说明</value>
   </data>
   <data name="DataCenterPdf_FooterCover" xml:space="preserve">
-    <value>FufuLauncher · 数据中心分析</value>
+    <value>NanaLauncher · 数据中心分析</value>
   </data>
   <data name="DataCenterPdf_OverviewTitle" xml:space="preserve">
     <value>核心总览</value>
@@ -14304,7 +14304,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>如何合理参考本报告中的统计数据。</value>
   </data>
   <data name="DataCenterPdf_PreparedBy" xml:space="preserve">
-    <value>由 FufuLauncher · 数据中心 生成</value>
+    <value>由 NanaLauncher · 数据中心 生成</value>
   </data>
   <data name="DataCenterPdf_PageFmt" xml:space="preserve">
     <value>第 </value>
@@ -14425,5 +14425,14 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="GameRole_Server_Irminsul" xml:space="preserve">
     <value>世界树</value>
+  </data>
+  <data name="ImageSource_Nahida" xml:space="preserve">
+    <value>纳西妲</value>
+  </data>
+  <data name="ImageSource_NahidaCaption" xml:space="preserve">
+    <value>须弥林间 · 内置壁纸</value>
+  </data>
+  <data name="Nana_LocalEdition" xml:space="preserve">
+    <value>本地版暂不支持原站认证和云存档。可在对应页面导入或导出本地数据。</value>
   </data>
 </root>

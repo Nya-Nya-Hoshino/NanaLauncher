@@ -30,8 +30,8 @@
                 </Grid.ColumnDefinitions>
 
                 <StackPanel Grid.Column="0" VerticalAlignment="Center" Spacing="16">
-                    <Image Source="/Assets/WindowIcon.ico" Width="80" Height="80" HorizontalAlignment="Left" />
-                    <TextBlock Text="纳纳启动器 · Beta 1" FontSize="28" FontWeight="Bold" />
+                    <Image Source="/Assets/icon.png" Width="80" Height="80" HorizontalAlignment="Left" />
+                    <TextBlock Text="纳纳启动器 · Beta 2" FontSize="28" FontWeight="Bold" />
                     <TextBlock x:Name="VersionText" Text="Version ..." FontSize="14"
                                Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
                 </StackPanel>

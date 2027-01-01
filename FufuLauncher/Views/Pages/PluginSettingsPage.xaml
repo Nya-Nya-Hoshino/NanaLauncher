@@ -14,7 +14,7 @@
         <ResourceDictionary>
             <ResourceDictionary.ThemeDictionaries>
                 <ResourceDictionary x:Key="Light">
-                    <AcrylicBrush x:Key="BatchActionAcrylicBrush" FallbackColor="#F2FFFFFF" TintColor="#FFFFFF"
+                    <AcrylicBrush x:Key="BatchActionAcrylicBrush" FallbackColor="#F2FFFFFF" TintColor="#F5FCEB"
                                   TintOpacity="0.5" TintLuminosityOpacity="0.85" />
                 </ResourceDictionary>
                 <ResourceDictionary x:Key="Default">
@@ -468,7 +468,7 @@
                         <ColumnDefinition Width="Auto" />
                     </Grid.ColumnDefinitions>
 
-                    <Image Source="/Assets/WindowIcon.ico" Width="42" Height="42" VerticalAlignment="Center"
+                    <Image Source="/Assets/icon.png" Width="42" Height="42" VerticalAlignment="Center"
                            Stretch="Uniform" />
 
                     <StackPanel Grid.Column="1" Margin="16,0,0,0" VerticalAlignment="Center">

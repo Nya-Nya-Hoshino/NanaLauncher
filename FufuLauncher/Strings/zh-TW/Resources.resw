@@ -329,7 +329,7 @@
     <value>關於</value>
   </data>
   <data name="SectionSecurityAuth" xml:space="preserve">
-    <value>開發者授權認證</value>
+    <value>Developer and plugin trust</value>
   </data>
   <data name="ThemeTitle" xml:space="preserve">
     <value>應用程式主題</value>
@@ -914,7 +914,7 @@
     <value>關於我們</value>
   </data>
   <data name="SecurityAuthCaption" xml:space="preserve">
-    <value>透過開發者授權認證取得部分特殊功能的使用權限</value>
+    <value>Developer verification is unavailable in the local edition. Manage local plugin trust below.</value>
   </data>
   <data name="SecurityAuthBtn" xml:space="preserve">
     <value>進行開發者授權認證</value>
@@ -1359,7 +1359,7 @@
     <value>快捷啟動原神.lnk</value>
   </data>
   <data name="Desc_ShortcutDescription" xml:space="preserve">
-    <value>透過FufuLauncher注入啟動原神</value>
+    <value>透過NanaLauncher注入啟動原神</value>
   </data>
   <data name="Title_ShortcutCreated" xml:space="preserve">
     <value>捷徑已建立</value>
@@ -2142,13 +2142,13 @@
     <value>資源管理</value>
   </data>
   <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>玩家論壇、交流分享與問題回饋</value>
+    <value>Project feedback and HoYoLAB</value>
   </data>
   <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>進入玩家論壇，交流遊戲心得與尋求協助</value>
+    <value>View known issues and report bugs on GitHub</value>
   </data>
   <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
+    <value>GitHub Issues</value>
   </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>瀏覽影片及管理本機過場動畫</value>
@@ -2247,7 +2247,7 @@
     <value>支持我們</value>
   </data>
   <data name="StarPrompt_Message" xml:space="preserve">
-    <value>如果您覺得 FufuLauncher 對您有所幫助，不妨前往 GitHub 為專案點亮一個免費的 Star，您的支持是開發的最大動力</value>
+    <value>如果您覺得 NanaLauncher 對您有所幫助，不妨前往 GitHub 為專案點亮一個免費的 Star，您的支持是開發的最大動力</value>
   </data>
   <data name="StarPrompt_GoToGitHub" xml:space="preserve">
     <value>點擊前往 GitHub</value>
@@ -4369,7 +4369,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>注入處理程序發生異常: {0}</value>
   </data>
   <data name="Program_ErrorTitle" xml:space="preserve">
-    <value>FufuLauncher 錯誤</value>
+    <value>NanaLauncher 錯誤</value>
   </data>
   <data name="IniFile_AccessDenied" xml:space="preserve">
     <value>拒絕存取，請檢查檔案或資料夾是否被設定為「唯讀」，或者嘗試以系統管理員身分重新執行啟動器</value>
@@ -4437,7 +4437,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>取消安裝</value>
   </data>
   <data name="PluginStoreEmptyHint" xml:space="preserve">
-    <value>換個分類，或調整一下搜尋關鍵字試試</value>
+    <value>Check installed plugins in the plugin manager.</value>
   </data>
   <data name="PluginStoreResetFilters" xml:space="preserve">
     <value>重設篩選</value>
@@ -4953,7 +4953,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>PDF 檔案</value>
   </data>
   <data name="DataPage_Exporting" xml:space="preserve">
-    <value>正在產生 FufuLauncher 資料分析報告…</value>
+    <value>正在產生 NanaLauncher 資料分析報告…</value>
   </data>
   <data name="DataPage_Exported" xml:space="preserve">
     <value>PDF 報告已匯出：{0}</value>
@@ -5241,7 +5241,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>沒有找到相符的插件</value>
   </data>
   <data name="PluginStoreNoAvailable" xml:space="preserve">
-    <value>暫無可用的插件</value>
+    <value>No public plugins have been published on GitHub yet.</value>
   </data>
   <data name="PluginStoreTotalPlugins" xml:space="preserve">
     <value>共 {0} 個插件</value>
@@ -5250,7 +5250,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>連線失敗</value>
   </data>
   <data name="PluginStoreLoadFailed" xml:space="preserve">
-    <value>載入插件列表失敗，請稍後重試</value>
+    <value>Could not read the public plugin catalog. Check the GitHub connection in settings.</value>
   </data>
   <data name="PluginStoreInstallComplete" xml:space="preserve">
     <value>安裝完成</value>
@@ -8734,7 +8734,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>隨機範圍</value>
   </data>
   <data name="ImageSource_RandomHint" xml:space="preserve">
-    <value>左右按鈕會取得一張新的隨機 BlueArchive 圖片並套用為主背景。</value>
+    <value>Uses locally cached pictures. Choose Nahida for the built-in wallpaper.</value>
   </data>
   <data name="ImageSource_BingChangeOnStartup" xml:space="preserve">
     <value>啟動時更換 Bing 桌布</value>
@@ -9220,7 +9220,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>雲端存檔中心</value>
   </data>
   <data name="CloudSync_AccountFullBtn" xml:space="preserve">
-    <value>FufuLauncher 雲端存檔中心</value>
+    <value>NanaLauncher 雲端存檔中心</value>
   </data>
   <data name="CloudSync_AccountSectionSubtitle" xml:space="preserve">
     <value>檢視綁定信箱、保護狀態以及安全選項</value>
@@ -9259,16 +9259,16 @@ UIGF v4.x/3.0/2.x</value>
     <value>成就雲端存檔 {0} 份 - 全庫 {1}/{2} - 空間 {3}/{4}</value>
   </data>
   <data name="CloudSync_AchievementNotSignedInMsg" xml:space="preserve">
-    <value>請先在「FufuLauncher 雲端存檔中心」登入您的雲端存檔帳號，然後再管理雲端成就存檔。</value>
+    <value>請先在「NanaLauncher 雲端存檔中心」登入您的雲端存檔帳號，然後再管理雲端成就存檔。</value>
   </data>
   <data name="CloudSync_AchievementStatusSyncedFormat" xml:space="preserve">
     <value>已從雲端「{0}」同步 {1} 個成就</value>
   </data>
   <data name="CloudSync_AchievementTitle" xml:space="preserve">
-    <value>成就追蹤 - FufuLauncher 雲端存檔管理</value>
+    <value>成就追蹤 - NanaLauncher 雲端存檔管理</value>
   </data>
   <data name="CloudSync_AchievementTooltip" xml:space="preserve">
-    <value>管理 FufuLauncher 雲端成就存檔（上傳 / 匯入 / 覆寫 / 刪除）</value>
+    <value>管理 NanaLauncher 雲端成就存檔（上傳 / 匯入 / 覆寫 / 刪除）</value>
   </data>
   <data name="CloudSync_AchievementUploadBtn" xml:space="preserve">
     <value>上傳目前成就進度到雲端</value>
@@ -9328,7 +9328,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>登入後即可在不同裝置間安全備份與同步成就進度和祈願紀錄。</value>
   </data>
   <data name="CloudSync_AuthTitle" xml:space="preserve">
-    <value>登入或註冊 FufuLauncher 雲端存檔帳號</value>
+    <value>登入或註冊 NanaLauncher 雲端存檔帳號</value>
   </data>
   <data name="CloudSync_AutoLoginDesc" xml:space="preserve">
     <value>已在本機安全儲存登入狀態</value>
@@ -9379,7 +9379,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>安全驗證</value>
   </data>
   <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>安全驗證 - FufuLauncher</value>
+    <value>安全驗證 - NanaLauncher</value>
   </data>
   <data name="CloudSync_CloseBtn" xml:space="preserve">
     <value>關閉</value>
@@ -9451,7 +9451,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>目前所選範圍內尚無可上傳的本機週期挑戰紀錄。</value>
   </data>
   <data name="CloudSync_CycleChallengeNotSignedInMsg" xml:space="preserve">
-    <value>請先登入 FufuLauncher 雲端存檔帳戶，再上傳或同步週期挑戰紀錄。</value>
+    <value>請先登入 NanaLauncher 雲端存檔帳戶，再上傳或同步週期挑戰紀錄。</value>
   </data>
   <data name="CloudSync_CycleChallengeSourceAllUids" xml:space="preserve">
     <value>全部 UID（共 {0} 筆紀錄）</value>
@@ -9463,7 +9463,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>UID {0}（深淵 {1} / 幻想 {2} / 危戰 {3}）</value>
   </data>
   <data name="CloudSync_CycleChallengeTitle" xml:space="preserve">
-    <value>週期挑戰 - FufuLauncher 雲端存檔管理</value>
+    <value>週期挑戰 - NanaLauncher 雲端存檔管理</value>
   </data>
   <data name="CloudSync_CycleChallengeUploadBtn" xml:space="preserve">
     <value>上傳所選週期挑戰紀錄至雲端</value>
@@ -9679,13 +9679,13 @@ UIGF v4.x/3.0/2.x</value>
     <value>所選帳號下暫無有效祈願紀錄可供上傳。</value>
   </data>
   <data name="CloudSync_GachaNotSignedInMsg" xml:space="preserve">
-    <value>請先在「FufuLauncher 雲端存檔中心」登入您的雲端存檔帳號，然後再管理祈願雲端存檔。</value>
+    <value>請先在「NanaLauncher 雲端存檔中心」登入您的雲端存檔帳號，然後再管理祈願雲端存檔。</value>
   </data>
   <data name="CloudSync_GachaSourceHeader" xml:space="preserve">
     <value>選擇要上傳的本機帳號資料</value>
   </data>
   <data name="CloudSync_GachaTitle" xml:space="preserve">
-    <value>祈願分析 - FufuLauncher 雲端存檔管理</value>
+    <value>祈願分析 - NanaLauncher 雲端存檔管理</value>
   </data>
   <data name="CloudSync_GachaToolbarBtn" xml:space="preserve">
     <value>雲端存檔</value>
@@ -9751,7 +9751,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>登出</value>
   </data>
   <data name="CloudSync_LogoutConfirmText" xml:space="preserve">
-    <value>確定要登出目前 FufuLauncher 雲端存檔帳號嗎？登出後將清除本機儲存的登入狀態。</value>
+    <value>確定要登出目前 NanaLauncher 雲端存檔帳號嗎？登出後將清除本機儲存的登入狀態。</value>
   </data>
   <data name="CloudSync_LogoutRevokeAllCheck" xml:space="preserve">
     <value>同時登出其他裝置上的登入狀態</value>
@@ -9853,7 +9853,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>未登入</value>
   </data>
   <data name="CloudSync_NotSignedInDialogTitle" xml:space="preserve">
-    <value>未登入 FufuLauncher 雲端存檔</value>
+    <value>未登入 NanaLauncher 雲端存檔</value>
   </data>
   <data name="CloudSync_OpenBtn" xml:space="preserve">
     <value>開啟</value>
@@ -9943,7 +9943,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>下載匯入採用增量疊加規則：現有本機資料不會減少，僅累計新增遊玩時長並自動對重複時間段去重。</value>
   </data>
   <data name="CloudSync_PlayTimeNotSignedInMsg" xml:space="preserve">
-    <value>請先在 FufuLauncher 雲端存檔中心登入帳戶，再上傳或同步遊戲時長紀錄。</value>
+    <value>請先在 NanaLauncher 雲端存檔中心登入帳戶，再上傳或同步遊戲時長紀錄。</value>
   </data>
   <data name="CloudSync_PlayTimeSyncBtn" xml:space="preserve">
     <value>雲端同步</value>
@@ -9952,7 +9952,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>上傳或增量合併雲端遊戲時長存檔</value>
   </data>
   <data name="CloudSync_PlayTimeTitle" xml:space="preserve">
-    <value>遊戲時長 - FufuLauncher 雲端存檔管理</value>
+    <value>遊戲時長 - NanaLauncher 雲端存檔管理</value>
   </data>
   <data name="CloudSync_PlayTimeUploadBtn" xml:space="preserve">
     <value>上傳目前遊戲時長到雲端</value>
@@ -9976,7 +9976,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>目前帳號已鎖定，暫無法檢視配額或使用擴容碼。請先透過信箱驗證解鎖。</value>
   </data>
   <data name="CloudSync_QuotaNotReadySignIn" xml:space="preserve">
-    <value>請先在「帳號與安全」中登入 FufuLauncher 雲端存檔帳號。</value>
+    <value>請先在「帳號與安全」中登入 NanaLauncher 雲端存檔帳號。</value>
   </data>
   <data name="CloudSync_QuotaOpsLabel" xml:space="preserve">
     <value>今日總操作次數</value>
@@ -10081,7 +10081,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>管理雲端存檔帳號、檢視空間與每日配額，並同步成就與祈願紀錄</value>
   </data>
   <data name="CloudSync_SettingsTitle" xml:space="preserve">
-    <value>FufuLauncher 雲端存檔中心</value>
+    <value>NanaLauncher 雲端存檔中心</value>
   </data>
   <data name="CloudSync_SizeSummaryFormat" xml:space="preserve">
     <value>{0}（原始 {1}）</value>
@@ -10168,7 +10168,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>祈願紀錄</value>
   </data>
   <data name="CloudSync_WindowTitle" xml:space="preserve">
-    <value>FufuLauncher 雲端存檔中心</value>
+    <value>NanaLauncher 雲端存檔中心</value>
   </data>
   <data name="CloudSync_NavHutao" xml:space="preserve">
     <value>胡桃雲</value>
@@ -10177,22 +10177,22 @@ UIGF v4.x/3.0/2.x</value>
     <value>胡桃雲</value>
   </data>
   <data name="HutaoSync_SectionSubtitle" xml:space="preserve">
-    <value>在胡桃雲與您的 FufuLauncher 雲端存檔之間同步祈願與週期挑戰紀錄</value>
+    <value>在胡桃雲與您的 NanaLauncher 雲端存檔之間同步祈願與週期挑戰紀錄</value>
   </data>
   <data name="HutaoSync_BridgeRuleTitle" xml:space="preserve">
     <value>同步方式說明</value>
   </data>
   <data name="HutaoSync_BridgeRuleDesc" xml:space="preserve">
-    <value>從胡桃雲取得的資料將儲存至您的 FufuLauncher 雲端存檔，之後可在「雲端存檔」中匯出儲存或匯入軟體。上傳至胡桃雲時也會直接讀取您在 FufuLauncher 雲端儲存的存檔。</value>
+    <value>從胡桃雲取得的資料將儲存至您的 NanaLauncher 雲端存檔，之後可在「雲端存檔」中匯出儲存或匯入軟體。上傳至胡桃雲時也會直接讀取您在 NanaLauncher 雲端儲存的存檔。</value>
   </data>
   <data name="HutaoSync_AchievementNotice" xml:space="preserve">
     <value>成就備份說明：胡桃雲暫不支援同步成就，您可繼續在成就視窗或「雲端存檔」中備份、匯出或匯入本機成就檔案。</value>
   </data>
   <data name="HutaoSync_FufuRequiredBannerTitle" xml:space="preserve">
-    <value>使用同步功能需登入並解鎖 FufuLauncher 雲端存檔帳號</value>
+    <value>使用同步功能需登入並解鎖 NanaLauncher 雲端存檔帳號</value>
   </data>
   <data name="HutaoSync_FufuRequiredBannerMsg" xml:space="preserve">
-    <value>您可在此檢視並管理胡桃雲帳號、統計排行與贊助服務。如需將資料儲存至 FufuLauncher 雲端存檔或從 FufuLauncher 雲端存檔上傳至胡桃雲，請前往「帳號與安全」登入並確認帳號未鎖定。</value>
+    <value>您可在此檢視並管理胡桃雲帳號、統計排行與贊助服務。如需將資料儲存至 NanaLauncher 雲端存檔或從 NanaLauncher 雲端存檔上傳至胡桃雲，請前往「帳號與安全」登入並確認帳號未鎖定。</value>
   </data>
   <data name="HutaoSync_GotoFufuAccountBtn" xml:space="preserve">
     <value>前往帳號與安全</value>
@@ -10201,7 +10201,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>胡桃雲帳號</value>
   </data>
   <data name="HutaoSync_AccountSubtitle" xml:space="preserve">
-    <value>登入胡桃雲檢視帳號詳情、服務有效期與登入裝置。將資料儲存至 FufuLauncher 雲端存檔或從 FufuLauncher 雲端存檔上傳時需登入 FufuLauncher 雲端存檔帳號。</value>
+    <value>登入胡桃雲檢視帳號詳情、服務有效期與登入裝置。將資料儲存至 NanaLauncher 雲端存檔或從 NanaLauncher 雲端存檔上傳時需登入 NanaLauncher 雲端存檔帳號。</value>
   </data>
   <data name="HutaoSync_ModeLogin" xml:space="preserve">
     <value>登入帳號</value>
@@ -10273,10 +10273,10 @@ UIGF v4.x/3.0/2.x</value>
     <value>登出</value>
   </data>
   <data name="HutaoSync_PullSectionTitle" xml:space="preserve">
-    <value>從胡桃雲同步至 FufuLauncher 雲端存檔（祈願紀錄）</value>
+    <value>從胡桃雲同步至 NanaLauncher 雲端存檔（祈願紀錄）</value>
   </data>
   <data name="HutaoSync_PullSectionDesc" xml:space="preserve">
-    <value>讀取胡桃雲上儲存的角色祈願紀錄，勾選後新建或合併寫入您的 FufuLauncher 雲端存檔。</value>
+    <value>讀取胡桃雲上儲存的角色祈願紀錄，勾選後新建或合併寫入您的 NanaLauncher 雲端存檔。</value>
   </data>
   <data name="HutaoSync_LoadHutaoListBtn" xml:space="preserve">
     <value>讀取胡桃雲清單</value>
@@ -10285,25 +10285,25 @@ UIGF v4.x/3.0/2.x</value>
     <value>全選 / 取消</value>
   </data>
   <data name="HutaoSync_TargetSlotHeader" xml:space="preserve">
-    <value>新 FufuLauncher 雲端存檔名稱</value>
+    <value>新 NanaLauncher 雲端存檔名稱</value>
   </data>
   <data name="HutaoSync_TargetSlotPlaceholder" xml:space="preserve">
     <value>僅支援字母、數字、底線、短橫線或小數點</value>
   </data>
   <data name="HutaoSync_PickExistingSlotHeader" xml:space="preserve">
-    <value>已有 FufuLauncher 祈願雲端存檔</value>
+    <value>已有 NanaLauncher 祈願雲端存檔</value>
   </data>
   <data name="HutaoSync_PickExistingSlotPlaceholder" xml:space="preserve">
-    <value>選擇已有 FufuLauncher 祈願雲端存檔</value>
+    <value>選擇已有 NanaLauncher 祈願雲端存檔</value>
   </data>
   <data name="HutaoSync_MergeExistingCheck" xml:space="preserve">
-    <value>合併保留該 FufuLauncher 雲端存檔中的原有紀錄（建議）</value>
+    <value>合併保留該 NanaLauncher 雲端存檔中的原有紀錄（建議）</value>
   </data>
   <data name="HutaoSync_PullEmptyHint" xml:space="preserve">
     <value>點擊上方「讀取胡桃雲清單」取得您在胡桃雲中儲存的角色</value>
   </data>
   <data name="HutaoSync_PullActionBtn" xml:space="preserve">
-    <value>同步所選角色至 FufuLauncher 雲端存檔</value>
+    <value>同步所選角色至 NanaLauncher 雲端存檔</value>
   </data>
   <data name="HutaoSync_DeleteHutaoUidBtn" xml:space="preserve">
     <value>從胡桃雲刪除</value>
@@ -10312,19 +10312,19 @@ UIGF v4.x/3.0/2.x</value>
     <value>確認刪除胡桃雲紀錄</value>
   </data>
   <data name="HutaoSync_ConfirmDeleteUidMsgFormat" xml:space="preserve">
-    <value>確定要永久刪除胡桃雲上 UID {0} 的全部祈願紀錄嗎？此操作無法復原，不影響您的本機與 FufuLauncher 雲端存檔。</value>
+    <value>確定要永久刪除胡桃雲上 UID {0} 的全部祈願紀錄嗎？此操作無法復原，不影響您的本機與 NanaLauncher 雲端存檔。</value>
   </data>
   <data name="HutaoSync_GachaEntryCountFormat" xml:space="preserve">
     <value>共 {0} 筆祈願紀錄</value>
   </data>
   <data name="HutaoSync_PushGachaTitle" xml:space="preserve">
-    <value>從 FufuLauncher 雲端存檔上傳至胡桃雲（祈願紀錄）</value>
+    <value>從 NanaLauncher 雲端存檔上傳至胡桃雲（祈願紀錄）</value>
   </data>
   <data name="HutaoSync_PushGachaDesc" xml:space="preserve">
-    <value>選擇您已儲存的 FufuLauncher 祈願雲端存檔，讀取其中的角色紀錄後上傳同步至胡桃雲。</value>
+    <value>選擇您已儲存的 NanaLauncher 祈願雲端存檔，讀取其中的角色紀錄後上傳同步至胡桃雲。</value>
   </data>
   <data name="HutaoSync_SelectFufuGachaArchivePlaceholder" xml:space="preserve">
-    <value>選擇 FufuLauncher 祈願雲端存檔</value>
+    <value>選擇 NanaLauncher 祈願雲端存檔</value>
   </data>
   <data name="HutaoSync_RefreshFufuArchiveBtn" xml:space="preserve">
     <value>重新整理清單</value>
@@ -10333,22 +10333,22 @@ UIGF v4.x/3.0/2.x</value>
     <value>讀取存檔內容</value>
   </data>
   <data name="HutaoSync_PushGachaEmptyHint" xml:space="preserve">
-    <value>選擇上方的 FufuLauncher 祈願雲端存檔後將自動讀取內容，也可點擊「讀取存檔內容」重新讀取</value>
+    <value>選擇上方的 NanaLauncher 祈願雲端存檔後將自動讀取內容，也可點擊「讀取存檔內容」重新讀取</value>
   </data>
   <data name="HutaoSync_PushGachaActionBtn" xml:space="preserve">
     <value>上傳所選角色到胡桃雲</value>
   </data>
   <data name="HutaoSync_ChallengeTitle" xml:space="preserve">
-    <value>從 FufuLauncher 雲端存檔上傳至胡桃雲（深境螺旋與幻想真境劇詩）</value>
+    <value>從 NanaLauncher 雲端存檔上傳至胡桃雲（深境螺旋與幻想真境劇詩）</value>
   </data>
   <data name="HutaoSync_ChallengeDesc" xml:space="preserve">
-    <value>選擇您已儲存的 FufuLauncher 週期挑戰雲端存檔並自動讀取紀錄（僅支援上傳當期深境螺旋與當期幻想真境劇詩）。胡桃雲僅接收挑戰紀錄上傳與全服統計，不提供個人挑戰紀錄下載或還原，您仍可在「雲端存檔」中備份與匯出個人紀錄。</value>
+    <value>選擇您已儲存的 NanaLauncher 週期挑戰雲端存檔並自動讀取紀錄（僅支援上傳當期深境螺旋與當期幻想真境劇詩）。胡桃雲僅接收挑戰紀錄上傳與全服統計，不提供個人挑戰紀錄下載或還原，您仍可在「雲端存檔」中備份與匯出個人紀錄。</value>
   </data>
   <data name="HutaoSync_SelectFufuChallengeArchivePlaceholder" xml:space="preserve">
-    <value>選擇 FufuLauncher 週期挑戰雲端存檔</value>
+    <value>選擇 NanaLauncher 週期挑戰雲端存檔</value>
   </data>
   <data name="HutaoSync_ChallengeInspectEmptyHint" xml:space="preserve">
-    <value>選擇上方的 FufuLauncher 週期挑戰雲端存檔後將自動讀取內容，也可點擊「讀取存檔內容」重新讀取</value>
+    <value>選擇上方的 NanaLauncher 週期挑戰雲端存檔後將自動讀取內容，也可點擊「讀取存檔內容」重新讀取</value>
   </data>
   <data name="HutaoSync_ChallengeActionBtn" xml:space="preserve">
     <value>上傳所選紀錄到胡桃雲</value>
@@ -10423,16 +10423,16 @@ UIGF v4.x/3.0/2.x</value>
     <value>在胡桃雲中讀取到 {0} 個角色的祈願紀錄</value>
   </data>
   <data name="HutaoSync_MsgFufuUigfLoadedFormat" xml:space="preserve">
-    <value>在 FufuLauncher 雲端存檔中讀取到 {0} 位角色的祈願紀錄</value>
+    <value>在 NanaLauncher 雲端存檔中讀取到 {0} 位角色的祈願紀錄</value>
   </data>
   <data name="HutaoSync_MsgFufuChallengeLoadedFormat" xml:space="preserve">
-    <value>在 FufuLauncher 雲端存檔中讀取到 {0} 筆深淵 / 劇詩挑戰紀錄</value>
+    <value>在 NanaLauncher 雲端存檔中讀取到 {0} 筆深淵 / 劇詩挑戰紀錄</value>
   </data>
   <data name="HutaoSync_MsgDeleteUidSuccessFormat" xml:space="preserve">
     <value>已從胡桃雲刪除 UID {0} 的 {1} 筆祈願紀錄</value>
   </data>
   <data name="HutaoSync_MsgPullGachaSuccess" xml:space="preserve">
-    <value>已將 {0} 位角色的 {1} 筆祈願紀錄儲存至 FufuLauncher 雲端存檔「{2}」（目前共 {3} 筆紀錄），可前往「雲端存檔」頁面匯出或匯入軟體</value>
+    <value>已將 {0} 位角色的 {1} 筆祈願紀錄儲存至 NanaLauncher 雲端存檔「{2}」（目前共 {3} 筆紀錄），可前往「雲端存檔」頁面匯出或匯入軟體</value>
   </data>
   <data name="HutaoSync_MsgPushGachaSuccess" xml:space="preserve">
     <value>已將 {0} 個角色的新增祈願紀錄（共 {1} 筆）上傳到胡桃雲</value>
@@ -10492,22 +10492,22 @@ UIGF v4.x/3.0/2.x</value>
     <value>請先登入您的胡桃雲帳號</value>
   </data>
   <data name="HutaoSync_ErrFufuLoginRequired" xml:space="preserve">
-    <value>請先在「帳號與安全」登入 FufuLauncher 雲端存檔帳號</value>
+    <value>請先在「帳號與安全」登入 NanaLauncher 雲端存檔帳號</value>
   </data>
   <data name="HutaoSync_ErrSelectUidFirst" xml:space="preserve">
     <value>請先勾選至少一個遊戲角色 UID</value>
   </data>
   <data name="HutaoSync_ErrSelectFufuArchive" xml:space="preserve">
-    <value>請先選擇一個 FufuLauncher 雲端存檔</value>
+    <value>請先選擇一個 NanaLauncher 雲端存檔</value>
   </data>
   <data name="HutaoSync_ErrArchiveNoValidRecords" xml:space="preserve">
-    <value>所選 FufuLauncher 雲端存檔中未偵測到可用紀錄</value>
+    <value>所選 NanaLauncher 雲端存檔中未偵測到可用紀錄</value>
   </data>
   <data name="HutaoSync_ErrNoHutaoGachaData" xml:space="preserve">
     <value>未取得可用的胡桃雲祈願紀錄</value>
   </data>
   <data name="HutaoSync_ErrNoSupportedChallengeRecords" xml:space="preserve">
-    <value>所選 FufuLauncher 週期挑戰雲端存檔中未找到深境螺旋或幻想真境劇詩紀錄</value>
+    <value>所選 NanaLauncher 週期挑戰雲端存檔中未找到深境螺旋或幻想真境劇詩紀錄</value>
   </data>
   <data name="HutaoSync_ErrSelectChallengeFirst" xml:space="preserve">
     <value>請先勾選至少一筆要上傳的挑戰紀錄</value>
@@ -10588,7 +10588,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>胡桃雲帳號</value>
   </data>
   <data name="CloudSync_AccountHutaoDesc" xml:space="preserve">
-    <value>在此登入並管理您的胡桃雲帳號。將紀錄儲存至雲端存檔或從雲端存檔上傳至胡桃雲時，仍需登入並解鎖 FufuLauncher 雲端存檔帳號。</value>
+    <value>在此登入並管理您的胡桃雲帳號。將紀錄儲存至雲端存檔或從雲端存檔上傳至胡桃雲時，仍需登入並解鎖 NanaLauncher 雲端存檔帳號。</value>
   </data>
   <data name="CloudSync_AccountHutaoSignedOut" xml:space="preserve">
     <value>目前未登入胡桃雲</value>
@@ -10789,7 +10789,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>無需登入胡桃帳號即可瀏覽深境螺旋與幻想真境劇詩全服統計，選擇已綁定角色可同時查詢個人當期全服排行。</value>
   </data>
   <data name="HutaoSync_PullConflictMsgFormat" xml:space="preserve">
-    <value>FufuLauncher 雲端存檔「{0}」已存在，請選擇寫入方式：</value>
+    <value>NanaLauncher 雲端存檔「{0}」已存在，請選擇寫入方式：</value>
   </data>
   <data name="HutaoSync_StatsCatTheater" xml:space="preserve">
     <value>幻想真境劇詩出場率</value>
@@ -10801,7 +10801,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>提交玩家總數</value>
   </data>
   <data name="HutaoSync_PullSaveModeExisting" xml:space="preserve">
-    <value>同步至已有 FufuLauncher 雲端存檔</value>
+    <value>同步至已有 NanaLauncher 雲端存檔</value>
   </data>
   <data name="HutaoSync_StatsRoleCombatRecordCountFormat" xml:space="preserve">
     <value>全服樣本 {0} 筆</value>
@@ -10816,7 +10816,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>更新時間</value>
   </data>
   <data name="HutaoSync_PullSaveModeNew" xml:space="preserve">
-    <value>新建 FufuLauncher 雲端存檔</value>
+    <value>新建 NanaLauncher 雲端存檔</value>
   </data>
   <data name="HutaoSync_StatsCatAttend" xml:space="preserve">
     <value>深淵出場率</value>
@@ -10876,7 +10876,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>劇詩統計樣本</value>
   </data>
   <data name="HutaoSync_PullConflictTitle" xml:space="preserve">
-    <value>FufuLauncher 雲端存檔已存在</value>
+    <value>NanaLauncher 雲端存檔已存在</value>
   </data>
   <data name="HutaoSync_StatsFloorFormat" xml:space="preserve">
     <value>第 {0} 層</value>
@@ -10885,13 +10885,13 @@ UIGF v4.x/3.0/2.x</value>
     <value>{0}命 {1}</value>
   </data>
   <data name="HutaoSync_PullNoExistingHint" xml:space="preserve">
-    <value>目前尚無已有的 FufuLauncher 祈願雲端存檔，本次將為您新建存檔。</value>
+    <value>目前尚無已有的 NanaLauncher 祈願雲端存檔，本次將為您新建存檔。</value>
   </data>
   <data name="HutaoSync_StatsPeriodLast" xml:space="preserve">
     <value>上期統計</value>
   </data>
   <data name="HutaoSync_PullSaveModeHeader" xml:space="preserve">
-    <value>FufuLauncher 雲端存檔方式</value>
+    <value>NanaLauncher 雲端存檔方式</value>
   </data>
   <data name="HutaoSync_StatsTitle" xml:space="preserve">
     <value>胡桃雲全服統計與排行</value>
@@ -11941,7 +11941,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>取得貢獻者失敗，請檢查網路連線或 API 狀態</value>
   </data>
   <data name="About_WindowTitle" xml:space="preserve">
-    <value>關於 FufuLauncher</value>
+    <value>關於 NanaLauncher</value>
   </data>
   <data name="Account_CannotExtractId" xml:space="preserve">
     <value>無法擷取帳戶 ID</value>
@@ -13326,7 +13326,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>查看 GitHub 上的所有服務運作狀態</value>
   </data>
   <data name="StarPrompt_Title" xml:space="preserve">
-    <value>支持 FufuLauncher</value>
+    <value>支持 NanaLauncher</value>
   </data>
   <data name="Startup_ErrOpenRegistryKey" xml:space="preserve">
     <value>無法開啟啟動項目登錄檔機碼</value>
@@ -14116,5 +14116,14 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Mcp_ClientCopyFailed" xml:space="preserve">
     <value>複製設定片段到剪貼簿失敗。</value>
+  </data>
+  <data name="ImageSource_Nahida" xml:space="preserve">
+    <value>納西妲</value>
+  </data>
+  <data name="ImageSource_NahidaCaption" xml:space="preserve">
+    <value>須彌林間 · 內建桌布</value>
+  </data>
+  <data name="Nana_LocalEdition" xml:space="preserve">
+    <value>Original launcher authentication and cloud archives are unavailable in the local edition. Use local import and export.</value>
   </data>
 </root>

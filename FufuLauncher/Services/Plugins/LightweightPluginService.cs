@@ -21,7 +21,7 @@ namespace FufuLauncher.Services
         public const string MainPluginFolderName = "FuFuPlugin";
         public const string MainPluginDllName = "FufuLauncher.UnlockerIsland.dll";
 
-        private static readonly string ReleaseApiUrl = ApiEndpoints.UnlockerLiteReleaseApiUrl;
+        private static string ReleaseApiUrl => ApiEndpoints.UnlockerLiteReleaseApiUrl;
 
         private static readonly string ReleaseZipDirectUrl = ApiEndpoints.UnlockerLiteReleaseZipUrl;
 
@@ -463,6 +463,7 @@ namespace FufuLauncher.Services
             {
                 using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(20));
 
+                if (!FufuLauncher.Constants.NanaRelease.Configured) return null;
                 using var request = new HttpRequestMessage(HttpMethod.Get, ReleaseApiUrl);
                 request.Headers.UserAgent.ParseAdd("FufuLauncher");
                 request.Headers.Accept.ParseAdd("application/vnd.github+json");

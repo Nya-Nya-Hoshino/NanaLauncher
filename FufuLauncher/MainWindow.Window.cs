@@ -278,7 +278,7 @@ public sealed partial class MainWindow
         {
             SetTitleBar(AppTitleBar);
             UpdateTitleBarLayout();
-            var iconPath = Path.Combine(AppContext.BaseDirectory, "Assets/WindowIcon.ico");
+            var iconPath = Path.Combine(AppContext.BaseDirectory, "Assets/icon.png");
             if (File.Exists(iconPath))
                 TitleBarIcon.Source = new Microsoft.UI.Xaml.Media.Imaging.BitmapImage(new Uri(iconPath));
             UpdateTitleBarWithAdminStatus();

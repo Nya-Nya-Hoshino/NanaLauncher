@@ -18,29 +18,28 @@ public partial class SettingsViewModel
 
     private async Task ResetLaunchButtonOverlayColorAsync()
     {
-        LaunchButtonOverlayColor = "#0078D7";
-        await _localSettingsService.SaveSettingAsync("LaunchButtonOverlayColor", "#0078D7");
+        LaunchButtonOverlayColor = ThemeHelper.NahidaAccent;
+        await _localSettingsService.SaveSettingAsync("LaunchButtonOverlayColor", ThemeHelper.NahidaAccent);
         WeakReferenceMessenger.Default.Send(new FufuLauncher.Messages.TextStyleChangedMessage());
     }
 
     private async Task ResetAppThemeColorAsync()
     {
-        var systemColor = GetSystemAccentColor();
+        var defaultColor = ThemeHelper.NahidaColor;
 
         AppThemeColor = string.Empty;
 
-        if (_appThemeColorObj != systemColor)
+        if (_appThemeColorObj != defaultColor)
         {
-            _appThemeColorObj = systemColor;
+            _appThemeColorObj = defaultColor;
             OnPropertyChanged(nameof(AppThemeColorObj));
         }
 
-        ThemeHelper.ApplyThemeColor(ToHexColor(systemColor));
+        ThemeHelper.ApplyThemeColor(ToHexColor(defaultColor));
         WeakReferenceMessenger.Default.Send(new AcrylicSettingChangedMessage(true));
         await _localSettingsService.SaveSettingAsync("AppThemeColor", string.Empty);
     }
 
-    private static Windows.UI.Color GetSystemAccentColor() => ThemeHelper.GetSystemAccentColor();
 
     partial void OnLaunchButtonOverlayColorChanged(string value)
     {

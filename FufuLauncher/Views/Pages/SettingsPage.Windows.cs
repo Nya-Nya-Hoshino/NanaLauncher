@@ -225,7 +225,7 @@ public sealed partial class SettingsPage
 
     private void OnOpenServiceStatusWindowClick(object sender, RoutedEventArgs e)
     {
-        ServiceStatusWindow.ShowOrActivate();
+        ServiceOverviewWebWindow.ShowOrActivate();
     }
 
     private void OnOpenServiceOverviewClick(object sender, RoutedEventArgs e)

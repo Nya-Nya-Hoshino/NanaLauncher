@@ -253,7 +253,7 @@
     <value>Giới thiệu</value>
   </data>
   <data name="SectionSecurityAuth" xml:space="preserve">
-    <value>Xác thực giấy phép nhà phát triển</value>
+    <value>Developer and plugin trust</value>
   </data>
   <data name="ThemeTitle" xml:space="preserve">
     <value>Chủ đề ứng dụng</value>
@@ -931,7 +931,7 @@
     <value>Về chúng tôi</value>
   </data>
   <data name="SecurityAuthCaption" xml:space="preserve">
-    <value>Hoàn tất xác thực giấy phép nhà phát triển để mở khóa một số tính năng</value>
+    <value>Developer verification is unavailable in the local edition. Manage local plugin trust below.</value>
   </data>
   <data name="SecurityAuthBtn" xml:space="preserve">
     <value>Bắt đầu xác thực giấy phép</value>
@@ -1388,7 +1388,7 @@ Hoặc sao chép lệnh khởi chạy để dùng với Steam hay tập lệnh?<
     <value>Tên tùy chỉnh (không gồm .lnk, để trống dùng mặc định)</value>
   </data>
   <data name="Desc_ShortcutDescription" xml:space="preserve">
-    <value>Khởi chạy Genshin Impact qua tiêm FufuLauncher</value>
+    <value>Khởi chạy Genshin Impact qua tiêm NanaLauncher</value>
   </data>
   <data name="Title_ShortcutCreated" xml:space="preserve">
     <value>Đã tạo lối tắt</value>
@@ -1682,7 +1682,7 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
     <value>Bỏ qua cảnh báo</value>
   </data>
   <data name="AppDisplayNameAdmin" xml:space="preserve">
-    <value>FufuLauncher [Quản trị viên]</value>
+    <value>NanaLauncher [Quản trị viên]</value>
   </data>
   <data name="HiddenFeatureTitle" xml:space="preserve">
     <value>Không thể truy cập</value>
@@ -2285,13 +2285,13 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
     <value>Quản lý tài nguyên</value>
   </data>
   <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>Diễn đàn người chơi, thảo luận và phản hồi</value>
+    <value>Project feedback and HoYoLAB</value>
   </data>
   <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>Tham gia diễn đàn người chơi để chia sẻ kinh nghiệm và nhận trợ giúp</value>
+    <value>View known issues and report bugs on GitHub</value>
   </data>
   <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
+    <value>GitHub Issues</value>
   </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>Duyệt video và quản lý đoạn cắt cảnh cục bộ</value>
@@ -2399,7 +2399,7 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
     <value>Ủng hộ chúng tôi</value>
   </data>
   <data name="StarPrompt_Message" xml:space="preserve">
-    <value>Thấy FufuLauncher hữu ích? Hãy tặng chúng tôi một ⭐ trên GitHub — đó là nguồn động lực rất lớn!</value>
+    <value>Thấy NanaLauncher hữu ích? Hãy tặng chúng tôi một ⭐ trên GitHub — đó là nguồn động lực rất lớn!</value>
   </data>
   <data name="StarPrompt_GoToGitHub" xml:space="preserve">
     <value>Gắn Star trên GitHub</value>
@@ -2855,7 +2855,7 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
     <value>Phát hiện chiếm dụng tài nguyên bất thường kéo dài</value>
   </data>
   <data name="HighCpuUsage_Description" xml:space="preserve">
-    <value>Trong khi không phát hiện OBS đang chạy, mức sử dụng CPU của FufuLauncher vẫn duy trì trên 30% trong 5 phút. Điều này thường không bình thường.</value>
+    <value>Trong khi không phát hiện OBS đang chạy, mức sử dụng CPU của NanaLauncher vẫn duy trì trên 30% trong 5 phút. Điều này thường không bình thường.</value>
   </data>
   <data name="HighCpuUsage_SuggestedAction" xml:space="preserve">
     <value>Hành động khuyến nghị</value>
@@ -3303,7 +3303,7 @@ Bạn phải khởi động lại trò chơi để áp dụng thay đổi!</valu
     <value>Thỏa thuận người dùng</value>
   </data>
   <data name="AgreementPage_Welcome" xml:space="preserve">
-    <value>Chào mừng đến với FufuLauncher! Vui lòng đọc kỹ thỏa thuận dưới đây.</value>
+    <value>Chào mừng đến với NanaLauncher! Vui lòng đọc kỹ thỏa thuận dưới đây.</value>
   </data>
   <data name="AgreementPage_AgreeCheck" xml:space="preserve">
     <value>Tôi đã đọc và đồng ý với Thỏa thuận người dùng</value>
@@ -4797,7 +4797,7 @@ Các tệp đã tìm:
     <value>Handle cửa sổ không hợp lệ. Vui lòng chạy ở chế độ người dùng thường hoặc thử lại.</value>
   </data>
   <data name="Crash_Title" xml:space="preserve">
-    <value>FufuLauncher đã gặp lỗi</value>
+    <value>NanaLauncher đã gặp lỗi</value>
   </data>
   <data name="Crash_Message" xml:space="preserve">
     <value>Ứng dụng đã gặp lỗi
@@ -4815,7 +4815,7 @@ Ngăn xếp cuộc gọi:
     <value>Ngoại lệ trong tiến trình nạp: {0}</value>
   </data>
   <data name="Program_ErrorTitle" xml:space="preserve">
-    <value>Lỗi FufuLauncher</value>
+    <value>Lỗi NanaLauncher</value>
   </data>
   <data name="IniFile_AccessDenied" xml:space="preserve">
     <value>Bị từ chối truy cập. Vui lòng kiểm tra tệp hoặc thư mục có đặt "chỉ đọc" không, hoặc thử chạy trình khởi chạy với quyền quản trị viên.</value>
@@ -4952,7 +4952,7 @@ Chi tiết: {0}</value>
     <value>Không tìm thấy plugin phù hợp</value>
   </data>
   <data name="PluginStoreNoAvailable" xml:space="preserve">
-    <value>Hiện chưa có plugin khả dụng</value>
+    <value>No public plugins have been published on GitHub yet.</value>
   </data>
   <data name="PluginStoreTotalPlugins" xml:space="preserve">
     <value>Tổng cộng {0} plugin</value>
@@ -4961,7 +4961,7 @@ Chi tiết: {0}</value>
     <value>Kết nối thất bại</value>
   </data>
   <data name="PluginStoreLoadFailed" xml:space="preserve">
-    <value>Tải danh sách plugin thất bại. Vui lòng thử lại sau.</value>
+    <value>Could not read the public plugin catalog. Check the GitHub connection in settings.</value>
   </data>
   <data name="PluginStoreInstallComplete" xml:space="preserve">
     <value>Cài đặt hoàn tất</value>
@@ -5164,7 +5164,7 @@ Bạn vẫn muốn chạy chứ? (Không khuyến nghị)</value>
     <value>Hủy cài đặt</value>
   </data>
   <data name="PluginStoreEmptyHint" xml:space="preserve">
-    <value>Hãy thử danh mục khác hoặc điều chỉnh từ khóa tìm kiếm</value>
+    <value>Check installed plugins in the plugin manager.</value>
   </data>
   <data name="PluginStoreResetFilters" xml:space="preserve">
     <value>Đặt lại bộ lọc</value>
@@ -5680,7 +5680,7 @@ Bạn vẫn muốn chạy chứ? (Không khuyến nghị)</value>
     <value>Tài liệu PDF</value>
   </data>
   <data name="DataPage_Exporting" xml:space="preserve">
-    <value>Đang tạo báo cáo phân tích FufuLauncher…</value>
+    <value>Đang tạo báo cáo phân tích NanaLauncher…</value>
   </data>
   <data name="DataPage_Exported" xml:space="preserve">
     <value>Đã xuất báo cáo PDF: {0}</value>
@@ -7234,7 +7234,7 @@ Xem chi tiết tại Cài đặt → Bảo mật → Độ tin cậy chữ ký m
     <value>Khởi động cùng Windows</value>
   </data>
   <data name="RunAtStartupCaption" xml:space="preserve">
-    <value>Tự động mở FufuLauncher khi bạn đăng nhập vào Windows</value>
+    <value>Tự động mở NanaLauncher khi bạn đăng nhập vào Windows</value>
   </data>
   <data name="RunAtStartupFailedTitle" xml:space="preserve">
     <value>Không thể bật khởi động cùng Windows</value>
@@ -7309,7 +7309,7 @@ Xem chi tiết tại Cài đặt → Bảo mật → Độ tin cậy chữ ký m
     <value>Từ chối truy cập</value>
   </data>
   <data name="BanCheck_KilledMessage" xml:space="preserve">
-    <value>Thiết bị này đã bị chặn sử dụng FufuLauncher.{0}{0}UID: {1}{0}Lý do: {2}{0}{0}Nếu bạn cho rằng đây là nhầm lẫn, bạn có thể gửi khiếu nại tại địa chỉ sau (nếu UID hiển thị là "-", hãy để trống trong biểu mẫu):{0}{3}{0}{0}Mở trang khiếu nại ngay bây giờ? Chọn Không sẽ đóng trình khởi chạy.</value>
+    <value>Thiết bị này đã bị chặn sử dụng NanaLauncher.{0}{0}UID: {1}{0}Lý do: {2}{0}{0}Nếu bạn cho rằng đây là nhầm lẫn, bạn có thể gửi khiếu nại tại địa chỉ sau (nếu UID hiển thị là "-", hãy để trống trong biểu mẫu):{0}{3}{0}{0}Mở trang khiếu nại ngay bây giờ? Chọn Không sẽ đóng trình khởi chạy.</value>
   </data>
   <data name="BanCheck_RevokedReason" xml:space="preserve">
     <value>quyền truy cập đã bị máy chủ thu hồi</value>
@@ -9236,7 +9236,7 @@ Chi tiết: {0}</value>
     <value>Phạm vi ngẫu nhiên</value>
   </data>
   <data name="ImageSource_RandomHint" xml:space="preserve">
-    <value>Các nút mũi tên sẽ tải một ảnh BlueArchive ngẫu nhiên mới và áp dụng làm hình nền chính.</value>
+    <value>Uses locally cached pictures. Choose Nahida for the built-in wallpaper.</value>
   </data>
   <data name="ImageSource_BingChangeOnStartup" xml:space="preserve">
     <value>Đổi hình nền Bing khi khởi động</value>
@@ -9860,7 +9860,7 @@ Chi tiết: {0}</value>
     <value>Đổi ngay</value>
   </data>
   <data name="MiyousheShop_PlanHint" xml:space="preserve">
-    <value>Kế hoạch hẹn giờ sẽ gửi yêu cầu cho 1 vật phẩm khi bắt đầu mở bán. Hãy giữ FufuLauncher đang chạy hoặc ở khay hệ thống.</value>
+    <value>Kế hoạch hẹn giờ sẽ gửi yêu cầu cho 1 vật phẩm khi bắt đầu mở bán. Hãy giữ NanaLauncher đang chạy hoặc ở khay hệ thống.</value>
   </data>
   <data name="MiyousheShop_EmptyPlans" xml:space="preserve">
     <value>Chưa có kế hoạch đổi thưởng nào.</value>
@@ -10001,7 +10001,7 @@ Chi tiết: {0}</value>
     <value>Lưu trữ đám mây</value>
   </data>
   <data name="CloudSync_AccountFullBtn" xml:space="preserve">
-    <value>Lưu trữ đám mây FufuLauncher</value>
+    <value>Lưu trữ đám mây NanaLauncher</value>
   </data>
   <data name="CloudSync_AccountSectionSubtitle" xml:space="preserve">
     <value>Xem email liên kết, trạng thái tài khoản và các tùy chọn bảo mật</value>
@@ -10040,16 +10040,16 @@ Chi tiết: {0}</value>
     <value>{0} bản lưu Thành Tựu · Tổng {1}/{2} · Đã dùng {3}/{4}</value>
   </data>
   <data name="CloudSync_AchievementNotSignedInMsg" xml:space="preserve">
-    <value>Vui lòng đăng nhập Lưu trữ đám mây FufuLauncher trước khi quản lý bản lưu Thành Tựu.</value>
+    <value>Vui lòng đăng nhập Lưu trữ đám mây NanaLauncher trước khi quản lý bản lưu Thành Tựu.</value>
   </data>
   <data name="CloudSync_AchievementStatusSyncedFormat" xml:space="preserve">
     <value>Đã đồng bộ {1} Thành Tựu từ đám mây "{0}"</value>
   </data>
   <data name="CloudSync_AchievementTitle" xml:space="preserve">
-    <value>Thành Tựu · Lưu trữ đám mây FufuLauncher</value>
+    <value>Thành Tựu · Lưu trữ đám mây NanaLauncher</value>
   </data>
   <data name="CloudSync_AchievementTooltip" xml:space="preserve">
-    <value>Quản lý bản lưu Thành Tựu trên đám mây FufuLauncher (Tải lên / Nhập / Ghi đè / Xóa)</value>
+    <value>Quản lý bản lưu Thành Tựu trên đám mây NanaLauncher (Tải lên / Nhập / Ghi đè / Xóa)</value>
   </data>
   <data name="CloudSync_AchievementUploadBtn" xml:space="preserve">
     <value>Tải tiến độ Thành Tựu hiện tại lên</value>
@@ -10109,7 +10109,7 @@ Chi tiết: {0}</value>
     <value>Đăng nhập để sao lưu và đồng bộ an toàn Thành Tựu cùng lịch sử Cầu Nguyện giữa các thiết bị.</value>
   </data>
   <data name="CloudSync_AuthTitle" xml:space="preserve">
-    <value>Đăng nhập hoặc đăng ký tài khoản đám mây FufuLauncher</value>
+    <value>Đăng nhập hoặc đăng ký tài khoản đám mây NanaLauncher</value>
   </data>
   <data name="CloudSync_AutoLoginDesc" xml:space="preserve">
     <value>Trạng thái đăng nhập đã được lưu an toàn trên thiết bị này</value>
@@ -10160,7 +10160,7 @@ Chi tiết: {0}</value>
     <value>Xác minh bảo mật</value>
   </data>
   <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>Xác minh bảo mật - FufuLauncher</value>
+    <value>Xác minh bảo mật - NanaLauncher</value>
   </data>
   <data name="CloudSync_CloseBtn" xml:space="preserve">
     <value>Đóng</value>
@@ -10232,7 +10232,7 @@ Chi tiết: {0}</value>
     <value>Không tìm thấy bản ghi thử thách định kỳ cục bộ nào trong phạm vi đã chọn.</value>
   </data>
   <data name="CloudSync_CycleChallengeNotSignedInMsg" xml:space="preserve">
-    <value>Vui lòng đăng nhập Lưu trữ đám mây FufuLauncher trước khi tải lên hoặc đồng bộ bản ghi thử thách định kỳ.</value>
+    <value>Vui lòng đăng nhập Lưu trữ đám mây NanaLauncher trước khi tải lên hoặc đồng bộ bản ghi thử thách định kỳ.</value>
   </data>
   <data name="CloudSync_CycleChallengeSourceAllUids" xml:space="preserve">
     <value>Tất cả UID ({0} bản ghi)</value>
@@ -10244,7 +10244,7 @@ Chi tiết: {0}</value>
     <value>UID {0} (La Hoàn {1} / Nhà Hát {2} / Ảo Cảnh {3})</value>
   </data>
   <data name="CloudSync_CycleChallengeTitle" xml:space="preserve">
-    <value>Thử thách định kỳ · Lưu trữ đám mây FufuLauncher</value>
+    <value>Thử thách định kỳ · Lưu trữ đám mây NanaLauncher</value>
   </data>
   <data name="CloudSync_CycleChallengeUploadBtn" xml:space="preserve">
     <value>Tải các thử thách đã chọn lên đám mây</value>
@@ -10460,13 +10460,13 @@ Chi tiết: {0}</value>
     <value>Không có bản ghi Cầu Nguyện hợp lệ nào cho tài khoản đã chọn.</value>
   </data>
   <data name="CloudSync_GachaNotSignedInMsg" xml:space="preserve">
-    <value>Vui lòng đăng nhập Lưu trữ đám mây FufuLauncher trước khi quản lý bản lưu Cầu Nguyện.</value>
+    <value>Vui lòng đăng nhập Lưu trữ đám mây NanaLauncher trước khi quản lý bản lưu Cầu Nguyện.</value>
   </data>
   <data name="CloudSync_GachaSourceHeader" xml:space="preserve">
     <value>Dữ liệu tài khoản cục bộ cần tải lên</value>
   </data>
   <data name="CloudSync_GachaTitle" xml:space="preserve">
-    <value>Phân tích Cầu Nguyện · Lưu trữ đám mây FufuLauncher</value>
+    <value>Phân tích Cầu Nguyện · Lưu trữ đám mây NanaLauncher</value>
   </data>
   <data name="CloudSync_GachaToolbarBtn" xml:space="preserve">
     <value>Đồng bộ đám mây</value>
@@ -10532,7 +10532,7 @@ Chi tiết: {0}</value>
     <value>Đăng xuất</value>
   </data>
   <data name="CloudSync_LogoutConfirmText" xml:space="preserve">
-    <value>Đăng xuất khỏi tài khoản lưu trữ đám mây FufuLauncher trên thiết bị này?</value>
+    <value>Đăng xuất khỏi tài khoản lưu trữ đám mây NanaLauncher trên thiết bị này?</value>
   </data>
   <data name="CloudSync_LogoutRevokeAllCheck" xml:space="preserve">
     <value>Đồng thời đăng xuất trên tất cả các thiết bị khác</value>
@@ -10634,7 +10634,7 @@ Chi tiết: {0}</value>
     <value>Chưa đăng nhập</value>
   </data>
   <data name="CloudSync_NotSignedInDialogTitle" xml:space="preserve">
-    <value>Chưa đăng nhập đám mây FufuLauncher</value>
+    <value>Chưa đăng nhập đám mây NanaLauncher</value>
   </data>
   <data name="CloudSync_OpenBtn" xml:space="preserve">
     <value>Mở</value>
@@ -10724,7 +10724,7 @@ Chi tiết: {0}</value>
     <value>Tải xuống sẽ cộng dồn vào bản ghi cục bộ: thời gian chơi hiện có không bao giờ giảm, và các khoảng thời gian chồng lấp sẽ tự động được loại bỏ trùng lặp.</value>
   </data>
   <data name="CloudSync_PlayTimeNotSignedInMsg" xml:space="preserve">
-    <value>Vui lòng đăng nhập Lưu trữ đám mây FufuLauncher trước để tải lên hoặc đồng bộ bản ghi thời gian chơi.</value>
+    <value>Vui lòng đăng nhập Lưu trữ đám mây NanaLauncher trước để tải lên hoặc đồng bộ bản ghi thời gian chơi.</value>
   </data>
   <data name="CloudSync_PlayTimeSyncBtn" xml:space="preserve">
     <value>Đồng bộ đám mây</value>
@@ -10733,7 +10733,7 @@ Chi tiết: {0}</value>
     <value>Tải lên hoặc gộp cộng dồn bản lưu thời gian chơi trên đám mây</value>
   </data>
   <data name="CloudSync_PlayTimeTitle" xml:space="preserve">
-    <value>Thời gian chơi · Lưu trữ đám mây FufuLauncher</value>
+    <value>Thời gian chơi · Lưu trữ đám mây NanaLauncher</value>
   </data>
   <data name="CloudSync_PlayTimeUploadBtn" xml:space="preserve">
     <value>Tải thời gian chơi hiện tại lên</value>
@@ -10757,7 +10757,7 @@ Chi tiết: {0}</value>
     <value>Tài khoản đang bị khóa. Xác minh qua email để mở khóa trước khi xem hạn mức.</value>
   </data>
   <data name="CloudSync_QuotaNotReadySignIn" xml:space="preserve">
-    <value>Vui lòng đăng nhập tài khoản đám mây FufuLauncher trong mục Tài khoản &amp; Bảo mật.</value>
+    <value>Vui lòng đăng nhập tài khoản đám mây NanaLauncher trong mục Tài khoản &amp; Bảo mật.</value>
   </data>
   <data name="CloudSync_QuotaOpsLabel" xml:space="preserve">
     <value>Thao tác hàng ngày</value>
@@ -10862,7 +10862,7 @@ Chi tiết: {0}</value>
     <value>Quản lý tài khoản đám mây, dung lượng và hạn mức hàng ngày, cũng như đồng bộ Thành Tựu và lịch sử Cầu Nguyện</value>
   </data>
   <data name="CloudSync_SettingsTitle" xml:space="preserve">
-    <value>Lưu trữ đám mây FufuLauncher</value>
+    <value>Lưu trữ đám mây NanaLauncher</value>
   </data>
   <data name="CloudSync_SizeSummaryFormat" xml:space="preserve">
     <value>{0} (gốc {1})</value>
@@ -10949,7 +10949,7 @@ Chi tiết: {0}</value>
     <value>Lịch sử Cầu Nguyện</value>
   </data>
   <data name="CloudSync_WindowTitle" xml:space="preserve">
-    <value>Lưu trữ đám mây FufuLauncher</value>
+    <value>Lưu trữ đám mây NanaLauncher</value>
   </data>
   <data name="Settings_SslCheck_Title" xml:space="preserve">
     <value>Kiểm tra chứng chỉ SSL</value>
@@ -11135,7 +11135,7 @@ Chi tiết: {0}</value>
     <value>Lưu ý về Thành Tựu: Hutao Cloud không hỗ trợ đồng bộ Thành Tựu. Hãy tiếp tục dùng cửa sổ Thành Tựu hoặc Bản lưu đám mây để sao lưu, xuất hoặc nhập hồ sơ Thành Tựu.</value>
   </data>
   <data name="HutaoSync_FufuRequiredBannerTitle" xml:space="preserve">
-    <value>Đăng nhập &amp; mở khóa đám mây FufuLauncher để đồng bộ</value>
+    <value>Đăng nhập &amp; mở khóa đám mây NanaLauncher để đồng bộ</value>
   </data>
   <data name="HutaoSync_FufuRequiredBannerMsg" xml:space="preserve">
     <value>Bạn có thể xem tài khoản Hutao Cloud, thống kê và trạng thái tài trợ tại đây. Để đồng bộ dữ liệu sang hoặc tải lên từ bản lưu đám mây FufuLauncher, hãy đăng nhập và mở khóa tài khoản trong Tài khoản &amp; Bảo mật.</value>
@@ -11231,25 +11231,25 @@ Chi tiết: {0}</value>
     <value>Chọn / Bỏ chọn tất cả</value>
   </data>
   <data name="HutaoSync_TargetSlotHeader" xml:space="preserve">
-    <value>Tên bản lưu đám mây FufuLauncher mới</value>
+    <value>Tên bản lưu đám mây NanaLauncher mới</value>
   </data>
   <data name="HutaoSync_TargetSlotPlaceholder" xml:space="preserve">
     <value>Chỉ dùng chữ cái, số, gạch dưới, gạch ngang hoặc dấu chấm</value>
   </data>
   <data name="HutaoSync_PickExistingSlotHeader" xml:space="preserve">
-    <value>Bản lưu đám mây Cầu Nguyện FufuLauncher hiện có</value>
+    <value>Bản lưu đám mây Cầu Nguyện NanaLauncher hiện có</value>
   </data>
   <data name="HutaoSync_PickExistingSlotPlaceholder" xml:space="preserve">
-    <value>Chọn một bản lưu đám mây Cầu Nguyện FufuLauncher hiện có</value>
+    <value>Chọn một bản lưu đám mây Cầu Nguyện NanaLauncher hiện có</value>
   </data>
   <data name="HutaoSync_MergeExistingCheck" xml:space="preserve">
-    <value>Gộp và giữ lại các bản ghi hiện có trong bản lưu đám mây FufuLauncher này (Khuyên dùng)</value>
+    <value>Gộp và giữ lại các bản ghi hiện có trong bản lưu đám mây NanaLauncher này (Khuyên dùng)</value>
   </data>
   <data name="HutaoSync_PullEmptyHint" xml:space="preserve">
     <value>Nhấn 'Tải danh sách Hutao Cloud' ở trên để xem các nhân vật đã lưu trên Hutao Cloud</value>
   </data>
   <data name="HutaoSync_PullActionBtn" xml:space="preserve">
-    <value>Đồng bộ mục đã chọn sang đám mây FufuLauncher</value>
+    <value>Đồng bộ mục đã chọn sang đám mây NanaLauncher</value>
   </data>
   <data name="HutaoSync_DeleteHutaoUidBtn" xml:space="preserve">
     <value>Xóa khỏi Hutao</value>
@@ -11270,7 +11270,7 @@ Chi tiết: {0}</value>
     <value>Chọn một bản lưu đám mây Cầu Nguyện FufuLauncher đã lưu, tải danh sách nhân vật bên trong và tải lên Hutao Cloud.</value>
   </data>
   <data name="HutaoSync_SelectFufuGachaArchivePlaceholder" xml:space="preserve">
-    <value>Chọn một bản lưu đám mây Cầu Nguyện FufuLauncher</value>
+    <value>Chọn một bản lưu đám mây Cầu Nguyện NanaLauncher</value>
   </data>
   <data name="HutaoSync_RefreshFufuArchiveBtn" xml:space="preserve">
     <value>Làm mới danh sách</value>
@@ -11279,7 +11279,7 @@ Chi tiết: {0}</value>
     <value>Tải nội dung bản lưu</value>
   </data>
   <data name="HutaoSync_PushGachaEmptyHint" xml:space="preserve">
-    <value>Chọn một bản lưu đám mây Cầu Nguyện FufuLauncher để tự động tải danh sách nhân vật, hoặc nhấn Tải nội dung bản lưu để tải lại</value>
+    <value>Chọn một bản lưu đám mây Cầu Nguyện NanaLauncher để tự động tải danh sách nhân vật, hoặc nhấn Tải nội dung bản lưu để tải lại</value>
   </data>
   <data name="HutaoSync_PushGachaActionBtn" xml:space="preserve">
     <value>Tải mục đã chọn lên Hutao Cloud</value>
@@ -11291,10 +11291,10 @@ Chi tiết: {0}</value>
     <value>Chọn một bản lưu đám mây thử thách FufuLauncher đã lưu để tự động tải bản ghi (chỉ hỗ trợ tải lên La Hoàn Thâm Cảnh và Nhà Hát Giả Tưởng kỳ hiện tại). Hutao Cloud chỉ nhận dữ liệu thử thách cho thống kê toàn máy chủ và không cung cấp tính năng tải xuống hay khôi phục cá nhân; bản sao lưu cá nhân của bạn vẫn nằm trong Bản lưu đám mây FufuLauncher.</value>
   </data>
   <data name="HutaoSync_SelectFufuChallengeArchivePlaceholder" xml:space="preserve">
-    <value>Chọn một bản lưu đám mây thử thách FufuLauncher</value>
+    <value>Chọn một bản lưu đám mây thử thách NanaLauncher</value>
   </data>
   <data name="HutaoSync_ChallengeInspectEmptyHint" xml:space="preserve">
-    <value>Chọn một bản lưu đám mây thử thách FufuLauncher để tự động tải bản ghi, hoặc nhấn Tải nội dung bản lưu để tải lại</value>
+    <value>Chọn một bản lưu đám mây thử thách NanaLauncher để tự động tải bản ghi, hoặc nhấn Tải nội dung bản lưu để tải lại</value>
   </data>
   <data name="HutaoSync_ChallengeActionBtn" xml:space="preserve">
     <value>Tải mục đã chọn lên Hutao Cloud</value>
@@ -11369,16 +11369,16 @@ Chi tiết: {0}</value>
     <value>Đã tải lịch sử Cầu Nguyện của {0} nhân vật trên Hutao Cloud</value>
   </data>
   <data name="HutaoSync_MsgFufuUigfLoadedFormat" xml:space="preserve">
-    <value>Đã tải bản ghi Cầu Nguyện của {0} nhân vật từ Lưu trữ đám mây FufuLauncher</value>
+    <value>Đã tải bản ghi Cầu Nguyện của {0} nhân vật từ Lưu trữ đám mây NanaLauncher</value>
   </data>
   <data name="HutaoSync_MsgFufuChallengeLoadedFormat" xml:space="preserve">
-    <value>Đã tải {0} bản ghi thử thách La Hoàn/Nhà Hát từ Lưu trữ đám mây FufuLauncher</value>
+    <value>Đã tải {0} bản ghi thử thách La Hoàn/Nhà Hát từ Lưu trữ đám mây NanaLauncher</value>
   </data>
   <data name="HutaoSync_MsgDeleteUidSuccessFormat" xml:space="preserve">
     <value>Đã xóa {1} bản ghi Cầu Nguyện của UID {0} khỏi Hutao Cloud</value>
   </data>
   <data name="HutaoSync_MsgPullGachaSuccess" xml:space="preserve">
-    <value>Đã lưu {1} bản ghi Cầu Nguyện của {0} nhân vật vào bản lưu đám mây FufuLauncher '{2}' (tổng {3} bản ghi). Bạn có thể xuất hoặc nhập trên trang Bản lưu đám mây.</value>
+    <value>Đã lưu {1} bản ghi Cầu Nguyện của {0} nhân vật vào bản lưu đám mây NanaLauncher '{2}' (tổng {3} bản ghi). Bạn có thể xuất hoặc nhập trên trang Bản lưu đám mây.</value>
   </data>
   <data name="HutaoSync_MsgPushGachaSuccess" xml:space="preserve">
     <value>Đã tải {1} bản ghi Cầu Nguyện mới của {0} nhân vật lên Hutao Cloud</value>
@@ -11438,22 +11438,22 @@ Chi tiết: {0}</value>
     <value>Vui lòng đăng nhập tài khoản Hutao Cloud trước</value>
   </data>
   <data name="HutaoSync_ErrFufuLoginRequired" xml:space="preserve">
-    <value>Vui lòng đăng nhập tài khoản Đồng bộ Đám mây FufuLauncher trong mục Tài khoản &amp; Bảo mật trước</value>
+    <value>Vui lòng đăng nhập tài khoản Đồng bộ Đám mây NanaLauncher trong mục Tài khoản &amp; Bảo mật trước</value>
   </data>
   <data name="HutaoSync_ErrSelectUidFirst" xml:space="preserve">
     <value>Vui lòng chọn ít nhất một UID nhân vật</value>
   </data>
   <data name="HutaoSync_ErrSelectFufuArchive" xml:space="preserve">
-    <value>Vui lòng chọn một bản lưu đám mây FufuLauncher trước</value>
+    <value>Vui lòng chọn một bản lưu đám mây NanaLauncher trước</value>
   </data>
   <data name="HutaoSync_ErrArchiveNoValidRecords" xml:space="preserve">
-    <value>Không tìm thấy bản ghi hợp lệ nào trong bản lưu đám mây FufuLauncher đã chọn</value>
+    <value>Không tìm thấy bản ghi hợp lệ nào trong bản lưu đám mây NanaLauncher đã chọn</value>
   </data>
   <data name="HutaoSync_ErrNoHutaoGachaData" xml:space="preserve">
     <value>Không tìm thấy lịch sử Cầu Nguyện có thể tải xuống trên Hutao Cloud</value>
   </data>
   <data name="HutaoSync_ErrNoSupportedChallengeRecords" xml:space="preserve">
-    <value>Không tìm thấy bản ghi La Hoàn Thâm Cảnh hoặc Nhà Hát Giả Tưởng trong bản lưu đám mây khiêu chiến FufuLauncher đã chọn</value>
+    <value>Không tìm thấy bản ghi La Hoàn Thâm Cảnh hoặc Nhà Hát Giả Tưởng trong bản lưu đám mây khiêu chiến NanaLauncher đã chọn</value>
   </data>
   <data name="HutaoSync_ErrSelectChallengeFirst" xml:space="preserve">
     <value>Vui lòng chọn ít nhất một bản ghi khiêu chiến để tải lên</value>
@@ -11735,7 +11735,7 @@ Chi tiết: {0}</value>
     <value>Xem thống kê toàn máy chủ cho La Hoàn Thâm Cảnh và Nhà Hát Giả Tưởng mà không cần đăng nhập Hutao Cloud. Chọn nhân vật đã liên kết để xem thêm thứ hạng cá nhân kỳ hiện tại.</value>
   </data>
   <data name="HutaoSync_PullConflictMsgFormat" xml:space="preserve">
-    <value>Bản lưu đám mây FufuLauncher '{0}' đã tồn tại. Vui lòng chọn cách xử lý:</value>
+    <value>Bản lưu đám mây NanaLauncher '{0}' đã tồn tại. Vui lòng chọn cách xử lý:</value>
   </data>
   <data name="HutaoSync_StatsCatTheater" xml:space="preserve">
     <value>Tỷ lệ ra trận Nhà Hát</value>
@@ -11747,7 +11747,7 @@ Chi tiết: {0}</value>
     <value>Tổng lượt gửi</value>
   </data>
   <data name="HutaoSync_PullSaveModeExisting" xml:space="preserve">
-    <value>Đồng bộ vào bản lưu đám mây FufuLauncher hiện có</value>
+    <value>Đồng bộ vào bản lưu đám mây NanaLauncher hiện có</value>
   </data>
   <data name="HutaoSync_StatsRoleCombatRecordCountFormat" xml:space="preserve">
     <value>{0} mẫu toàn máy chủ</value>
@@ -11762,7 +11762,7 @@ Chi tiết: {0}</value>
     <value>Cập nhật</value>
   </data>
   <data name="HutaoSync_PullSaveModeNew" xml:space="preserve">
-    <value>Tạo bản lưu đám mây FufuLauncher mới</value>
+    <value>Tạo bản lưu đám mây NanaLauncher mới</value>
   </data>
   <data name="HutaoSync_StatsCatAttend" xml:space="preserve">
     <value>Tỷ lệ ra trận La Hoàn</value>
@@ -11822,7 +11822,7 @@ Chi tiết: {0}</value>
     <value>Mẫu Nhà Hát</value>
   </data>
   <data name="HutaoSync_PullConflictTitle" xml:space="preserve">
-    <value>Bản lưu đám mây FufuLauncher đã tồn tại</value>
+    <value>Bản lưu đám mây NanaLauncher đã tồn tại</value>
   </data>
   <data name="HutaoSync_StatsFloorFormat" xml:space="preserve">
     <value>Tầng {0}</value>
@@ -11831,13 +11831,13 @@ Chi tiết: {0}</value>
     <value>C{0} {1}</value>
   </data>
   <data name="HutaoSync_PullNoExistingHint" xml:space="preserve">
-    <value>Chưa có bản lưu đám mây Cầu Nguyện FufuLauncher nào. Một bản lưu đám mây FufuLauncher mới sẽ được tạo.</value>
+    <value>Chưa có bản lưu đám mây Cầu Nguyện NanaLauncher nào. Một bản lưu đám mây NanaLauncher mới sẽ được tạo.</value>
   </data>
   <data name="HutaoSync_StatsPeriodLast" xml:space="preserve">
     <value>Kỳ trước</value>
   </data>
   <data name="HutaoSync_PullSaveModeHeader" xml:space="preserve">
-    <value>Chế độ bản lưu đám mây FufuLauncher</value>
+    <value>Chế độ bản lưu đám mây NanaLauncher</value>
   </data>
   <data name="HutaoSync_StatsTitle" xml:space="preserve">
     <value>Thống kê &amp; Xếp hạng toàn máy chủ Hutao Cloud</value>
@@ -11965,7 +11965,7 @@ Không thể tải tiểu sử.</value>
     <value>Không thể lấy danh sách người đóng góp. Vui lòng kiểm tra kết nối mạng hoặc trạng thái API.</value>
   </data>
   <data name="About_WindowTitle" xml:space="preserve">
-    <value>Giới thiệu FufuLauncher</value>
+    <value>Giới thiệu NanaLauncher</value>
   </data>
   <data name="Account_CannotExtractId" xml:space="preserve">
     <value>Không thể trích xuất ID tài khoản</value>
@@ -12248,7 +12248,7 @@ Tiếp tục?</value>
     <value>Sẵn sàng sau khi khởi động lại</value>
   </data>
   <data name="Agreement_WelcomeTitle" xml:space="preserve">
-    <value>Chào mừng đến với FufuLauncher</value>
+    <value>Chào mừng đến với NanaLauncher</value>
   </data>
   <data name="App_UpdateNoticeTitle_Format" xml:space="preserve">
     <value>Ghi chú cập nhật - v{0}</value>
@@ -13365,7 +13365,7 @@ Tiếp tục truy cập trang dự án?</value>
     <value>Xem trạng thái hoạt động của tất cả dịch vụ trên GitHub</value>
   </data>
   <data name="StarPrompt_Title" xml:space="preserve">
-    <value>Ủng hộ FufuLauncher</value>
+    <value>Ủng hộ NanaLauncher</value>
   </data>
   <data name="Startup_ErrOpenRegistryKey" xml:space="preserve">
     <value>Không thể mở khóa registry khởi động cùng hệ thống</value>
@@ -13386,7 +13386,7 @@ Tiếp tục truy cập trang dự án?</value>
     <value>Hiện không thể kết nối máy chủ cập nhật; đã bỏ qua kiểm tra cập nhật.</value>
   </data>
   <data name="UpdateService_UpToDate" xml:space="preserve">
-    <value>FufuLauncher đang ở phiên bản mới nhất.</value>
+    <value>NanaLauncher đang ở phiên bản mới nhất.</value>
   </data>
   <data name="Yae_ErrConfigNotFound_Format" xml:space="preserve">
     <value>Không tìm thấy cấu hình Yae cho phiên bản game này (mã băm 0x{0:X8}). Vui lòng cập nhật game hoặc chờ cập nhật siêu dữ liệu.</value>
@@ -14199,7 +14199,7 @@ Tiếp tục truy cập trang dự án?</value>
     <value>THÔNG TIN BÁO CÁO</value>
   </data>
   <data name="DataCenterPdf_ExportedFmt" xml:space="preserve">
-    <value>Xuất lúc: {0}  ·  FufuLauncher {1}</value>
+    <value>Xuất lúc: {0}  ·  NanaLauncher {1}</value>
   </data>
   <data name="DataCenterPdf_SnapshotFmt" xml:space="preserve">
     <value>Bản chụp dữ liệu: {0}</value>
@@ -14214,7 +14214,7 @@ Tiếp tục truy cập trang dự án?</value>
     <value>01  Tổng quan    02  Phân tích nhân vật    03  La Hoàn Thâm Cảnh    04  Ảo Cảnh Hiểm Ác    05  Cầu Nguyện &amp; Rerun    06  Phương pháp luận</value>
   </data>
   <data name="DataCenterPdf_FooterCover" xml:space="preserve">
-    <value>FufuLauncher · Phân tích Trung Tâm Dữ Liệu</value>
+    <value>NanaLauncher · Phân tích Trung Tâm Dữ Liệu</value>
   </data>
   <data name="DataCenterPdf_OverviewTitle" xml:space="preserve">
     <value>Tổng quan điều hành</value>
@@ -14301,7 +14301,7 @@ Tiếp tục truy cập trang dự án?</value>
     <value>Hướng dẫn đọc hiểu báo cáo thống kê một cách hợp lý.</value>
   </data>
   <data name="DataCenterPdf_PreparedBy" xml:space="preserve">
-    <value>Tạo bởi FufuLauncher · Trung Tâm Dữ Liệu</value>
+    <value>Tạo bởi NanaLauncher · Trung Tâm Dữ Liệu</value>
   </data>
   <data name="DataCenterPdf_PageFmt" xml:space="preserve">
     <value>Trang </value>
@@ -14422,5 +14422,14 @@ Tiếp tục truy cập trang dự án?</value>
   </data>
   <data name="GameRole_Server_Irminsul" xml:space="preserve">
     <value>Irminsul</value>
+  </data>
+  <data name="ImageSource_Nahida" xml:space="preserve">
+    <value>Nahida</value>
+  </data>
+  <data name="ImageSource_NahidaCaption" xml:space="preserve">
+    <value>Sumeru Forest · Built-in wallpaper</value>
+  </data>
+  <data name="Nana_LocalEdition" xml:space="preserve">
+    <value>Original launcher authentication and cloud archives are unavailable in the local edition. Use local import and export.</value>
   </data>
 </root>

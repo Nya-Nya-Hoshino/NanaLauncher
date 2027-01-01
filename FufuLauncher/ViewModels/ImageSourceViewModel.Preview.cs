@@ -84,6 +84,7 @@ public partial class ImageSourceViewModel
     {
         SourceTitle = SelectedTab switch
         {
+            ImageSourceTab.Nahida => "ImageSource_Nahida".GetLocalized(),
             ImageSourceTab.Official => "ImageSource_SourceOfficial".GetLocalized(),
             ImageSourceTab.RandomBlueArchive => "ImageSource_SourceRandom".GetLocalized(),
             ImageSourceTab.Bing => "ImageSource_SourceBing".GetLocalized(),
@@ -94,6 +95,7 @@ public partial class ImageSourceViewModel
 
         SourceCaption = SelectedTab switch
         {
+            ImageSourceTab.Nahida => "ImageSource_NahidaCaption".GetLocalized(),
             ImageSourceTab.Official => SelectedServer == ServerType.OS
                 ? "ServerGlobal".GetLocalized()
                 : "ServerCN".GetLocalized(),

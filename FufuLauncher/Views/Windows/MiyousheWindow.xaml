@@ -126,7 +126,7 @@
         </Grid.RowDefinitions>
         <Grid x:Name="AppTitleBar" Margin="18,0,140,0">
             <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
-                <Image Source="/Assets/WindowIcon.ico" Width="18" Height="18" />
+                <Image Source="/Assets/icon.png" Width="18" Height="18" />
                 <TextBlock Text="{helpers:Loc Key=Miyoushe_Title}" FontSize="13" />
             </StackPanel>
         </Grid>

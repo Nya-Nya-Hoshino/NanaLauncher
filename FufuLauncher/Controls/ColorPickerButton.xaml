@@ -194,7 +194,7 @@
                                  FontFamily="Consolas"
                                  LostFocus="OnHexLostFocus"
                                  MaxLength="9"
-                                 PlaceholderText="#0078D7"
+                                 PlaceholderText="#287555"
                                  TextChanged="OnHexTextChanged" />
                     </StackPanel>
                 </ScrollViewer>

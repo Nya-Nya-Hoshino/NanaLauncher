@@ -52,6 +52,18 @@ namespace FufuLauncher.Services
         private bool _dirErrorNotified;
 
         public const string BackgroundServerKey = "BackgroundServer";
+        public const string NahidaWallpaperKey = "UseNahidaWallpaper";
+
+        public static async Task<bool> UseNahidaWallpaperAsync(ILocalSettingsService settings)
+        {
+            var choice = await settings.ReadSettingAsync(NahidaWallpaperKey);
+            if (choice != null) return Convert.ToBoolean(choice);
+
+            // Beta 1 stored the URL when a game wallpaper was explicitly selected.
+            var url = await settings.ReadSettingAsync("SelectedOnlineBackgroundUrl");
+            return string.IsNullOrWhiteSpace(url?.ToString());
+        }
+
         public const string IsBackgroundEnabledKey = "IsBackgroundEnabled";
         public const string IsStartupEnabledKey = "IsStartupEnabled";
         public const string LastAnnouncedVersionKey = "LastAnnouncedVersion";

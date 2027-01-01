@@ -15,7 +15,7 @@
         <ResourceDictionary>
             <ResourceDictionary.ThemeDictionaries>
                 <ResourceDictionary x:Key="Light">
-                    <AcrylicBrush x:Key="PanelGlassBrush" FallbackColor="#E5FFFFFF" TintColor="#FFFFFF"
+                    <AcrylicBrush x:Key="PanelGlassBrush" FallbackColor="#EDF5FCEB" TintColor="#F5FCEB"
                                   TintOpacity="0.6" />
                     <SolidColorBrush x:Key="PanelCardBrush" Color="#0A000000" />
                     <SolidColorBrush x:Key="PanelCardHoverBrush" Color="#14000000" />
@@ -26,8 +26,8 @@
                 <ResourceDictionary x:Key="Default">
                     <AcrylicBrush
                         x:Key="PanelGlassBrush"
-                        FallbackColor="#CC000000"
-                        TintColor="#000000"
+                        FallbackColor="#DF102D24"
+                        TintColor="#102D24"
                         TintOpacity="0.15" />
                     <SolidColorBrush x:Key="PanelCardBrush" Color="#14FFFFFF" />
                     <SolidColorBrush x:Key="PanelCardHoverBrush" Color="#24FFFFFF" />

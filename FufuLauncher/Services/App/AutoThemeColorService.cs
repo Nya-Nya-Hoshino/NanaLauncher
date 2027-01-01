@@ -97,7 +97,7 @@ public sealed class AutoThemeColorService : IAutoThemeColorService
         TryRunOnUiThread(() =>
         {
             var themeHex = string.IsNullOrWhiteSpace(storedThemeColor)
-                ? ThemeHelper.ToHexColor(ThemeHelper.GetSystemAccentColor())
+                ? ThemeHelper.NahidaAccent
                 : storedThemeColor!;
 
             ThemeHelper.ApplyThemeColor(themeHex);

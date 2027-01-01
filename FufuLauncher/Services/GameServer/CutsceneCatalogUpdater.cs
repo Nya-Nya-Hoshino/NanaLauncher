@@ -951,6 +951,9 @@ internal static partial class CutsceneCatalogUpdater
 
     private static IReadOnlyList<(string Name, string Url)> BuildMirrorCandidates(string rawUrl)
     {
+        if (NanaRelease.IsAsset(rawUrl))
+            return new[] { ("GitHub Releases", NanaRelease.Route(rawUrl)) };
+
         var candidates = new List<(string Name, string Url)>
         {
             ("GitHub", rawUrl),

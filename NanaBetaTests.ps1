@@ -43,6 +43,8 @@ $ctor = $store.GetConstructors([Reflection.BindingFlags]'Instance,NonPublic') | 
 $svc = $ctor.Invoke(@($handler))
 $repo = $release.GetProperty('Repository')
 # Only the test process receives this fixture. No write to the user's configuration.
+$mirror = $release.GetProperty('Mirror')
+$mirror.SetValue($null,'')
 $repo.SetValue($null,'')
 function Catalog { $svc.GetPluginListAsync($null,$null,'popular',1,20).GetAwaiter().GetResult() }
 Assert-Case ((Catalog).Total -eq 0 -and $handler.Calls -eq 0) 'unset repository makes no request'
@@ -98,3 +100,30 @@ $repo.SetValue($null,'')
 $before=$handler.Calls
 $null=Probe
 Assert-Case ($handler.Calls -eq $before) 'unconfigured updates make no network requests'
+
+# The mirror can only wrap canonical public release assets.
+$repo.SetValue($null,'Beta-Team/NanaLauncher')
+$testMirror='https://mirror.example.org/prefix'
+Assert-Case ($release::ValidMirror($testMirror)) 'HTTPS mirror prefix'
+foreach ($invalid in @('http://mirror.example.org','https://user:password@example.org','https://mirror.example.org/?key=value','https://localhost','https://127.0.0.1','https://mirror.example.org/#x','https://mirror.example.org/../x','https://mirror.example.org/https://github.com')) {
+    Assert-Case (!$release::ValidMirror($invalid)) 'invalid or credential-bearing prefix rejected'
+}
+Assert-Case ($release::Route($url+'Update.json') -ceq ($url+'Update.json')) 'direct route by default'
+$mirror.SetValue($null,$testMirror)
+Assert-Case ($release::Route($url+'Update.json') -ceq ($testMirror+'/'+$url+'Update.json')) 'prefix only wraps a public asset'
+foreach ($outside in @('https://www.miyoushe.com','https://github.com/other/other/releases/latest/download/z.zip','https://github.com/other/other/issues',($url+'z.zip?token=demo'))) {
+    Assert-Case ($release::Route($outside) -ceq $outside) 'other hosts, repositories, pages and queries stay direct'
+}
+$handler.Manifest='{"Version":"99.0.0.0"}'
+$check=Probe
+Assert-Case ($check.Succeeded -and $handler.Last -ceq ($testMirror+'/'+$url+'Update.json')) 'mirrored version request'
+$handler.Catalog='{"plugins":[]}'
+$null=Catalog
+Assert-Case ($handler.Last -ceq ($url+'plugins.json')) 'plugin hash manifest is always direct'
+$mirror.SetValue($null,'')
+$repo.SetValue($null,'')
+
+Assert-Case ($release::PackageUrl('Beta-Team/NanaLauncher','','0.1.0.2') -ceq 'https://github.com/Beta-Team/NanaLauncher/releases/download/v0.1.0.2/NanaLauncher-0.1.0.2-win-x64.zip') 'direct ZIP is pinned to the numeric version'
+Assert-Case ($release::PackageUrl('Beta-Team/NanaLauncher',$testMirror,'0.1.0.2') -ceq ($testMirror+'/'+$release::PackageUrl('Beta-Team/NanaLauncher','','0.1.0.2'))) 'mirrored ZIP uses the selected route'
+Assert-Case ($release::PackageUrl('Beta-Team/NanaLauncher',$testMirror,'2.1') -ceq '') 'invalid version cannot produce a download link'
+Assert-Case ($release::PackageUrl('Beta-Team/NanaLauncher',$testMirror,'0.1.0.2/../../file') -ceq '') 'reject malformed ZIP paths'

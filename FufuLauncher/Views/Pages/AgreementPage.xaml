@@ -28,16 +28,12 @@
                 <RowDefinition Height="*" />
             </Grid.RowDefinitions>
 
-            <Grid Grid.Row="0" x:Name="IconImage" Width="76" Height="76" Margin="0,0,0,10" Opacity="0">
-                <Ellipse Fill="#165B49"/>
-                <Path Fill="#C0EFA2" Data="M38 11 C23 25 24 34 38 46 C51 32 53 26 38 11 Z"/>
-                <Path Fill="#F4FFE2" Data="M11 29 Q36 30 36 55 Q13 54 11 29 Z M65 29 Q40 30 40 55 Q63 54 65 29 Z"/>
-                <Path Fill="#F2D482" Data="M38 45 L42 54 L52 56 L42 59 L38 68 L34 59 L24 56 L34 54 Z"/>
-            </Grid>
+            <Image Grid.Row="0" x:Name="IconImage" Width="100" Height="100" Margin="0,0,0,10"
+                   Source="ms-appx:///Assets/icon.png" Opacity="0" />
 
             <TextBlock Grid.Row="1"
                        x:Name="TitleText"
-                       Text="纳纳启动器 · Beta 1"
+                       Text="纳纳启动器 · Beta 2"
                        FontSize="20"
                        FontWeight="Bold"
                        HorizontalAlignment="Center"

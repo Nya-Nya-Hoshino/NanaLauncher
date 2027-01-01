@@ -206,6 +206,7 @@ public sealed partial class CloudSyncService : ICloudSyncService
 
         return code switch
         {
+            "LOCAL_EDITION" => "Nana_LocalEdition".GetLocalized(),
             "ACCOUNT_LOCKED" => "CloudSync_ErrLocked".GetLocalized(),
             "INVALID_CREDENTIALS" => "CloudSync_ErrInvalidCredentials".GetLocalized(),
             "EMAIL_ALREADY_REGISTERED" => "CloudSync_ErrEmailRegistered".GetLocalized(),
@@ -388,7 +389,7 @@ public sealed partial class CloudSyncService : ICloudSyncService
 
     private static Task<RawHttpResponse> SendWithTransientRetryAsync(
         Func<HttpRequestMessage> requestFactory, bool retryOnTransientFailure) =>
-        Task.FromResult(new RawHttpResponse { IsNetworkError = true, NetworkErrorMessage = "纳纳 Beta 暂不提供此项云服务。" });
+        Task.FromResult(new RawHttpResponse { IsNetworkError = true, NetworkErrorMessage = "本地版暂不支持启动器账号与云存档，请使用本地导入或导出。" });
 
     private static HttpRequestMessage CreateJsonRequest(HttpMethod method, string path, string? jsonPayload)
     {
@@ -411,7 +412,7 @@ public sealed partial class CloudSyncService : ICloudSyncService
         {
             Ok = false,
             HttpStatusCode = 0,
-            Code = "NETWORK_ERROR",
+            Code = "LOCAL_EDITION",
             Message = message ?? string.Empty
         };
 
@@ -553,8 +554,8 @@ public sealed partial class CloudSyncService : ICloudSyncService
         {
             Ok = false,
             HttpStatusCode = 403,
-            Code = "FORBIDDEN",
-            Message = "CloudSync_ErrAuthRequired".GetLocalized()
+            Code = "LOCAL_EDITION",
+            Message = "Nana_LocalEdition".GetLocalized()
         };
 
     private static string? TryGetHeader(HttpResponseHeaders headers, string name)

@@ -19,25 +19,25 @@
                 <ResourceDictionary.ThemeDictionaries>
                     <ResourceDictionary x:Key="Light">
                         <AcrylicBrush x:Key="OfficialBgPanelBrush"
-                                      TintColor="#FFFFFF"
+                                      TintColor="#F5FCEB"
                                       TintOpacity="0.6"
-                                      FallbackColor="#E5FFFFFF" />
+                                      FallbackColor="#EDF5FCEB" />
                         <SolidColorBrush x:Key="OfficialBgStrokeBrush" Color="#1A000000" />
                         <SolidColorBrush x:Key="OfficialBgTileBrush" Color="#14000000" />
                     </ResourceDictionary>
                     <ResourceDictionary x:Key="Default">
                         <AcrylicBrush x:Key="OfficialBgPanelBrush"
-                                      TintColor="#000000"
+                                      TintColor="#102D24"
                                       TintOpacity="0.15"
-                                      FallbackColor="#CC000000" />
+                                      FallbackColor="#DF102D24" />
                         <SolidColorBrush x:Key="OfficialBgStrokeBrush" Color="#20FFFFFF" />
                         <SolidColorBrush x:Key="OfficialBgTileBrush" Color="#26FFFFFF" />
                     </ResourceDictionary>
                     <ResourceDictionary x:Key="Dark">
                         <AcrylicBrush x:Key="OfficialBgPanelBrush"
-                                      TintColor="#000000"
+                                      TintColor="#102D24"
                                       TintOpacity="0.15"
-                                      FallbackColor="#CC000000" />
+                                      FallbackColor="#DF102D24" />
                         <SolidColorBrush x:Key="OfficialBgStrokeBrush" Color="#20FFFFFF" />
                         <SolidColorBrush x:Key="OfficialBgTileBrush" Color="#26FFFFFF" />
                     </ResourceDictionary>
@@ -78,7 +78,7 @@
                     Width="16"
                     Height="16"
                     VerticalAlignment="Center"
-                    Source="/Assets/WindowIcon.ico" />
+                    Source="/Assets/icon.png" />
                 <TextBlock
                     VerticalAlignment="Center"
                     FontSize="13"

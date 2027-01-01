@@ -246,11 +246,11 @@ public partial class MainViewModel
         GameCheckinTextBrush = CreateBrush(checkinColor, checkinOpacity);
 
         var launchOverlayColor = await _localSettingsService.ReadSettingAsync("LaunchButtonOverlayColor") as string ??
-                                 "#0078D7";
+                                 ThemeHelper.NahidaAccent;
         var autoThemeColor = App.GetService<IAutoThemeColorService>().ThemeColorHex;
         if (!string.IsNullOrWhiteSpace(autoThemeColor))
             launchOverlayColor = autoThemeColor;
-        LaunchButtonOverlayBrush = CreateBrush(launchOverlayColor, 0.4);
+        LaunchButtonOverlayBrush = CreateBrush(launchOverlayColor, 0.65);
     }
 
     private SolidColorBrush CreateBrush(string hex, double opacity)

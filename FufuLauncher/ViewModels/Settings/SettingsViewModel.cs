@@ -87,11 +87,11 @@ public partial class SettingsViewModel : ObservableRecipient
     [ObservableProperty] private BackgroundImageQuality _backgroundQuality = BackgroundImageQuality.High;
 
     [ObservableProperty] private string _appThemeColor = "";
-    [ObservableProperty] private Windows.UI.Color _appThemeColorObj = Windows.UI.Color.FromArgb(255, 0, 120, 215);
+    [ObservableProperty] private Windows.UI.Color _appThemeColorObj = ThemeHelper.NahidaColor;
     [ObservableProperty] private SolidColorBrush _autoThemeColorPreviewBrush = new(Microsoft.UI.Colors.Transparent);
     [ObservableProperty] private string _autoThemeColorPreviewText = string.Empty;
     [ObservableProperty] private Visibility _autoThemeColorPreviewVisibility = Visibility.Collapsed;
-    private Windows.UI.Color _launchButtonOverlayColorObj = Windows.UI.Color.FromArgb(255, 0, 120, 215);
+    private Windows.UI.Color _launchButtonOverlayColorObj = ThemeHelper.NahidaColor;
 
     [ObservableProperty] [NotifyPropertyChangedFor(nameof(IsManualThemeColorEnabled))]
     private bool _isAutoThemeColorEnabled;
@@ -182,7 +182,7 @@ public partial class SettingsViewModel : ObservableRecipient
     [ObservableProperty] private string _customBackgroundApiUrl = "";
     [ObservableProperty] private string _currentBackgroundApiUrl = "";
 
-    [ObservableProperty] private string _launchButtonOverlayColor = "#0078D7";
+    [ObservableProperty] private string _launchButtonOverlayColor = ThemeHelper.NahidaAccent;
     [ObservableProperty] private bool _isCpuUsageWarningEnabled = true;
     [ObservableProperty] private double _cpuUsageWarningThreshold = ProcessCpuUsageMonitor.DefaultCpuThreshold;
     [ObservableProperty] private bool _isMemoryReleaseEnabled = true;

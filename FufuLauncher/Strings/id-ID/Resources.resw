@@ -329,7 +329,7 @@ Jika tetap melanjutkan, peringatan ini akan diabaikan dan Hash preset akan diper
     <value>Tentang</value>
   </data>
   <data name="SectionSecurityAuth" xml:space="preserve">
-    <value>Autentikasi Lisensi Developer</value>
+    <value>Developer and plugin trust</value>
   </data>
   <data name="ThemeTitle" xml:space="preserve">
     <value>Tema Aplikasi</value>
@@ -914,7 +914,7 @@ Jika tetap melanjutkan, peringatan ini akan diabaikan dan Hash preset akan diper
     <value>Tentang Kami</value>
   </data>
   <data name="SecurityAuthCaption" xml:space="preserve">
-    <value>Selesaikan autentikasi lisensi developer untuk membuka fitur tertentu</value>
+    <value>Developer verification is unavailable in the local edition. Manage local plugin trust below.</value>
   </data>
   <data name="SecurityAuthBtn" xml:space="preserve">
     <value>Mulai Autentikasi Lisensi Developer</value>
@@ -1359,7 +1359,7 @@ Atau salin perintah peluncuran untuk digunakan dengan Steam atau skrip?</value>
     <value>Luncurkan Genshin Impact.lnk</value>
   </data>
   <data name="Desc_ShortcutDescription" xml:space="preserve">
-    <value>Luncurkan Genshin Impact melalui injeksi FufuLauncher</value>
+    <value>Luncurkan Genshin Impact melalui injeksi NanaLauncher</value>
   </data>
   <data name="Title_ShortcutCreated" xml:space="preserve">
     <value>Pintasan Dibuat</value>
@@ -1653,7 +1653,7 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
     <value>Abaikan Peringatan</value>
   </data>
   <data name="AppDisplayNameAdmin" xml:space="preserve">
-    <value>FufuLauncher [Administrator]</value>
+    <value>NanaLauncher [Administrator]</value>
   </data>
   <data name="HiddenFeatureTitle" xml:space="preserve">
     <value>Tidak Dapat Diakses</value>
@@ -2142,13 +2142,13 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
     <value>Pengelolaan Sumber Daya</value>
   </data>
   <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>Forum pemain, berbagi, dan masukan</value>
+    <value>Project feedback and HoYoLAB</value>
   </data>
   <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>Gabung ke forum pemain untuk berbagi tips dan mendapatkan bantuan</value>
+    <value>View known issues and report bugs on GitHub</value>
   </data>
   <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
+    <value>GitHub Issues</value>
   </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>Media dan perpustakaan sumber daya</value>
@@ -2247,7 +2247,7 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
     <value>Dukung Kami</value>
   </data>
   <data name="StarPrompt_Message" xml:space="preserve">
-    <value>Menikmati FufuLauncher? Beri kami ⭐ di GitHub — sangat berarti bagi kami!</value>
+    <value>Menikmati NanaLauncher? Beri kami ⭐ di GitHub — sangat berarti bagi kami!</value>
   </data>
   <data name="StarPrompt_GoToGitHub" xml:space="preserve">
     <value>Star di GitHub</value>
@@ -2556,7 +2556,7 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
     <value>Penggunaan Sumber Daya Jangka Panjang Abnormal Terdeteksi</value>
   </data>
   <data name="HighCpuUsage_Description" xml:space="preserve">
-    <value>Tanpa OBS terdeteksi, penggunaan CPU FufuLauncher tetap di atas 30% selama 5 menit. Ini biasanya tidak normal.</value>
+    <value>Tanpa OBS terdeteksi, penggunaan CPU NanaLauncher tetap di atas 30% selama 5 menit. Ini biasanya tidak normal.</value>
   </data>
   <data name="HighCpuUsage_SuggestedAction" xml:space="preserve">
     <value>Tindakan yang Disarankan</value>
@@ -2932,7 +2932,7 @@ Buka situs web Microsoft untuk mengunduh dan menginstalnya?</value>
     <value>Perjanjian Pengguna</value>
   </data>
   <data name="AgreementPage_Welcome" xml:space="preserve">
-    <value>Selamat datang di FufuLauncher! Harap baca perjanjian berikut dengan saksama.</value>
+    <value>Selamat datang di NanaLauncher! Harap baca perjanjian berikut dengan saksama.</value>
   </data>
   <data name="AgreementPage_AgreeCheck" xml:space="preserve">
     <value>Saya telah membaca dan menyetujui Perjanjian Pengguna</value>
@@ -4351,7 +4351,7 @@ File yang dicari:
     <value>Handle jendela tidak valid. Harap jalankan dalam mode pengguna normal atau coba lagi.</value>
   </data>
   <data name="Crash_Title" xml:space="preserve">
-    <value>FufuLauncher mengalami kesalahan</value>
+    <value>NanaLauncher mengalami kesalahan</value>
   </data>
   <data name="Crash_Message" xml:space="preserve">
     <value>Aplikasi mengalami kesalahan
@@ -4369,7 +4369,7 @@ Stack trace:
     <value>Pengecualian proses injeksi: {0}</value>
   </data>
   <data name="Program_ErrorTitle" xml:space="preserve">
-    <value>Kesalahan FufuLauncher</value>
+    <value>Kesalahan NanaLauncher</value>
   </data>
   <data name="IniFile_AccessDenied" xml:space="preserve">
     <value>Akses ditolak. Harap periksa apakah file atau folder diatur ke "read-only", atau coba jalankan launcher sebagai administrator.</value>
@@ -4437,7 +4437,7 @@ Detail: {0}</value>
     <value>Batalkan pemasangan</value>
   </data>
   <data name="PluginStoreEmptyHint" xml:space="preserve">
-    <value>Coba kategori lain, atau ubah kata kunci pencarian</value>
+    <value>Check installed plugins in the plugin manager.</value>
   </data>
   <data name="PluginStoreResetFilters" xml:space="preserve">
     <value>Atur ulang filter</value>
@@ -4953,7 +4953,7 @@ Detail: {0}</value>
     <value>Dokumen PDF</value>
   </data>
   <data name="DataPage_Exporting" xml:space="preserve">
-    <value>Membuat laporan analisis FufuLauncher…</value>
+    <value>Membuat laporan analisis NanaLauncher…</value>
   </data>
   <data name="DataPage_Exported" xml:space="preserve">
     <value>Laporan PDF diekspor: {0}</value>
@@ -5241,7 +5241,7 @@ Detail: {0}</value>
     <value>Tidak ada plugin yang cocok ditemukan</value>
   </data>
   <data name="PluginStoreNoAvailable" xml:space="preserve">
-    <value>Belum ada plugin yang tersedia</value>
+    <value>No public plugins have been published on GitHub yet.</value>
   </data>
   <data name="PluginStoreTotalPlugins" xml:space="preserve">
     <value>Total {0} plugin</value>
@@ -5250,7 +5250,7 @@ Detail: {0}</value>
     <value>Koneksi Gagal</value>
   </data>
   <data name="PluginStoreLoadFailed" xml:space="preserve">
-    <value>Gagal memuat daftar plugin, silakan coba lagi nanti</value>
+    <value>Could not read the public plugin catalog. Check the GitHub connection in settings.</value>
   </data>
   <data name="PluginStoreInstallComplete" xml:space="preserve">
     <value>Pemasangan Selesai</value>
@@ -6123,7 +6123,7 @@ Klik tombol di bawah untuk membuka browser dan mengunduh secara manual.</value>
     <value>Jalankan saat Startup</value>
   </data>
   <data name="RunAtStartupCaption" xml:space="preserve">
-    <value>Jalankan FufuLauncher secara otomatis saat Anda masuk ke Windows</value>
+    <value>Jalankan NanaLauncher secara otomatis saat Anda masuk ke Windows</value>
   </data>
   <data name="RunAtStartupFailedTitle" xml:space="preserve">
     <value>Tidak Dapat Mengaktifkan Startup Otomatis</value>
@@ -7401,7 +7401,7 @@ Lihat detailnya di Pengaturan -&gt; Autentikasi Lisensi Developer -&gt; Kepercay
     <value>Akses Ditolak</value>
   </data>
   <data name="BanCheck_KilledMessage" xml:space="preserve">
-    <value>Perangkat ini diblokir dari penggunaan FufuLauncher.{0}{0}UID: {1}{0}Alasan: {2}{0}{0}Jika Anda merasa ini adalah kesalahan, Anda dapat mengajukan banding di sini (jika UID ditampilkan sebagai "-", kosongkan dalam formulir):{0}{3}{0}{0}Buka halaman banding sekarang? Memilih "Tidak" akan langsung menutup launcher.</value>
+    <value>Perangkat ini diblokir dari penggunaan NanaLauncher.{0}{0}UID: {1}{0}Alasan: {2}{0}{0}Jika Anda merasa ini adalah kesalahan, Anda dapat mengajukan banding di sini (jika UID ditampilkan sebagai "-", kosongkan dalam formulir):{0}{3}{0}{0}Buka halaman banding sekarang? Memilih "Tidak" akan langsung menutup launcher.</value>
   </data>
   <data name="BanCheck_RevokedReason" xml:space="preserve">
     <value>akses dicabut oleh server</value>
@@ -8734,7 +8734,7 @@ Detail: {0}</value>
     <value>Cakupan acak</value>
   </data>
   <data name="ImageSource_RandomHint" xml:space="preserve">
-    <value>Tombol panah memuat gambar BlueArchive acak baru dan menerapkannya ke latar belakang utama.</value>
+    <value>Uses locally cached pictures. Choose Nahida for the built-in wallpaper.</value>
   </data>
   <data name="ImageSource_BingChangeOnStartup" xml:space="preserve">
     <value>Ganti wallpaper Bing saat mulai</value>
@@ -9379,7 +9379,7 @@ Detail: {0}</value>
     <value>Verifikasi Keamanan</value>
   </data>
   <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>Verifikasi - FufuLauncher</value>
+    <value>Verifikasi - NanaLauncher</value>
   </data>
   <data name="CloudSync_CloseBtn" xml:space="preserve">
     <value>Tutup</value>
@@ -10324,7 +10324,7 @@ Detail: {0}</value>
     <value>Pilih arsip permohonan cloud FufuLauncher dan unggah ke Hutao Cloud.</value>
   </data>
   <data name="HutaoSync_SelectFufuGachaArchivePlaceholder" xml:space="preserve">
-    <value>Pilih arsip permohonan FufuLauncher</value>
+    <value>Pilih arsip permohonan NanaLauncher</value>
   </data>
   <data name="HutaoSync_RefreshFufuArchiveBtn" xml:space="preserve">
     <value>Segarkan Daftar</value>
@@ -10345,7 +10345,7 @@ Detail: {0}</value>
     <value>Pilih arsip tantangan cloud FufuLauncher yang tersimpan untuk memuat catatannya otomatis (hanya mendukung unggahan Spiral Abyss dan Imaginarium Theater periode saat ini). Hutao Cloud hanya menerima unggahan tantangan untuk statistik global dan tidak menyediakan unduhan atau pemulihan catatan pribadi; cadangan pribadi Anda tetap berada di Arsip Cloud FufuLauncher.</value>
   </data>
   <data name="HutaoSync_SelectFufuChallengeArchivePlaceholder" xml:space="preserve">
-    <value>Pilih arsip tantangan FufuLauncher</value>
+    <value>Pilih arsip tantangan NanaLauncher</value>
   </data>
   <data name="HutaoSync_ChallengeInspectEmptyHint" xml:space="preserve">
     <value>Memilih arsip tantangan cloud FufuLauncher akan memuat isinya secara otomatis.</value>
@@ -10885,7 +10885,7 @@ Detail: {0}</value>
     <value>C{0} {1}</value>
   </data>
   <data name="HutaoSync_PullNoExistingHint" xml:space="preserve">
-    <value>Belum ada arsip permohonan FufuLauncher. Arsip baru akan dibuat.</value>
+    <value>Belum ada arsip permohonan NanaLauncher. Arsip baru akan dibuat.</value>
   </data>
   <data name="HutaoSync_StatsPeriodLast" xml:space="preserve">
     <value>Sebelumnya</value>
@@ -11616,7 +11616,7 @@ Detail: {0}</value>
     <value>Tukarkan sekarang</value>
   </data>
   <data name="MiyousheShop_PlanHint" xml:space="preserve">
-    <value>Rencana terjadwal akan mengirimkan permintaan untuk 1 item saat sesi dibuka. Pastikan FufuLauncher tetap berjalan atau berada di baki sistem.</value>
+    <value>Rencana terjadwal akan mengirimkan permintaan untuk 1 item saat sesi dibuka. Pastikan NanaLauncher tetap berjalan atau berada di baki sistem.</value>
   </data>
   <data name="MiyousheShop_EmptyPlans" xml:space="preserve">
     <value>Belum ada rencana penukaran.</value>
@@ -11941,7 +11941,7 @@ Gagal memuat bio.</value>
     <value>Gagal mengambil daftar kontributor. Periksa koneksi jaringan atau status API.</value>
   </data>
   <data name="About_WindowTitle" xml:space="preserve">
-    <value>Tentang FufuLauncher</value>
+    <value>Tentang NanaLauncher</value>
   </data>
   <data name="Account_CannotExtractId" xml:space="preserve">
     <value>Tidak dapat mengekstrak ID akun</value>
@@ -12209,7 +12209,7 @@ Lanjutkan?</value>
     <value>Siap digunakan setelah dimulai ulang</value>
   </data>
   <data name="Agreement_WelcomeTitle" xml:space="preserve">
-    <value>Selamat Datang di FufuLauncher</value>
+    <value>Selamat Datang di NanaLauncher</value>
   </data>
   <data name="App_UpdateNoticeTitle_Format" xml:space="preserve">
     <value>Catatan Pembaruan - v{0}</value>
@@ -13315,7 +13315,7 @@ Pengguna Global tetap dapat mengimpor riwayat permohonan melalui "Ambil via URL"
     <value>Peringatan Penggunaan CPU Tinggi Dinonaktifkan</value>
   </data>
   <data name="Settings_IndependentDeploymentDesc" xml:space="preserve">
-    <value>Deployment mandiri ini dikembangkan dan disediakan secara independen oleh kontributor PR. FufuLauncher tidak memberikan jaminan atas keamanan, stabilitas, atau pemeliharaan berkelanjutannya; harap nilai risikonya sendiri.
+    <value>Deployment mandiri ini dikembangkan dan disediakan secara independen oleh kontributor PR. NanaLauncher tidak memberikan jaminan atas keamanan, stabilitas, atau pemeliharaan berkelanjutannya; harap nilai risikonya sendiri.
 
 Lanjutkan ke halaman proyek?</value>
   </data>
@@ -13326,7 +13326,7 @@ Lanjutkan ke halaman proyek?</value>
     <value>Lihat status operasional seluruh layanan di GitHub</value>
   </data>
   <data name="StarPrompt_Title" xml:space="preserve">
-    <value>Dukung FufuLauncher</value>
+    <value>Dukung NanaLauncher</value>
   </data>
   <data name="Startup_ErrOpenRegistryKey" xml:space="preserve">
     <value>Tidak dapat membuka kunci registri startup</value>
@@ -13347,7 +13347,7 @@ Lanjutkan ke halaman proyek?</value>
     <value>Server pembaruan belum dapat dihubungi saat ini; pemeriksaan pembaruan dilewati.</value>
   </data>
   <data name="UpdateService_UpToDate" xml:space="preserve">
-    <value>FufuLauncher sudah versi terbaru.</value>
+    <value>NanaLauncher sudah versi terbaru.</value>
   </data>
   <data name="Yae_ErrConfigNotFound_Format" xml:space="preserve">
     <value>Konfigurasi Yae untuk versi game ini tidak ditemukan (hash 0x{0:X8}). Perbarui game atau tunggu pembaruan metadata.</value>
@@ -13492,5 +13492,14 @@ Lanjutkan ke halaman proyek?</value>
   </data>
   <data name="Mcp_ClientCopyFailed" xml:space="preserve">
     <value>Gagal menyalin cuplikan konfigurasi ke papan klip.</value>
+  </data>
+  <data name="ImageSource_Nahida" xml:space="preserve">
+    <value>Nahida</value>
+  </data>
+  <data name="ImageSource_NahidaCaption" xml:space="preserve">
+    <value>Sumeru Forest · Built-in wallpaper</value>
+  </data>
+  <data name="Nana_LocalEdition" xml:space="preserve">
+    <value>Original launcher authentication and cloud archives are unavailable in the local edition. Use local import and export.</value>
   </data>
 </root>

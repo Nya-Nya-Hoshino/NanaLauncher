@@ -277,10 +277,15 @@ public sealed partial class PluginSettingsPage
 
                 try
                 {
-                    response = await client.GetAsync(proxyUrl, HttpCompletionOption.ResponseHeadersRead);
+                    response = await client.GetAsync(FufuLauncher.Constants.NanaRelease.Route(proxyUrl), HttpCompletionOption.ResponseHeadersRead);
+                    if (response.StatusCode == System.Net.HttpStatusCode.NotFound && proxyUrl == ApiEndpoints.PluginProxyUrl)
+                    {
+                        response.Dispose();
+                        throw new System.IO.FileNotFoundException("当前 GitHub 版本暂未发布主插件。可在设置中检查仓库，或查看发布说明。");
+                    }
                     if (!response.IsSuccessStatusCode) throw new Exception("Plugin_Download_MainLineFailed".GetLocalized());
                 }
-                catch
+                catch (HttpRequestException) when (rawGithubUrl != proxyUrl)
                 {
                     statusText.Text = "Plugin_Download_Fallback".GetLocalized();
                     usedFallback = true;

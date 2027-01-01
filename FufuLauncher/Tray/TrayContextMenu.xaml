@@ -59,7 +59,7 @@
                     Width="20"
                     Height="20"
                     VerticalAlignment="Center"
-                    Source="/Assets/WindowIcon.ico" />
+                    Source="/Assets/icon.png" />
                 <TextBlock
                     VerticalAlignment="Center"
                     FontFamily="{StaticResource AppGlobalFont}"

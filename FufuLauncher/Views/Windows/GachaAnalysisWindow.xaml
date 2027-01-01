@@ -26,23 +26,23 @@
                 </ResourceDictionary.MergedDictionaries>
                 <ResourceDictionary.ThemeDictionaries>
                     <ResourceDictionary x:Key="Light">
-                        <AcrylicBrush x:Key="SafeGlassBrush" FallbackColor="#E5FFFFFF" TintColor="#FFFFFF"
+                        <AcrylicBrush x:Key="SafeGlassBrush" FallbackColor="#EDF5FCEB" TintColor="#F5FCEB"
                                       TintOpacity="0.6" />
                         <SolidColorBrush x:Key="SafeCardBrush" Color="#0A000000" />
                         <SolidColorBrush x:Key="SafeBorderBrush" Color="#1A000000" />
                         <SolidColorBrush x:Key="SafeTextBrush" Color="#FF000000" />
                         <SolidColorBrush x:Key="SafeSecondaryTextBrush" Color="#99000000" />
-                        <AcrylicBrush x:Key="GachaHeaderGlassBrush" FallbackColor="#F2FFFFFF" TintColor="#FFFFFF"
+                        <AcrylicBrush x:Key="GachaHeaderGlassBrush" FallbackColor="#F2FFFFFF" TintColor="#F5FCEB"
                                       TintOpacity="0.55" />
                     </ResourceDictionary>
                     <ResourceDictionary x:Key="Default">
-                        <AcrylicBrush x:Key="SafeGlassBrush" FallbackColor="#CC000000" TintColor="#000000"
+                        <AcrylicBrush x:Key="SafeGlassBrush" FallbackColor="#DF102D24" TintColor="#102D24"
                                       TintOpacity="0.15" />
                         <SolidColorBrush x:Key="SafeCardBrush" Color="#14FFFFFF" />
                         <SolidColorBrush x:Key="SafeBorderBrush" Color="#20FFFFFF" />
                         <SolidColorBrush x:Key="SafeTextBrush" Color="White" />
                         <SolidColorBrush x:Key="SafeSecondaryTextBrush" Color="#B3FFFFFF" />
-                        <AcrylicBrush x:Key="GachaHeaderGlassBrush" FallbackColor="#CC1A1A1A" TintColor="#000000"
+                        <AcrylicBrush x:Key="GachaHeaderGlassBrush" FallbackColor="#CC1A1A1A" TintColor="#102D24"
                                       TintOpacity="0.25" />
                     </ResourceDictionary>
                 </ResourceDictionary.ThemeDictionaries>

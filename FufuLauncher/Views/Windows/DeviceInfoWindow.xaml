@@ -52,7 +52,7 @@
 
         <Grid x:Name="AppTitleBar" Grid.Row="0" Height="32" VerticalAlignment="Top">
             <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="16,0,0,0" Spacing="12">
-                <Image Source="/Assets/WindowIcon.ico" Width="16" Height="16" />
+                <Image Source="/Assets/icon.png" Width="16" Height="16" />
                 <TextBlock Text="{helpers:Loc Key=DeviceInfo_Title}"
                            Style="{StaticResource CaptionTextBlockStyle}"
                            VerticalAlignment="Center" />

@@ -329,7 +329,7 @@
     <value>О программе</value>
   </data>
   <data name="SectionSecurityAuth" xml:space="preserve">
-    <value>Аутентификация лицензии разработчика</value>
+    <value>Developer and plugin trust</value>
   </data>
   <data name="ThemeTitle" xml:space="preserve">
     <value>Тема приложения</value>
@@ -914,7 +914,7 @@
     <value>О нас</value>
   </data>
   <data name="SecurityAuthCaption" xml:space="preserve">
-    <value>Аутентификация лицензии разработчика для доступа к функциям</value>
+    <value>Developer verification is unavailable in the local edition. Manage local plugin trust below.</value>
   </data>
   <data name="SecurityAuthBtn" xml:space="preserve">
     <value>Пройти аутентификацию</value>
@@ -1359,7 +1359,7 @@
     <value>Запуск Genshin Impact.lnk</value>
   </data>
   <data name="Desc_ShortcutDescription" xml:space="preserve">
-    <value>Запуск Genshin Impact через FufuLauncher</value>
+    <value>Запуск Genshin Impact через NanaLauncher</value>
   </data>
   <data name="Title_ShortcutCreated" xml:space="preserve">
     <value>Ярлык создан</value>
@@ -1653,7 +1653,7 @@
     <value>Игнорировать</value>
   </data>
   <data name="AppDisplayNameAdmin" xml:space="preserve">
-    <value>FufuLauncher [Администратор]</value>
+    <value>NanaLauncher [Администратор]</value>
   </data>
   <data name="HiddenFeatureTitle" xml:space="preserve">
     <value>Недоступно</value>
@@ -2142,13 +2142,13 @@
     <value>Управление ресурсами</value>
   </data>
   <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>Форум игроков, общение и обратная связь</value>
+    <value>Project feedback and HoYoLAB</value>
   </data>
   <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>Заходите на форум игроков за советами и помощью</value>
+    <value>View known issues and report bugs on GitHub</value>
   </data>
   <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
+    <value>GitHub Issues</value>
   </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>Управление и получение ресурсов</value>
@@ -2247,7 +2247,7 @@
     <value>Поддержка</value>
   </data>
   <data name="StarPrompt_Message" xml:space="preserve">
-    <value>Если FufuLauncher вам помог, поставьте звезду на GitHub!</value>
+    <value>Если NanaLauncher вам помог, поставьте звезду на GitHub!</value>
   </data>
   <data name="StarPrompt_GoToGitHub" xml:space="preserve">
     <value>Перейти на GitHub</value>
@@ -2556,7 +2556,7 @@
     <value>Обнаружена аномальная долгосрочная загрузка ресурсов</value>
   </data>
   <data name="HighCpuUsage_Description" xml:space="preserve">
-    <value>Без обнаружения OBS, загрузка CPU FufuLauncher держится выше 30% в течение 5 минут. Обычно это ненормально.</value>
+    <value>Без обнаружения OBS, загрузка CPU NanaLauncher держится выше 30% в течение 5 минут. Обычно это ненормально.</value>
   </data>
   <data name="HighCpuUsage_SuggestedAction" xml:space="preserve">
     <value>Рекомендуемое действие</value>
@@ -2932,7 +2932,7 @@
     <value>Пользовательское соглашение</value>
   </data>
   <data name="AgreementPage_Welcome" xml:space="preserve">
-    <value>Добро пожаловать в FufuLauncher! Пожалуйста, внимательно прочтите соглашение.</value>
+    <value>Добро пожаловать в NanaLauncher! Пожалуйста, внимательно прочтите соглашение.</value>
   </data>
   <data name="AgreementPage_AgreeCheck" xml:space="preserve">
     <value>Я прочитал и согласен с Пользовательским соглашением</value>
@@ -4355,7 +4355,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Недопустимый дескриптор окна. Запустите в обычном режиме.</value>
   </data>
   <data name="Crash_Title" xml:space="preserve">
-    <value>Ошибка FufuLauncher</value>
+    <value>Ошибка NanaLauncher</value>
   </data>
   <data name="Crash_Message" xml:space="preserve">
     <value>В приложении произошла ошибка
@@ -4373,7 +4373,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Исключение процесса инжекта: {0}</value>
   </data>
   <data name="Program_ErrorTitle" xml:space="preserve">
-    <value>Ошибка FufuLauncher</value>
+    <value>Ошибка NanaLauncher</value>
   </data>
   <data name="IniFile_AccessDenied" xml:space="preserve">
     <value>Доступ запрещён. Проверьте, не установлен ли атрибут «только чтение», или запустите от администратора.</value>
@@ -4441,7 +4441,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Отменить установку</value>
   </data>
   <data name="PluginStoreEmptyHint" xml:space="preserve">
-    <value>Попробуйте другую категорию или измените поисковый запрос</value>
+    <value>Check installed plugins in the plugin manager.</value>
   </data>
   <data name="PluginStoreResetFilters" xml:space="preserve">
     <value>Сбросить фильтры</value>
@@ -4957,7 +4957,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>PDF-документ</value>
   </data>
   <data name="DataPage_Exporting" xml:space="preserve">
-    <value>Создание аналитического отчёта FufuLauncher…</value>
+    <value>Создание аналитического отчёта NanaLauncher…</value>
   </data>
   <data name="DataPage_Exported" xml:space="preserve">
     <value>PDF-отчёт экспортирован: {0}</value>
@@ -5245,7 +5245,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Подходящие плагины не найдены</value>
   </data>
   <data name="PluginStoreNoAvailable" xml:space="preserve">
-    <value>Нет доступных плагинов</value>
+    <value>No public plugins have been published on GitHub yet.</value>
   </data>
   <data name="PluginStoreTotalPlugins" xml:space="preserve">
     <value>Всего плагинов: {0}</value>
@@ -5254,7 +5254,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Ошибка подключения</value>
   </data>
   <data name="PluginStoreLoadFailed" xml:space="preserve">
-    <value>Не удалось загрузить список плагинов. Повторите попытку позже</value>
+    <value>Could not read the public plugin catalog. Check the GitHub connection in settings.</value>
   </data>
   <data name="PluginStoreInstallComplete" xml:space="preserve">
     <value>Установка завершена</value>
@@ -6127,7 +6127,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Запускать при входе в систему</value>
   </data>
   <data name="RunAtStartupCaption" xml:space="preserve">
-    <value>Автоматически запускать FufuLauncher при входе в Windows</value>
+    <value>Автоматически запускать NanaLauncher при входе в Windows</value>
   </data>
   <data name="RunAtStartupFailedTitle" xml:space="preserve">
     <value>Не удалось включить автозапуск</value>
@@ -7403,7 +7403,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Доступ запрещён</value>
   </data>
   <data name="BanCheck_KilledMessage" xml:space="preserve">
-    <value>Этому устройству запрещено использовать FufuLauncher.{0}{0}UID: {1}{0}Причина: {2}{0}{0}Если вы считаете, что это ошибка, вы можете подать апелляцию по адресу (если UID отображается как «-», оставьте поле пустым):{0}{3}{0}{0}Открыть страницу апелляции сейчас? При выборе «Нет» лаунчер закроется.</value>
+    <value>Этому устройству запрещено использовать NanaLauncher.{0}{0}UID: {1}{0}Причина: {2}{0}{0}Если вы считаете, что это ошибка, вы можете подать апелляцию по адресу (если UID отображается как «-», оставьте поле пустым):{0}{3}{0}{0}Открыть страницу апелляции сейчас? При выборе «Нет» лаунчер закроется.</value>
   </data>
   <data name="BanCheck_RevokedReason" xml:space="preserve">
     <value>доступ отозван сервером</value>
@@ -8736,7 +8736,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Область выбора</value>
   </data>
   <data name="ImageSource_RandomHint" xml:space="preserve">
-    <value>Кнопки со стрелками загружают новое случайное изображение BlueArchive и применяют его как главный фон.</value>
+    <value>Uses locally cached pictures. Choose Nahida for the built-in wallpaper.</value>
   </data>
   <data name="ImageSource_BingChangeOnStartup" xml:space="preserve">
     <value>Менять обои Bing при запуске</value>
@@ -9222,7 +9222,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Облачный архив</value>
   </data>
   <data name="CloudSync_AccountFullBtn" xml:space="preserve">
-    <value>Облачный архив FufuLauncher</value>
+    <value>Облачный архив NanaLauncher</value>
   </data>
   <data name="CloudSync_AccountSectionSubtitle" xml:space="preserve">
     <value>Просмотр почты, статуса защиты и настроек безопасности</value>
@@ -9261,16 +9261,16 @@ UIGF v4.x/3.0/2.x</value>
     <value>Архивов достижений: {0} · Всего {1}/{2} · Занято {3}/{4}</value>
   </data>
   <data name="CloudSync_AchievementNotSignedInMsg" xml:space="preserve">
-    <value>Сначала войдите в аккаунт облачного архива FufuLauncher, чтобы управлять облачными архивами достижений.</value>
+    <value>Сначала войдите в аккаунт облачного архива NanaLauncher, чтобы управлять облачными архивами достижений.</value>
   </data>
   <data name="CloudSync_AchievementStatusSyncedFormat" xml:space="preserve">
     <value>Синхронизировано {1} достижений из «{0}»</value>
   </data>
   <data name="CloudSync_AchievementTitle" xml:space="preserve">
-    <value>Достижения · Облачный архив FufuLauncher</value>
+    <value>Достижения · Облачный архив NanaLauncher</value>
   </data>
   <data name="CloudSync_AchievementTooltip" xml:space="preserve">
-    <value>Управление облачными архивами достижений FufuLauncher (Отправка / Импорт / Перезапись / Удаление)</value>
+    <value>Управление облачными архивами достижений NanaLauncher (Отправка / Импорт / Перезапись / Удаление)</value>
   </data>
   <data name="CloudSync_AchievementUploadBtn" xml:space="preserve">
     <value>Загрузить текущие достижения</value>
@@ -9330,7 +9330,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Войдите, чтобы сохранять и синхронизировать достижения и историю молитв между устройствами.</value>
   </data>
   <data name="CloudSync_AuthTitle" xml:space="preserve">
-    <value>Вход или регистрация в облаке FufuLauncher</value>
+    <value>Вход или регистрация в облаке NanaLauncher</value>
   </data>
   <data name="CloudSync_AutoLoginDesc" xml:space="preserve">
     <value>Состояние входа безопасно сохранено на этом устройстве</value>
@@ -9381,7 +9381,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Проверка безопасности</value>
   </data>
   <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>Проверка безопасности - FufuLauncher</value>
+    <value>Проверка безопасности - NanaLauncher</value>
   </data>
   <data name="CloudSync_CloseBtn" xml:space="preserve">
     <value>Закрыть</value>
@@ -9453,7 +9453,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>В выбранной области нет локальных записей испытаний для отправки.</value>
   </data>
   <data name="CloudSync_CycleChallengeNotSignedInMsg" xml:space="preserve">
-    <value>Войдите в облачный архив FufuLauncher перед загрузкой или синхронизацией записей испытаний.</value>
+    <value>Войдите в облачный архив NanaLauncher перед загрузкой или синхронизацией записей испытаний.</value>
   </data>
   <data name="CloudSync_CycleChallengeSourceAllUids" xml:space="preserve">
     <value>Все UID ({0} зап.)</value>
@@ -9465,7 +9465,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>UID {0} (Бездна {1} / Театр {2} / Натиск {3})</value>
   </data>
   <data name="CloudSync_CycleChallengeTitle" xml:space="preserve">
-    <value>Испытания · Облачный архив FufuLauncher</value>
+    <value>Испытания · Облачный архив NanaLauncher</value>
   </data>
   <data name="CloudSync_CycleChallengeUploadBtn" xml:space="preserve">
     <value>Отправить выбранные испытания в облако</value>
@@ -9681,13 +9681,13 @@ UIGF v4.x/3.0/2.x</value>
     <value>Для выбранного аккаунта нет записей.</value>
   </data>
   <data name="CloudSync_GachaNotSignedInMsg" xml:space="preserve">
-    <value>Сначала войдите в аккаунт облачного архива FufuLauncher, чтобы управлять облачными архивами молитв.</value>
+    <value>Сначала войдите в аккаунт облачного архива NanaLauncher, чтобы управлять облачными архивами молитв.</value>
   </data>
   <data name="CloudSync_GachaSourceHeader" xml:space="preserve">
     <value>Локальный аккаунт для загрузки</value>
   </data>
   <data name="CloudSync_GachaTitle" xml:space="preserve">
-    <value>Анализ молитв · Облачный архив FufuLauncher</value>
+    <value>Анализ молитв · Облачный архив NanaLauncher</value>
   </data>
   <data name="CloudSync_GachaToolbarBtn" xml:space="preserve">
     <value>Облако</value>
@@ -9753,7 +9753,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Выйти</value>
   </data>
   <data name="CloudSync_LogoutConfirmText" xml:space="preserve">
-    <value>Выйти из аккаунта облака FufuLauncher на этом устройстве?</value>
+    <value>Выйти из аккаунта облака NanaLauncher на этом устройстве?</value>
   </data>
   <data name="CloudSync_LogoutRevokeAllCheck" xml:space="preserve">
     <value>Также выйти на всех остальных устройствах</value>
@@ -9855,7 +9855,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Не выполнен вход</value>
   </data>
   <data name="CloudSync_NotSignedInDialogTitle" xml:space="preserve">
-    <value>Требуется вход в облако FufuLauncher</value>
+    <value>Требуется вход в облако NanaLauncher</value>
   </data>
   <data name="CloudSync_OpenBtn" xml:space="preserve">
     <value>Открыть</value>
@@ -9945,7 +9945,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Загрузка выполняется путём суммирования с локальными данными: существующее время никогда не уменьшается, а пересекающиеся интервалы автоматически дедуплицируются.</value>
   </data>
   <data name="CloudSync_PlayTimeNotSignedInMsg" xml:space="preserve">
-    <value>Сначала войдите в Облачный архив FufuLauncher, чтобы загрузить или синхронизировать записи времени игры.</value>
+    <value>Сначала войдите в Облачный архив NanaLauncher, чтобы загрузить или синхронизировать записи времени игры.</value>
   </data>
   <data name="CloudSync_PlayTimeSyncBtn" xml:space="preserve">
     <value>Облако</value>
@@ -9954,7 +9954,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Загрузить или аддитивно объединить облачные архивы времени игры</value>
   </data>
   <data name="CloudSync_PlayTimeTitle" xml:space="preserve">
-    <value>Время игры · Облачный архив FufuLauncher</value>
+    <value>Время игры · Облачный архив NanaLauncher</value>
   </data>
   <data name="CloudSync_PlayTimeUploadBtn" xml:space="preserve">
     <value>Загрузить текущее время игры</value>
@@ -10083,7 +10083,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Управление облачным аккаунтом, квотами и синхронизация достижений и молитв</value>
   </data>
   <data name="CloudSync_SettingsTitle" xml:space="preserve">
-    <value>Облачный архив FufuLauncher</value>
+    <value>Облачный архив NanaLauncher</value>
   </data>
   <data name="CloudSync_SizeSummaryFormat" xml:space="preserve">
     <value>{0} (исх. {1})</value>
@@ -10170,7 +10170,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>История молитв</value>
   </data>
   <data name="CloudSync_WindowTitle" xml:space="preserve">
-    <value>Облачный архив FufuLauncher</value>
+    <value>Облачный архив NanaLauncher</value>
   </data>
   <data name="CloudSync_NavHutao" xml:space="preserve">
     <value>Hutao Cloud</value>
@@ -10191,7 +10191,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Примечание о достижениях: Hutao Cloud не поддерживает синхронизацию достижений. Продолжайте использовать окно достижений или «Облачные архивы» для резервного копирования, экспорта и импорта профилей достижений.</value>
   </data>
   <data name="HutaoSync_FufuRequiredBannerTitle" xml:space="preserve">
-    <value>Войдите и разблокируйте облако FufuLauncher для передачи данных</value>
+    <value>Войдите и разблокируйте облако NanaLauncher для передачи данных</value>
   </data>
   <data name="HutaoSync_FufuRequiredBannerMsg" xml:space="preserve">
     <value>Здесь доступны управление аккаунтом Hutao Cloud, статистика и поддержка. Для обмена с облачными архивами FufuLauncher войдите в «Аккаунт и безопасность».</value>
@@ -10287,25 +10287,25 @@ UIGF v4.x/3.0/2.x</value>
     <value>Выбрать / снять все</value>
   </data>
   <data name="HutaoSync_TargetSlotHeader" xml:space="preserve">
-    <value>Имя нового облачного архива FufuLauncher</value>
+    <value>Имя нового облачного архива NanaLauncher</value>
   </data>
   <data name="HutaoSync_TargetSlotPlaceholder" xml:space="preserve">
     <value>Только буквы, цифры, _, - или .</value>
   </data>
   <data name="HutaoSync_PickExistingSlotHeader" xml:space="preserve">
-    <value>Существующий архив молитв FufuLauncher</value>
+    <value>Существующий архив молитв NanaLauncher</value>
   </data>
   <data name="HutaoSync_PickExistingSlotPlaceholder" xml:space="preserve">
-    <value>Выберите облачный архив молитв FufuLauncher</value>
+    <value>Выберите облачный архив молитв NanaLauncher</value>
   </data>
   <data name="HutaoSync_MergeExistingCheck" xml:space="preserve">
-    <value>Объединить и сохранить прежние записи в облачном архиве FufuLauncher (Рекомендуется)</value>
+    <value>Объединить и сохранить прежние записи в облачном архиве NanaLauncher (Рекомендуется)</value>
   </data>
   <data name="HutaoSync_PullEmptyHint" xml:space="preserve">
     <value>Нажмите «Загрузить список из Hutao Cloud» выше, чтобы увидеть персонажей, сохранённых в Hutao Cloud</value>
   </data>
   <data name="HutaoSync_PullActionBtn" xml:space="preserve">
-    <value>Сохранить в облачный архив FufuLauncher</value>
+    <value>Сохранить в облачный архив NanaLauncher</value>
   </data>
   <data name="HutaoSync_DeleteHutaoUidBtn" xml:space="preserve">
     <value>Удалить из Hutao</value>
@@ -10326,7 +10326,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Выберите сохранённый облачный архив молитв FufuLauncher, загрузите список персонажей и отправьте записи в Hutao Cloud.</value>
   </data>
   <data name="HutaoSync_SelectFufuGachaArchivePlaceholder" xml:space="preserve">
-    <value>Выберите архив молитв FufuLauncher</value>
+    <value>Выберите архив молитв NanaLauncher</value>
   </data>
   <data name="HutaoSync_RefreshFufuArchiveBtn" xml:space="preserve">
     <value>Обновить список</value>
@@ -10335,7 +10335,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Загрузить содержимое архива</value>
   </data>
   <data name="HutaoSync_PushGachaEmptyHint" xml:space="preserve">
-    <value>При выборе облачного архива FufuLauncher содержимое загрузится автоматически.</value>
+    <value>При выборе облачного архива NanaLauncher содержимое загрузится автоматически.</value>
   </data>
   <data name="HutaoSync_PushGachaActionBtn" xml:space="preserve">
     <value>Отправить выбранных в Hutao Cloud</value>
@@ -10347,10 +10347,10 @@ UIGF v4.x/3.0/2.x</value>
     <value>Выберите сохранённый облачный архив испытаний FufuLauncher для автоматической загрузки записей (поддерживается отправка только текущего периода Витой Бездны и Театра «Воображариум»). Hutao Cloud принимает результаты испытаний только для общей статистики и не предоставляет загрузку или восстановление личных записей; ваши личные резервные копии по-прежнему доступны в «Облачных архивах».</value>
   </data>
   <data name="HutaoSync_SelectFufuChallengeArchivePlaceholder" xml:space="preserve">
-    <value>Выберите архив испытаний FufuLauncher</value>
+    <value>Выберите архив испытаний NanaLauncher</value>
   </data>
   <data name="HutaoSync_ChallengeInspectEmptyHint" xml:space="preserve">
-    <value>При выборе архива испытаний FufuLauncher содержимое загрузится автоматически.</value>
+    <value>При выборе архива испытаний NanaLauncher содержимое загрузится автоматически.</value>
   </data>
   <data name="HutaoSync_ChallengeActionBtn" xml:space="preserve">
     <value>Отправить выбранные в Hutao Cloud</value>
@@ -10425,16 +10425,16 @@ UIGF v4.x/3.0/2.x</value>
     <value>В Hutao Cloud загружена история молитв для {0} перс.</value>
   </data>
   <data name="HutaoSync_MsgFufuUigfLoadedFormat" xml:space="preserve">
-    <value>Загружены молитвы {0} перс. из облачного архива FufuLauncher</value>
+    <value>Загружены молитвы {0} перс. из облачного архива NanaLauncher</value>
   </data>
   <data name="HutaoSync_MsgFufuChallengeLoadedFormat" xml:space="preserve">
-    <value>Загружено {0} записей Бездны/Театра из облачного архива FufuLauncher</value>
+    <value>Загружено {0} записей Бездны/Театра из облачного архива NanaLauncher</value>
   </data>
   <data name="HutaoSync_MsgDeleteUidSuccessFormat" xml:space="preserve">
     <value>Из Hutao Cloud удалены записи молитв ({1}) для UID {0}</value>
   </data>
   <data name="HutaoSync_MsgPullGachaSuccess" xml:space="preserve">
-    <value>Сохранено {1} записей молитв для {0} перс. в облачный архив FufuLauncher «{2}» (всего {3}). Вы можете экспортировать или импортировать его на странице «Облачные архивы».</value>
+    <value>Сохранено {1} записей молитв для {0} перс. в облачный архив NanaLauncher «{2}» (всего {3}). Вы можете экспортировать или импортировать его на странице «Облачные архивы».</value>
   </data>
   <data name="HutaoSync_MsgPushGachaSuccess" xml:space="preserve">
     <value>В Hutao Cloud отправлены новые записи молитв ({1}) для {0} перс.</value>
@@ -10494,22 +10494,22 @@ UIGF v4.x/3.0/2.x</value>
     <value>Сначала войдите в аккаунт Hutao Cloud</value>
   </data>
   <data name="HutaoSync_ErrFufuLoginRequired" xml:space="preserve">
-    <value>Сначала войдите в аккаунт облачной синхронизации FufuLauncher в разделе «Аккаунт и безопасность»</value>
+    <value>Сначала войдите в аккаунт облачной синхронизации NanaLauncher в разделе «Аккаунт и безопасность»</value>
   </data>
   <data name="HutaoSync_ErrSelectUidFirst" xml:space="preserve">
     <value>Выберите хотя бы один UID персонажа</value>
   </data>
   <data name="HutaoSync_ErrSelectFufuArchive" xml:space="preserve">
-    <value>Сначала выберите облачный архив FufuLauncher</value>
+    <value>Сначала выберите облачный архив NanaLauncher</value>
   </data>
   <data name="HutaoSync_ErrArchiveNoValidRecords" xml:space="preserve">
-    <value>В выбранном облачном архиве FufuLauncher нет подходящих записей</value>
+    <value>В выбранном облачном архиве NanaLauncher нет подходящих записей</value>
   </data>
   <data name="HutaoSync_ErrNoHutaoGachaData" xml:space="preserve">
     <value>В Hutao Cloud не найдена доступная для загрузки история молитв</value>
   </data>
   <data name="HutaoSync_ErrNoSupportedChallengeRecords" xml:space="preserve">
-    <value>В облачном архиве FufuLauncher не найдены записи Бездны или Театра</value>
+    <value>В облачном архиве NanaLauncher не найдены записи Бездны или Театра</value>
   </data>
   <data name="HutaoSync_ErrSelectChallengeFirst" xml:space="preserve">
     <value>Выберите хотя бы одну запись испытания для отправки</value>
@@ -10791,7 +10791,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Просматривайте статистику Бездны и Театра без входа в Hutao Cloud. Выберите персонажа для просмотра личного рейтинга.</value>
   </data>
   <data name="HutaoSync_PullConflictMsgFormat" xml:space="preserve">
-    <value>Облачный архив FufuLauncher «{0}» уже существует. Выберите действие:</value>
+    <value>Облачный архив NanaLauncher «{0}» уже существует. Выберите действие:</value>
   </data>
   <data name="HutaoSync_StatsCatTheater" xml:space="preserve">
     <value>Участие в Театре</value>
@@ -10803,7 +10803,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Всего игроков</value>
   </data>
   <data name="HutaoSync_PullSaveModeExisting" xml:space="preserve">
-    <value>Обновить существующий облачный архив FufuLauncher</value>
+    <value>Обновить существующий облачный архив NanaLauncher</value>
   </data>
   <data name="HutaoSync_StatsRoleCombatRecordCountFormat" xml:space="preserve">
     <value>{0} записей</value>
@@ -10818,7 +10818,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Обновлено</value>
   </data>
   <data name="HutaoSync_PullSaveModeNew" xml:space="preserve">
-    <value>Создать новый облачный архив FufuLauncher</value>
+    <value>Создать новый облачный архив NanaLauncher</value>
   </data>
   <data name="HutaoSync_StatsCatAttend" xml:space="preserve">
     <value>Участие в Бездне</value>
@@ -10878,7 +10878,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Записи Театра</value>
   </data>
   <data name="HutaoSync_PullConflictTitle" xml:space="preserve">
-    <value>Облачный архив FufuLauncher уже существует</value>
+    <value>Облачный архив NanaLauncher уже существует</value>
   </data>
   <data name="HutaoSync_StatsFloorFormat" xml:space="preserve">
     <value>Этаж {0}</value>
@@ -10887,13 +10887,13 @@ UIGF v4.x/3.0/2.x</value>
     <value>С{0} {1}</value>
   </data>
   <data name="HutaoSync_PullNoExistingHint" xml:space="preserve">
-    <value>Существующие архивы молитв FufuLauncher не найдены; будет создан новый архив.</value>
+    <value>Существующие архивы молитв NanaLauncher не найдены; будет создан новый архив.</value>
   </data>
   <data name="HutaoSync_StatsPeriodLast" xml:space="preserve">
     <value>Прошлый</value>
   </data>
   <data name="HutaoSync_PullSaveModeHeader" xml:space="preserve">
-    <value>Режим облачного архива FufuLauncher</value>
+    <value>Режим облачного архива NanaLauncher</value>
   </data>
   <data name="HutaoSync_StatsTitle" xml:space="preserve">
     <value>Глобальная статистика и рейтинг Hutao Cloud</value>
@@ -11633,7 +11633,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Обменять сейчас</value>
   </data>
   <data name="MiyousheShop_PlanHint" xml:space="preserve">
-    <value>Запланированный обмен автоматически запрашивает 1 шт. в момент открытия партии. Не закрывайте FufuLauncher и оставьте его в системном трее.</value>
+    <value>Запланированный обмен автоматически запрашивает 1 шт. в момент открытия партии. Не закрывайте NanaLauncher и оставьте его в системном трее.</value>
   </data>
   <data name="MiyousheShop_EmptyPlans" xml:space="preserve">
     <value>Пока нет планов обмена.</value>
@@ -11958,7 +11958,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Не удалось получить список участников. Проверьте сеть или состояние API</value>
   </data>
   <data name="About_WindowTitle" xml:space="preserve">
-    <value>О программе FufuLauncher</value>
+    <value>О программе NanaLauncher</value>
   </data>
   <data name="Account_CannotExtractId" xml:space="preserve">
     <value>Не удалось извлечь ID аккаунта</value>
@@ -12220,7 +12220,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Готов к работе после перезапуска</value>
   </data>
   <data name="Agreement_WelcomeTitle" xml:space="preserve">
-    <value>Добро пожаловать в FufuLauncher</value>
+    <value>Добро пожаловать в NanaLauncher</value>
   </data>
   <data name="App_UpdateNoticeTitle_Format" xml:space="preserve">
     <value>Заметки об обновлении — v{0}</value>
@@ -13167,7 +13167,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Включён в список разрешений доверия платформы: {0}</value>
   </data>
   <data name="ModTrust_ReasonTrustedPlatform_Format" xml:space="preserve">
-    <value>Подписан ЦС подписи кода FufuLauncher: {0}</value>
+    <value>Подписан ЦС подписи кода NanaLauncher: {0}</value>
   </data>
   <data name="ModTrust_ReasonUnsigned" xml:space="preserve">
     <value>Без подписи: невозможно проверить издателя</value>
@@ -13328,7 +13328,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Просмотр рабочего состояния всех сервисов на GitHub</value>
   </data>
   <data name="StarPrompt_Title" xml:space="preserve">
-    <value>Поддержать FufuLauncher</value>
+    <value>Поддержать NanaLauncher</value>
   </data>
   <data name="Startup_ErrOpenRegistryKey" xml:space="preserve">
     <value>Не удалось открыть ключ реестра автозагрузки</value>
@@ -13349,7 +13349,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Сервер обновлений сейчас недоступен; проверка обновлений пропущена.</value>
   </data>
   <data name="UpdateService_UpToDate" xml:space="preserve">
-    <value>У вас установлена последняя версия FufuLauncher.</value>
+    <value>У вас установлена последняя версия NanaLauncher.</value>
   </data>
   <data name="Yae_ErrConfigNotFound_Format" xml:space="preserve">
     <value>Конфигурация Yae для этой версии игры не найдена (хэш 0x{0:X8}). Обновите игру или дождитесь обновления метаданных.</value>
@@ -13494,5 +13494,14 @@ UIGF v4.x/3.0/2.x</value>
   </data>
   <data name="Mcp_ClientCopyFailed" xml:space="preserve">
     <value>Не удалось скопировать фрагмент конфигурации в буфер обмена.</value>
+  </data>
+  <data name="ImageSource_Nahida" xml:space="preserve">
+    <value>Nahida</value>
+  </data>
+  <data name="ImageSource_NahidaCaption" xml:space="preserve">
+    <value>Sumeru Forest · Built-in wallpaper</value>
+  </data>
+  <data name="Nana_LocalEdition" xml:space="preserve">
+    <value>Original launcher authentication and cloud archives are unavailable in the local edition. Use local import and export.</value>
   </data>
 </root>

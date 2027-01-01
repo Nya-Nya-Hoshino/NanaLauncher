@@ -57,7 +57,7 @@ namespace FufuLauncher.Views
             Microsoft.UI.WindowId windowId = Microsoft.UI.Win32Interop.GetWindowIdFromWindow(hWnd);
             Microsoft.UI.Windowing.AppWindow appWindow = Microsoft.UI.Windowing.AppWindow.GetFromWindowId(windowId);
 
-            appWindow.SetIcon("WindowIcon.ico");
+            appWindow.SetIcon(System.IO.Path.Combine(System.AppContext.BaseDirectory, "Assets", "WindowIcon.ico"));
             appWindow.Resize(new Windows.Graphics.SizeInt32(1280, 800));
 
             _browserWindow.Closed += (s, args) =>

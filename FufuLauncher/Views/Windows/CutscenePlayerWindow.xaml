@@ -114,7 +114,7 @@
                     </LinearGradientBrush>
                 </Grid.Background>
                 <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
-                    <Image Source="/Assets/WindowIcon.ico" Width="16" Height="16" />
+                    <Image Source="/Assets/icon.png" Width="16" Height="16" />
                     <TextBlock x:Name="PlayerTitleText"
                                Foreground="White"
                                FontWeight="SemiBold"

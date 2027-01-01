@@ -101,6 +101,7 @@ public class PluginStoreService
         if (!NanaRelease.Configured) return new();
         using var request = new HttpRequestMessage(HttpMethod.Get, NanaRelease.Assets + "plugins.json");
         using var response = await _httpClient.SendAsync(request, HttpCompletionOption.ResponseHeadersRead);
+        if (response.StatusCode == System.Net.HttpStatusCode.NotFound) return new();
         response.EnsureSuccessStatusCode();
         await response.Content.LoadIntoBufferAsync(2 * 1024 * 1024);
         var json = await response.Content.ReadAsStringAsync();
@@ -129,7 +130,7 @@ public class PluginStoreService
             if (item.Screenshots == null || item.Screenshots.Any(img => !NanaRelease.IsAsset(img)))
                 throw new InvalidDataException("插件截图地址无效。");
             if (!string.IsNullOrWhiteSpace(item.LuaUninstallUrl))
-                throw new InvalidDataException("Beta 1 暂不支持云端卸载脚本。");
+                throw new InvalidDataException("Beta 2 暂不支持云端卸载脚本。");
         }
         return data.Plugins;
     }
@@ -179,13 +180,13 @@ public class PluginStoreService
         Task.FromException<DownloadTokenResponse>(new NotSupportedException("GitHub 公开插件无需下载令牌。"));
 
     public Task<PrivateAccessResponse> GetPrivateAccessAsync(string pluginId, string accessKey) =>
-        Task.FromException<PrivateAccessResponse>(new NotSupportedException("纳纳 Beta 不支持私有插件。"));
+        Task.FromException<PrivateAccessResponse>(new NotSupportedException("本地版暂不支持私有插件，请选择 GitHub 公开插件。"));
 
     public async Task<string> DownloadLuaScriptAsync(string luaUrl, string? expectedHash = null,
         string? dlToken = null, string? accessToken = null)
     {
         NanaRelease.RequirePlugin(luaUrl, expectedHash);
-        var url = luaUrl;
+        var url = NanaRelease.Route(luaUrl);
 
         try
         {
@@ -248,7 +249,7 @@ public class PluginStoreService
 
             NanaRelease.RequirePlugin(url, expectedHash);
             using var response =
-                await _httpClient.GetAsync(url, HttpCompletionOption.ResponseHeadersRead, cancellationToken);
+                await _httpClient.GetAsync(NanaRelease.Route(url), HttpCompletionOption.ResponseHeadersRead, cancellationToken);
 
             response.EnsureSuccessStatusCode();
             var contentType = response.Content.Headers.ContentType?.MediaType ?? "";

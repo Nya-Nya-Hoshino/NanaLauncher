@@ -21,9 +21,9 @@ public class AnnouncementService : IAnnouncementService
     public AnnouncementService(ILocalSettingsService localSettingsService)
     {
         _localSettingsService = localSettingsService;
-        _httpClient = new HttpClient();
+        _httpClient = new HttpClient(new HttpClientHandler { UseCookies = false }) { MaxResponseContentBufferSize = 65536 };
         _httpClient.Timeout = TimeSpan.FromSeconds(10);
-        _httpClient.DefaultRequestHeaders.UserAgent.ParseAdd("FufuLauncher");
+        _httpClient.DefaultRequestHeaders.UserAgent.ParseAdd("NanaLauncher");
     }
 
     public async Task<string?> GetCurrentAnnouncementUrlAsync()
@@ -31,7 +31,10 @@ public class AnnouncementService : IAnnouncementService
         try
         {
             if (!NanaRelease.Configured) return null;
-            var json = await _httpClient.GetStringAsync(ApiEndpoints.AnnouncementUrl);
+            using var reply = await _httpClient.GetAsync(NanaRelease.Route(ApiEndpoints.AnnouncementUrl));
+            if (reply.StatusCode == System.Net.HttpStatusCode.NotFound) return null;
+            reply.EnsureSuccessStatusCode();
+            var json = await reply.Content.ReadAsStringAsync();
             var data = JsonSerializer.Deserialize<AnnouncementData>(json);
 
             if (data != null && NanaRelease.IsAsset(data.Info) && data.Info.EndsWith(".html", StringComparison.OrdinalIgnoreCase))

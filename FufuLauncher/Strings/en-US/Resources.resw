@@ -253,7 +253,7 @@
     <value>About</value>
   </data>
   <data name="SectionSecurityAuth" xml:space="preserve">
-    <value>Developer License Authentication</value>
+    <value>Developer and plugin trust</value>
   </data>
   <data name="ThemeTitle" xml:space="preserve">
     <value>App Theme</value>
@@ -931,7 +931,7 @@
     <value>About Us</value>
   </data>
   <data name="SecurityAuthCaption" xml:space="preserve">
-    <value>Complete developer license authentication to unlock certain features</value>
+    <value>Developer verification is unavailable in the local edition. Manage local plugin trust below.</value>
   </data>
   <data name="SecurityAuthBtn" xml:space="preserve">
     <value>Start Developer License Authentication</value>
@@ -1388,7 +1388,7 @@ Or copy the launch command for use with Steam or scripts?</value>
     <value>Custom name (without .lnk, leave empty for default)</value>
   </data>
   <data name="Desc_ShortcutDescription" xml:space="preserve">
-    <value>Launch Genshin Impact via FufuLauncher injection</value>
+    <value>Launch Genshin Impact via NanaLauncher injection</value>
   </data>
   <data name="Title_ShortcutCreated" xml:space="preserve">
     <value>Shortcut Created</value>
@@ -1682,7 +1682,7 @@ Go to the Microsoft website to download and install it?</value>
     <value>Ignore Warning</value>
   </data>
   <data name="AppDisplayNameAdmin" xml:space="preserve">
-    <value>FufuLauncher [Administrator]</value>
+    <value>NanaLauncher [Administrator]</value>
   </data>
   <data name="HiddenFeatureTitle" xml:space="preserve">
     <value>Inaccessible</value>
@@ -2285,13 +2285,13 @@ Go to the Microsoft website to download and install it?</value>
     <value>Resource Management</value>
   </data>
   <data name="Panel_CommunityDesc" xml:space="preserve">
-    <value>Player forum, discussions, and feedback</value>
+    <value>Project feedback and HoYoLAB</value>
   </data>
   <data name="Panel_CommunityTooltip" xml:space="preserve">
-    <value>Join the player forum to share tips and get help</value>
+    <value>View known issues and report bugs on GitHub</value>
   </data>
   <data name="CommunityWindow_Title" xml:space="preserve">
-    <value>VanillaBBS</value>
+    <value>GitHub Issues</value>
   </data>
   <data name="Panel_ResourcesDesc" xml:space="preserve">
     <value>Browse videos and manage local cutscenes</value>
@@ -2399,7 +2399,7 @@ Go to the Microsoft website to download and install it?</value>
     <value>Support Us</value>
   </data>
   <data name="StarPrompt_Message" xml:space="preserve">
-    <value>Enjoy FufuLauncher? Give us a ⭐ on GitHub — it means the world to us!</value>
+    <value>Enjoy NanaLauncher? Give us a ⭐ on GitHub — it means the world to us!</value>
   </data>
   <data name="StarPrompt_GoToGitHub" xml:space="preserve">
     <value>Star on GitHub</value>
@@ -2855,7 +2855,7 @@ Go to the Microsoft website to download and install it?</value>
     <value>Abnormal Long-Term Resource Usage Detected</value>
   </data>
   <data name="HighCpuUsage_Description" xml:space="preserve">
-    <value>Without OBS detected, FufuLauncher's CPU usage has remained above 30% for 5 minutes. This is usually not normal.</value>
+    <value>Without OBS detected, NanaLauncher's CPU usage has remained above 30% for 5 minutes. This is usually not normal.</value>
   </data>
   <data name="HighCpuUsage_SuggestedAction" xml:space="preserve">
     <value>Recommended Action</value>
@@ -3303,7 +3303,7 @@ Go to the Microsoft website to download and install it?</value>
     <value>User Agreement</value>
   </data>
   <data name="AgreementPage_Welcome" xml:space="preserve">
-    <value>Welcome to FufuLauncher! Please read the following agreement carefully.</value>
+    <value>Welcome to NanaLauncher! Please read the following agreement carefully.</value>
   </data>
   <data name="AgreementPage_AgreeCheck" xml:space="preserve">
     <value>I have read and agree to the User Agreement</value>
@@ -4797,7 +4797,7 @@ Files searched:
     <value>Window handle is invalid. Please run in normal user mode or try again.</value>
   </data>
   <data name="Crash_Title" xml:space="preserve">
-    <value>FufuLauncher encountered an error</value>
+    <value>NanaLauncher encountered an error</value>
   </data>
   <data name="Crash_Message" xml:space="preserve">
     <value>The application encountered an error
@@ -4815,7 +4815,7 @@ Stack trace:
     <value>Injection process exception: {0}</value>
   </data>
   <data name="Program_ErrorTitle" xml:space="preserve">
-    <value>FufuLauncher Error</value>
+    <value>NanaLauncher Error</value>
   </data>
   <data name="IniFile_AccessDenied" xml:space="preserve">
     <value>Access denied. Please check if the file or folder is set to "read-only", or try running the launcher as administrator.</value>
@@ -4952,7 +4952,7 @@ Details: {0}</value>
     <value>No matching plugins found</value>
   </data>
   <data name="PluginStoreNoAvailable" xml:space="preserve">
-    <value>No plugins available</value>
+    <value>No public plugins have been published on GitHub yet.</value>
   </data>
   <data name="PluginStoreTotalPlugins" xml:space="preserve">
     <value>{0} plugins total</value>
@@ -4961,7 +4961,7 @@ Details: {0}</value>
     <value>Connection failed</value>
   </data>
   <data name="PluginStoreLoadFailed" xml:space="preserve">
-    <value>Failed to load plugin list. Please try again later.</value>
+    <value>Could not read the public plugin catalog. Check the GitHub connection in settings.</value>
   </data>
   <data name="PluginStoreInstallComplete" xml:space="preserve">
     <value>Install complete</value>
@@ -5164,7 +5164,7 @@ Do you still want to execute it? (Not recommended)</value>
     <value>Cancel install</value>
   </data>
   <data name="PluginStoreEmptyHint" xml:space="preserve">
-    <value>Try another category, or adjust your search keywords</value>
+    <value>Check installed plugins in the plugin manager.</value>
   </data>
   <data name="PluginStoreResetFilters" xml:space="preserve">
     <value>Reset filters</value>
@@ -5680,7 +5680,7 @@ Do you still want to execute it? (Not recommended)</value>
     <value>PDF document</value>
   </data>
   <data name="DataPage_Exporting" xml:space="preserve">
-    <value>Creating the FufuLauncher analysis report…</value>
+    <value>Creating the NanaLauncher analysis report…</value>
   </data>
   <data name="DataPage_Exported" xml:space="preserve">
     <value>PDF report exported: {0}</value>
@@ -7234,7 +7234,7 @@ See Settings -&gt; Security -&gt; Code signing trust for details.</value>
     <value>Launch at Startup</value>
   </data>
   <data name="RunAtStartupCaption" xml:space="preserve">
-    <value>Start FufuLauncher automatically when you sign in to Windows</value>
+    <value>Start NanaLauncher automatically when you sign in to Windows</value>
   </data>
   <data name="RunAtStartupFailedTitle" xml:space="preserve">
     <value>Couldn't Enable Launch at Startup</value>
@@ -7309,7 +7309,7 @@ See Settings -&gt; Security -&gt; Code signing trust for details.</value>
     <value>Access Denied</value>
   </data>
   <data name="BanCheck_KilledMessage" xml:space="preserve">
-    <value>This device is blocked from using FufuLauncher.{0}{0}UID: {1}{0}Reason: {2}{0}{0}If you believe this is a mistake, you can file an appeal here (if the UID shows as "-", leave it blank in the form):{0}{3}{0}{0}Open the appeal page now? Choosing No will close the launcher.</value>
+    <value>This device is blocked from using NanaLauncher.{0}{0}UID: {1}{0}Reason: {2}{0}{0}If you believe this is a mistake, you can file an appeal here (if the UID shows as "-", leave it blank in the form):{0}{3}{0}{0}Open the appeal page now? Choosing No will close the launcher.</value>
   </data>
   <data name="BanCheck_RevokedReason" xml:space="preserve">
     <value>access revoked by the server</value>
@@ -9236,7 +9236,7 @@ Details: {0}</value>
     <value>Random scope</value>
   </data>
   <data name="ImageSource_RandomHint" xml:space="preserve">
-    <value>The arrow buttons load a new random BlueArchive image and apply it to the main background.</value>
+    <value>Uses locally cached pictures. Choose Nahida for the built-in wallpaper.</value>
   </data>
   <data name="ImageSource_BingChangeOnStartup" xml:space="preserve">
     <value>Change Bing wallpaper on startup</value>
@@ -9860,7 +9860,7 @@ Details: {0}</value>
     <value>Redeem now</value>
   </data>
   <data name="MiyousheShop_PlanHint" xml:space="preserve">
-    <value>Scheduled plans submit for one item at the start of the sale. Keep FufuLauncher running or in the system tray.</value>
+    <value>Scheduled plans submit for one item at the start of the sale. Keep NanaLauncher running or in the system tray.</value>
   </data>
   <data name="MiyousheShop_EmptyPlans" xml:space="preserve">
     <value>There are no redemption plans.</value>
@@ -10160,7 +10160,7 @@ Details: {0}</value>
     <value>Verification</value>
   </data>
   <data name="CloudSync_CaptchaWindowTitle" xml:space="preserve">
-    <value>Verification - FufuLauncher</value>
+    <value>Verification - NanaLauncher</value>
   </data>
   <data name="CloudSync_CloseBtn" xml:space="preserve">
     <value>Close</value>
@@ -11967,7 +11967,7 @@ Failed to load bio.</value>
     <value>Failed to fetch contributors. Check your network connection or API status.</value>
   </data>
   <data name="About_WindowTitle" xml:space="preserve">
-    <value>About FufuLauncher</value>
+    <value>About NanaLauncher</value>
   </data>
   <data name="Account_CannotExtractId" xml:space="preserve">
     <value>Unable to extract account ID</value>
@@ -12250,7 +12250,7 @@ Continue?</value>
     <value>Ready after restarting</value>
   </data>
   <data name="Agreement_WelcomeTitle" xml:space="preserve">
-    <value>Welcome to FufuLauncher</value>
+    <value>Welcome to NanaLauncher</value>
   </data>
   <data name="App_UpdateNoticeTitle_Format" xml:space="preserve">
     <value>Update Notes - v{0}</value>
@@ -13367,7 +13367,7 @@ Continue to the project page?</value>
     <value>View operational status of all services on GitHub</value>
   </data>
   <data name="StarPrompt_Title" xml:space="preserve">
-    <value>Support FufuLauncher</value>
+    <value>Support NanaLauncher</value>
   </data>
   <data name="Startup_ErrOpenRegistryKey" xml:space="preserve">
     <value>Unable to open startup registry key</value>
@@ -13388,7 +13388,7 @@ Continue to the project page?</value>
     <value>Unable to reach the update server right now; update check was skipped.</value>
   </data>
   <data name="UpdateService_UpToDate" xml:space="preserve">
-    <value>FufuLauncher is up to date.</value>
+    <value>NanaLauncher is up to date.</value>
   </data>
   <data name="Yae_ErrConfigNotFound_Format" xml:space="preserve">
     <value>No Yae configuration found for this game version (hash 0x{0:X8}). Please update the game or wait for metadata updates.</value>
@@ -14202,7 +14202,7 @@ Continue to the project page?</value>
     <value>REPORT METADATA</value>
   </data>
   <data name="DataCenterPdf_ExportedFmt" xml:space="preserve">
-    <value>Exported: {0}  ·  FufuLauncher {1}</value>
+    <value>Exported: {0}  ·  NanaLauncher {1}</value>
   </data>
   <data name="DataCenterPdf_SnapshotFmt" xml:space="preserve">
     <value>Data snapshot: {0}</value>
@@ -14217,7 +14217,7 @@ Continue to the project page?</value>
     <value>01  Executive overview    02  Character intelligence    03  Spiral Abyss    04  Stygian Onslaught    05  Banners &amp; reruns    06  Methodology</value>
   </data>
   <data name="DataCenterPdf_FooterCover" xml:space="preserve">
-    <value>FufuLauncher · Data Center Analysis</value>
+    <value>NanaLauncher · Data Center Analysis</value>
   </data>
   <data name="DataCenterPdf_OverviewTitle" xml:space="preserve">
     <value>Executive overview</value>
@@ -14304,7 +14304,7 @@ Continue to the project page?</value>
     <value>How to read this report responsibly.</value>
   </data>
   <data name="DataCenterPdf_PreparedBy" xml:space="preserve">
-    <value>Prepared by FufuLauncher · Data Center</value>
+    <value>Prepared by NanaLauncher · Data Center</value>
   </data>
   <data name="DataCenterPdf_PageFmt" xml:space="preserve">
     <value>Page </value>
@@ -14425,5 +14425,14 @@ Continue to the project page?</value>
   </data>
   <data name="GameRole_Server_Irminsul" xml:space="preserve">
     <value>Irminsul</value>
+  </data>
+  <data name="ImageSource_Nahida" xml:space="preserve">
+    <value>Nahida</value>
+  </data>
+  <data name="ImageSource_NahidaCaption" xml:space="preserve">
+    <value>Sumeru Forest · Built-in wallpaper</value>
+  </data>
+  <data name="Nana_LocalEdition" xml:space="preserve">
+    <value>Original launcher authentication and cloud archives are unavailable in the local edition. Use local import and export.</value>
   </data>
 </root>

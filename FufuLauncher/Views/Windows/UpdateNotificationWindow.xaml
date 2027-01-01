@@ -40,7 +40,7 @@
             </Grid.ColumnDefinitions>
 
             <Image Grid.Column="0" Width="16" Height="16" Margin="12,0,0,0"
-                   Source="/Assets/WindowIcon.ico" VerticalAlignment="Center" />
+                   Source="/Assets/icon.png" VerticalAlignment="Center" />
 
             <TextBlock x:Name="TitleBarText" Grid.Column="1" Text="{helpers:Loc Key=UpdateNotification_Title}"
                        Style="{StaticResource BodyTextBlockStyle}"

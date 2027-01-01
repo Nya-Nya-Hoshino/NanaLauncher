@@ -10,20 +10,20 @@
         <ResourceDictionary>
             <ResourceDictionary.ThemeDictionaries>
                 <ResourceDictionary x:Key="Light">
-                    <AcrylicBrush x:Key="ImageSourceCardBrush" TintColor="#FFFFFF" TintOpacity="0.6"
-                                  FallbackColor="#E5FFFFFF" />
+                    <AcrylicBrush x:Key="ImageSourceCardBrush" TintColor="#F5FCEB" TintOpacity="0.6"
+                                  FallbackColor="#EDF5FCEB" />
                     <SolidColorBrush x:Key="ImageSourceOverlayButtonBrush" Color="#99FFFFFF" />
                     <SolidColorBrush x:Key="ImageSourceRailBrush" Color="#08000000" />
                 </ResourceDictionary>
                 <ResourceDictionary x:Key="Default">
-                    <AcrylicBrush x:Key="ImageSourceCardBrush" TintColor="#000000" TintOpacity="0.15"
-                                  FallbackColor="#CC000000" />
+                    <AcrylicBrush x:Key="ImageSourceCardBrush" TintColor="#102D24" TintOpacity="0.15"
+                                  FallbackColor="#DF102D24" />
                     <SolidColorBrush x:Key="ImageSourceOverlayButtonBrush" Color="#99000000" />
                     <SolidColorBrush x:Key="ImageSourceRailBrush" Color="#14FFFFFF" />
                 </ResourceDictionary>
                 <ResourceDictionary x:Key="Dark">
-                    <AcrylicBrush x:Key="ImageSourceCardBrush" TintColor="#000000" TintOpacity="0.15"
-                                  FallbackColor="#CC000000" />
+                    <AcrylicBrush x:Key="ImageSourceCardBrush" TintColor="#102D24" TintOpacity="0.15"
+                                  FallbackColor="#DF102D24" />
                     <SolidColorBrush x:Key="ImageSourceOverlayButtonBrush" Color="#99000000" />
                     <SolidColorBrush x:Key="ImageSourceRailBrush" Color="#14FFFFFF" />
                 </ResourceDictionary>
@@ -114,6 +114,14 @@
                         </Border>
 
                         <StackPanel x:Name="TabButtonPanel" Spacing="6">
+                            <Button x:Name="NahidaTabButton"
+                                    Tag="Nahida"
+                                    Click="OnTabClick"
+                                    Style="{StaticResource ImageSourceTabButtonStyle}"
+                                    AutomationProperties.Name="{helpers:Loc Key=ImageSource_Nahida}"
+                                    ToolTipService.ToolTip="{helpers:Loc Key=ImageSource_Nahida}">
+                                <Image Width="26" Height="26" Stretch="Uniform" Source="ms-appx:///Assets/icon.png" />
+                            </Button>
                             <Button x:Name="OfficialTabButton"
                                     Tag="Official"
                                     Click="OnTabClick"
@@ -129,8 +137,7 @@
                                     Style="{StaticResource ImageSourceTabButtonStyle}"
                                     AutomationProperties.Name="{helpers:Loc Key=ImageSource_SourceRandom}"
                                     ToolTipService.ToolTip="{helpers:Loc Key=ImageSource_SourceRandom}">
-                                <Image Width="24" Height="24" Stretch="Uniform" Opacity="0.55"
-                                       Source="ms-appx:///Assets/ImageSources/bluearchive.png" />
+                                <FontIcon FontSize="18" Glyph="&#xE8F1;" />
                             </Button>
                             <Button x:Name="BingTabButton"
                                     Tag="Bing"
