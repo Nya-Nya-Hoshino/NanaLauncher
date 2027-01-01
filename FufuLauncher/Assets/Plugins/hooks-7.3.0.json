@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2027-01-01",
+  "game": {
+    "family": "Genshin Impact",
+    "version": "7.3.0",
+    "executable": "YuanShen.exe",
+    "executableSha256": "B77B586DDC5D69EC7F1F70DB3C44DCF18FE2A59842F7277427215A4C99F7645E",
+    "antiCheatModule": "mhypbase.dll",
+    "antiCheatModuleSha256": "8EBC9D46739D5A0CD9816A478335CCFAC143A52743458888E6588F501D3BBB81"
+  },
+  "sources": {
+    "mainPlugin": {
+      "folder": "FuFuPlugin",
+      "dll": "FufuLauncher.UnlockerIsland.dll",
+      "sha256": "481675B3E3DBD6979DF03CF4988326A741A676E4DD51424645FF6823196F3045",
+      "packed": true,
+      "packing": "UPX",
+      "unpackedWarmSize": 596320,
+      "gameVersionRule": "7.3.*",
+      "bundledInRelease": true
+    },
+    "overlayPlugin": {
+      "folder": "FPS",
+      "dll": "FPS.dll",
+      "sha256": "78F08FD138F25FA6EB33FC4BFF5E40EECEC149FED49F1A63F2B14F93AACD84F8",
+      "gameVersionRule": "*"
+    },
+    "optionalNativeLoader": {
+      "file": "Launcher.dll",
+      "sha256": "E2A93E0EC0855514B11AFD20851E9DE17C869C491206DE9D4B90520EF0C8EF4C",
+      "exports": ["GetDefaultDllPath", "LaunchGameAndInject", "ValidateDllPath", "ValidateGamePath"]
+    }
+  },
+  "verification": {
+    "rule": "Runtime hooks are owned by the injected plugin. The launcher resolves each plugin's declared game-version rule, injects only active x64 DLLs and never hardcodes game RVAs.",
+    "pluginGuard": [
+      "Unsupported executable. Expected YuanShen or GenshinImpact 7.3.",
+      "Selected 7.3 ",
+      "failed 7.3 entry validation."
+    ],
+    "addressPolicy": "AOB/pattern scan inside the plugin; the result page can dump plugin-resolved feature offsets with DumpOffsets.",
+    "offsetDump": {
+      "config": "DumpOffsets",
+      "output": "offsets.txt",
+      "heading": "Feature Offsets Dump"
+    }
+  },
+  "hooks": [
+    {
+      "id": "frame.pacing",
+      "category": "render",
+      "config": ["FpsUnlock", "TargetFps", "VSync", "ToggleKey"],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "pattern-scan",
+      "evidence": ["FpsUnlock", "TargetFps", "GetFrameCount", "SetFrameCount", "hk_GetFrameCount"],
+      "notes": "Frame-count and frame-pacing override; display refresh/FOV features depend on this path."
+    },
+    {
+      "id": "camera.fov",
+      "category": "camera",
+      "config": ["FovUnlock", "FovValue", "FovLimitCheck"],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "pattern-scan",
+      "evidence": ["ChangeFOV", "hk_ChangeFov"],
+      "notes": "Hooks the game's FOV change function and applies the configured value."
+    },
+    {
+      "id": "camera.event",
+      "category": "camera",
+      "config": ["DisableCameraMove"],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "pattern-scan",
+      "evidence": ["EventCamera"],
+      "notes": "Suppresses event/burst camera movement."
+    },
+    {
+      "id": "camera.free",
+      "category": "camera",
+      "config": [
+        "EnableFreeCam", "EnableFreeCamMovementFix", "FreeCamForward", "FreeCamBackward",
+        "FreeCamLeft", "FreeCamRight", "FreeCamUp", "FreeCamDown", "FreeCamSpeedUp",
+        "FreeCamSpeedDown", "FreeCamKey", "FreeCamResetKey"
+      ],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "shared-camera + input-hook scan",
+      "evidence": ["FreeCamera", "FreeCamera keyboard hook", "Camera view-input filter"],
+      "notes": "Uses the shared camera path and dispatches keyboard input to camera-relative movement."
+    },
+    {
+      "id": "camera.offset-and-collision",
+      "category": "camera",
+      "config": [],
+      "optionalConfig": [
+        "DisableCameraSmooth", "DisableCameraBlend", "DisableCameraCollision", "EnableCameraDistance",
+        "CameraMaxDistance", "EnableCameraOffset", "CameraOffsetKey", "CameraOffsetX", "CameraOffsetY",
+        "CameraOffsetZ", "CameraHeightOffset", "CameraHeightTransitionSpeed"
+      ],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "camera-state + third-person camera scan",
+      "evidence": [
+        "CameraStateBlender Tick Hook", "Camera distance Collect hook",
+        "Native third-person camera offset/collision hook"
+      ],
+      "notes": "Optional experimental native camera path; dependency failures disable only this group."
+    },
+    {
+      "id": "ui.quest-banner",
+      "category": "ui",
+      "config": ["HideQuestBanner", "RemoveTeamAnim"],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "pattern-scan",
+      "evidence": [
+        "hk_SetupQuestBanner",
+        "/Canvas/Pages/InLevelMapPage/GrpMap/GrpPointTips/Layout/QuestBanner"
+      ],
+      "notes": "Toggles the native quest banner GameObject path."
+    },
+    {
+      "id": "ui.uid",
+      "category": "ui",
+      "config": [
+        "HideUID", "EnableCustomUID", "CustomUIDStr", "EnableCustomUIDColor",
+        "CustomUIDColorR", "CustomUIDColorG", "CustomUIDColorB", "CustomUIDColorA"
+      ],
+      "optionalConfig": ["HideProfileUID"],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "pattern-scan + UI path",
+      "evidence": [
+        "SetProfileUIDActive",
+        "/Canvas/Pages/PlayerProfilePage/GrpProfile/Right/GrpPlayerCard/UID",
+        "/BetaWatermarkCanvas(Clone)/Panel/TxtUID"
+      ],
+      "notes": "Hides or replaces the in-game and profile UID; custom color is a developer option."
+    },
+    {
+      "id": "gameplay.craft",
+      "category": "gameplay",
+      "config": ["RedirectCraft", "CraftKey"],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "pattern-scan",
+      "evidence": ["CraftPartner", "CraftEntry", "hk_CraftEntry", "Hotkey] Craft function triggered"],
+      "notes": "Redirects the craft-entry interaction and exposes a configurable hotkey."
+    },
+    {
+      "id": "gameplay.resin",
+      "category": "gameplay",
+      "config": [
+        "ResinItem000106", "ResinItem000201", "ResinItem107009", "ResinItem107012", "ResinItem220007"
+      ],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "pattern-scan + event hook",
+      "evidence": [
+        "SetupResinList", "RefreshResinList", "ResinContext.Show", "ResinContext.OnDisable",
+        "ResinInventoryChanged", "ResinItemCount"
+      ],
+      "notes": "Filters resin item choices in the native reward UI; native filtering remains the fallback when event dependencies change."
+    },
+    {
+      "id": "world.grass",
+      "category": "world",
+      "config": ["HideGrass", "HideGrassIndiscriminate"],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "pattern-scan",
+      "evidence": ["HideGrass", "HideGrassIndiscriminate"],
+      "notes": "Selective and indiscriminate grass suppression."
+    },
+    {
+      "id": "companion.paimon",
+      "category": "world",
+      "config": ["DisplayPaimonV2"],
+      "optionalConfig": ["EnablePaimonFollow"],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "pattern-scan + UI path",
+      "evidence": [
+        "AvatarPaimonAppear", "PaimonFollow ready",
+        "/EntityRoot/OtherGadgetRoot/NPC_Guide_Paimon(Clone)",
+        "/EntityRoot/OtherGadgetRoot/NPC_Guide_Paimon_Dive(Clone)"
+      ],
+      "notes": "Summons or attaches the companion Paimon entity; disabled when engine struct layout changed."
+    },
+    {
+      "id": "render.fog-and-character-fade",
+      "category": "render",
+      "config": ["DisableFog", "DisableCharFade"],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "pattern-scan",
+      "evidence": ["DisableFog", "DisableCharFade"],
+      "notes": "Disables distance fog and the native character fade effect."
+    },
+    {
+      "id": "render.damage-text",
+      "category": "render",
+      "config": ["DisableDamageText", "EnableRainbowDamage", "RainbowDamageMode", "RainbowFixedColorIdx"],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "pattern-scan",
+      "evidence": ["DamageText", "Rainbow Damage Hooks Ready", "RainbowDamage exception"],
+      "notes": "Hides damage numbers or recolors them; repeated exceptions restore the original function."
+    },
+    {
+      "id": "input.cursor-and-gamepad",
+      "category": "input",
+      "config": ["TouchScreen", "EnableGamepadHotSwitch"],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "pattern-scan",
+      "evidence": ["Hook SetCursor Ready", "Hook SetCursor Failed"],
+      "notes": "Switch touch/mobile UI mode and hot-switch gamepad input."
+    },
+    {
+      "id": "gameplay.clock-speedup",
+      "category": "gameplay",
+      "config": ["ClockSpeedup"],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "pattern-scan",
+      "evidence": ["Clock Debug] OK Button Hook Triggered", "ClockPage.Ok", "ClockPage.Close", "ClockPage.Finish"],
+      "notes": "Changes time-of-day controls in the native clock UI."
+    },
+    {
+      "id": "automation.expedition",
+      "category": "automation",
+      "config": ["AutoCook", "AutoCookKey", "AutoExpedition", "AutoExpeditionKey"],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "native entry function hook",
+      "evidence": ["OPEN EXPEDITION", "ExpHandler", "g_ExpReady", "Auto Expedition function triggered"],
+      "notes": "Opens cook/expedition UI and triggers the native expedition handler when its guard state is valid."
+    },
+    {
+      "id": "window.title",
+      "category": "ui",
+      "config": ["EnableCustomTitle", "CustomTitleText"],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "Win32 window procedure hook",
+      "evidence": ["SetWindowTextA", "Y@UnityWndClass"],
+      "notes": "Replaces the Unity window title without touching game network traffic."
+    },
+    {
+      "id": "developer.network-toggle",
+      "category": "diagnostics",
+      "config": ["EnableNetworkToggle", "BlockNetwork", "NetworkToggleKey"],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "developer switch",
+      "evidence": ["EnableNetworkToggle", "BlockNetwork", "NetworkToggleKey"],
+      "notes": "Developer-only network interruption switch; not used by normal game launching."
+    },
+    {
+      "id": "developer.offset-dump",
+      "category": "diagnostics",
+      "config": ["DumpOffsets", "DebugConsole"],
+      "owner": "FufuLauncher.UnlockerIsland.dll",
+      "addressStrategy": "plugin diagnostics",
+      "evidence": ["Feature Offsets Dump", "Generated on mode", "offsets.txt"],
+      "notes": "Dumps plugin-resolved feature offsets for a new game build. Use for maintenance only."
+    }
+  ]
+}

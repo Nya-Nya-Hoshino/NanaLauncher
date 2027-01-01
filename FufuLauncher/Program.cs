@@ -5,6 +5,7 @@ Licensed under the MIT License.
 
 using System.Diagnostics;
 using System.Runtime.InteropServices;
+using System.Text;
 using FufuLauncher.Services;
 using FufuLauncher.Services.CodeSigning;
 using Microsoft.UI.Dispatching;
@@ -35,6 +36,12 @@ namespace FufuLauncher
             {
                 InitializeSubprocessLanguage(args);
                 Environment.Exit(Services.Yae.YaeAchievementReader.RunElevatedInjection(args[1]));
+                return;
+            }
+
+            if (args.Length > 0 && string.Equals(args[0], "--fufu-migrate", StringComparison.OrdinalIgnoreCase))
+            {
+                RunFufuMigrationCli(args);
                 return;
             }
 
@@ -100,6 +107,71 @@ namespace FufuLauncher
             });
         }
 
+        private static void RunFufuMigrationCli(string[] args)
+        {
+            var outputFile = string.Empty;
+            try
+            {
+                if (args.Length < 3)
+                {
+                    throw new ArgumentException(
+                        "用法：NanaLauncher.exe --fufu-migrate <Fufu根目录> <目标安装目录> [状态目录] [游戏版本] [结果文件]");
+                }
+
+                var source = args[1];
+                var target = Path.GetFullPath(args[2]);
+                Directory.CreateDirectory(target);
+                var state = args.Length > 3 && !string.IsNullOrWhiteSpace(args[3])
+                    ? Path.GetFullPath(args[3])
+                    : Path.Combine(target, "Data", "FufuMigrationCli");
+                var gameVersion = args.Length > 4 && !string.IsNullOrWhiteSpace(args[4])
+                    ? args[4]
+                    : PluginGameVersionGuard.ResolveInstalledGameVersion();
+                outputFile = args.Length > 5 && !string.IsNullOrWhiteSpace(args[5])
+                    ? Path.GetFullPath(args[5])
+                    : Path.Combine(state, "fufu-migration-cli-result.txt");
+
+                var inspection = FufuMigrationService.InspectCore(source, target,
+                    Path.Combine(target, "Data", "PluginPresets"), gameVersion);
+                var result = FufuMigrationService.MigrateCore(inspection, state, includeLoader: true,
+                    includePresets: true);
+
+                var lines = new List<string>
+                {
+                    result.Message,
+                    $"source={inspection.SourceRoot}",
+                    $"target={inspection.TargetBaseDirectory}",
+                    $"gameVersion={inspection.GameVersion}",
+                    $"migrated={string.Join(",", result.MigratedItems.Select(item => item.FolderName))}",
+                    $"loaderCopied={result.LoaderCopied}",
+                    $"presetsCopied={result.PresetFilesCopied}",
+                    $"backup={result.BackupDirectory}",
+                    $"report={result.ReportPath}"
+                };
+                lines.AddRange(result.Warnings.Select(warning => "warning=" + warning));
+                lines.AddRange(result.Errors.Select(error => "error=" + error));
+                Directory.CreateDirectory(Path.GetDirectoryName(outputFile)!);
+                File.WriteAllText(outputFile, string.Join(Environment.NewLine, lines), new UTF8Encoding(false));
+                Environment.Exit(result.Success ? 0 : 1);
+            }
+            catch (Exception ex)
+            {
+                try
+                {
+                    if (!string.IsNullOrWhiteSpace(outputFile))
+                    {
+                        Directory.CreateDirectory(Path.GetDirectoryName(outputFile)!);
+                        File.WriteAllText(outputFile, "error=" + ex.Message, new UTF8Encoding(false));
+                    }
+                }
+                catch (Exception)
+                {
+                }
+
+                Environment.Exit(2);
+            }
+        }
+
         private static void RunElevatedInjection(string[] args)
         {
             var exitCode = 1;
@@ -115,6 +187,7 @@ namespace FufuLauncher
 
                 string dllPath;
                 string commandLineArgs;
+                PluginInjectionPlan? injectionPlan = null;
                 var separatorIndex = Array.IndexOf(args, "--", 2);
                 if (separatorIndex == -1 &&
                     TryParseLegacyElevatedInjection(args, out var legacyDllPath, out var legacyCommandLineArgs))
@@ -144,8 +217,38 @@ namespace FufuLauncher
                         return;
                     }
 
-                    dllPath = ResolveInjectDllPath(launcher);
+                    injectionPlan = PluginInjectionPlanService.Build(
+                        LightweightPluginService.PluginsDir, gameVersion: null,
+                        ignoreVersionRestriction: true);
+                    if (!injectionPlan.IsValid)
+                    {
+                        var planError = string.Join("；", injectionPlan.Errors);
+                        ElevatedInjectionResultFile.Write(planError);
+                        MessageBox(IntPtr.Zero, planError, "Program_ErrorTitle".GetLocalized(), 0x10);
+                        exitCode = 5;
+                        return;
+                    }
 
+                    if (!injectionPlan.HasEntries)
+                    {
+                        const string noPlugin = "未发现可注入的已启用插件。";
+                        ElevatedInjectionResultFile.Write(noPlugin);
+                        MessageBox(IntPtr.Zero, noPlugin, "Program_ErrorTitle".GetLocalized(), 0x10);
+                        exitCode = 6;
+                        return;
+                    }
+
+                    foreach (var planEntry in injectionPlan.Entries)
+                    {
+                        DebugLog.Info("Program",
+                            $"[Program] Injection plan: {planEntry.PluginId} -> {planEntry.DllPath}");
+                    }
+
+                    dllPath = ResolveInjectDllPath(launcher);
+                    if (string.IsNullOrWhiteSpace(dllPath) || !File.Exists(dllPath))
+                    {
+                        dllPath = injectionPlan.Entries[0].DllPath;
+                    }
 
                     for (var i = 2; i < separatorIndex; i++)
                     {
@@ -166,9 +269,17 @@ namespace FufuLauncher
                 try
                 {
                     var trustGate = new ModTrustGate(new CodeSigningTrustService());
-                    var decision = trustGate.EvaluateForLoading(dllPath);
-                    if (!decision.Allowed)
+                    var trustedTargets = injectionPlan?.Entries.Select(entry => entry.DllPath).ToList()
+                                         ?? new List<string>();
+                    if (!string.IsNullOrWhiteSpace(dllPath) && !trustedTargets.Contains(dllPath, StringComparer.OrdinalIgnoreCase))
                     {
+                        trustedTargets.Add(dllPath);
+                    }
+
+                    foreach (var trustedTarget in trustedTargets)
+                    {
+                        var decision = trustGate.EvaluateForLoading(trustedTarget);
+                        if (decision.Allowed) continue;
                         MessageBox(IntPtr.Zero,
                             string.Format("ModTrust_BlockedMsg".GetLocalized(), decision.Reason),
                             "ModTrust_BlockedTitle".GetLocalized(), 0x30);
@@ -182,8 +293,34 @@ namespace FufuLauncher
                         $"[Program] Pre-injection trust check exception (continuing injection): {ex.Message}");
                 }
 
-                var result = launcher.LaunchGameAndInject(gameExePath, dllPath, commandLineArgs, out var errorMessage,
-                    out var pid);
+                int result;
+                string errorMessage;
+                int pid;
+                var preferNative = injectionPlan == null || injectionPlan.NativeScanSafe;
+                if (LauncherService.IsLauncherDllLoaded && preferNative)
+                {
+                    result = launcher.LaunchGameAndInject(gameExePath, dllPath, commandLineArgs, out errorMessage,
+                        out pid);
+                }
+                else
+                {
+                    if (LauncherService.IsLauncherDllLoaded && injectionPlan is { NativeScanSafe: false })
+                    {
+                        DebugLog.Info("Program",
+                            "[Program] Native helper skipped because some active DLLs are outside the injection plan.");
+                    }
+
+                    var managed = PluginInjectionRuntime.LaunchAndInject(gameExePath, commandLineArgs,
+                        LightweightPluginService.PluginsDir, gameVersion: null, ignoreVersionRestriction: true);
+                    result = managed.Success ? 0 : 2;
+                    errorMessage = managed.ErrorMessage;
+                    pid = managed.ProcessId;
+                    if (managed.Success)
+                    {
+                        DebugLog.Info("Program",
+                            $"[Program] Managed injection complete (PID {pid}): {string.Join(", ", managed.InjectedDlls)}");
+                    }
+                }
                 if (result != 0)
                 {
                     var failureMessage =

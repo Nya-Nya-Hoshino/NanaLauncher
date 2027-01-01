@@ -33,7 +33,7 @@
 
             <TextBlock Grid.Row="1"
                        x:Name="TitleText"
-                       Text="纳纳启动器 · Beta 3"
+                       Text="纳纳启动器 · Beta 4"
                        FontSize="20"
                        FontWeight="Bold"
                        HorizontalAlignment="Center"

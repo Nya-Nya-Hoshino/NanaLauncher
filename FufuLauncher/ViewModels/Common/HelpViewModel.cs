@@ -162,13 +162,13 @@ public partial class HelpViewModel : ObservableObject
 
     public Task InitializeAsync()
     {
-        var entry = new DocItem { Title = "Beta 3 本地版使用指南", File = "start.md", Category = "纳纳启动器", Author = "NanaLauncher" };
+        var entry = new DocItem { Title = "Beta 4 本地版使用指南", File = "start.md", Category = "纳纳启动器", Author = "NanaLauncher" };
         var section = new DocCategory { CategoryName = entry.Category };
         section.Items.Add(entry);
         AllCategories.Clear();
         AllCategories.Add(section);
         PreloadedContents[entry] = """
-            # 纳纳启动器 · Beta 3
+            # 纳纳启动器 · Beta 4
 
             ### 第一次启动
             在游戏设置中选择本机游戏目录。建议先测试普通启动。账号、游戏路径和插件目录与旧版分开保存。

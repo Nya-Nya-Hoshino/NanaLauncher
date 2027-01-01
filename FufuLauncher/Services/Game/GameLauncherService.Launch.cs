@@ -217,113 +217,144 @@ public partial class GameLauncherService
 
                     logBuilder.AppendLine($"[LaunchFlow] Config mask: {configMask}");
 
-                    var defaultDllPath = _launcherService.GetDefaultDllPath();
-                    var targetDllPath = PluginInjectionResolver.ResolvePrimaryDllPath(
-                        LightweightPluginService.PluginsDir,
-                        _lightweightPluginService.IsLightweightMode,
-                        defaultDllPath);
+                    var gameVersion = _pluginGameVersionGuard.GetGameVersion();
+                    var ignoreVersionRestriction = _pluginGameVersionGuard.IsIgnoreEnabled();
+                    var injectionPlan = PluginInjectionPlanService.Build(
+                        LightweightPluginService.PluginsDir, gameVersion, ignoreVersionRestriction);
 
-                    if (!string.IsNullOrEmpty(targetDllPath) && File.Exists(targetDllPath))
+                    foreach (var warning in injectionPlan.Warnings)
                     {
-                        logBuilder.AppendLine($"[LaunchFlow] Resolved primary plugin DLL: '{targetDllPath}'");
+                        logBuilder.AppendLine($"[LaunchFlow] Injection plan note: {warning}");
+                    }
+
+                    foreach (var entry in injectionPlan.Entries)
+                    {
+                        logBuilder.AppendLine(
+                            $"[LaunchFlow] Injection plan: {entry.PluginId} -> {entry.DllPath}");
+                    }
+
+                    if (!injectionPlan.IsValid)
+                    {
+                        var planError = "插件注入计划无效：" + string.Join("；", injectionPlan.Errors);
+                        logBuilder.AppendLine($"[LaunchFlow] Error: {planError}");
+                        result.ErrorMessage = planError;
+                        result.DetailLog = logBuilder.ToString();
+                        if (_registrySnapshot.HasSnapshot)
+                        {
+                            try
+                            {
+                                _registrySnapshot.RestoreSnapshot();
+                            }
+                            catch (Exception ex)
+                            {
+                                logBuilder.AppendLine(
+                                    $"[LaunchFlow] Registry snapshot restore failed: {ex.Message}");
+                            }
+                        }
+
+                        return result;
+                    }
+
+                    if (!injectionPlan.HasEntries)
+                    {
+                        logBuilder.AppendLine(
+                            "[LaunchFlow] No enabled plugin DLL for the current game version, falling back to normal launch");
+                        gameStarted = StartGameNormally(gameExePath, arguments, gamePath, logBuilder);
                     }
                     else
                     {
-                        logBuilder.AppendLine("[LaunchFlow] No valid plugin DLL found in plugin directory");
-                    }
-
-                    if (!string.IsNullOrEmpty(targetDllPath) && File.Exists(targetDllPath))
-                    {
-                        try
+                        foreach (var entry in injectionPlan.Entries)
                         {
-                            var fileInfo = new FileInfo(targetDllPath);
-                            if (fileInfo.Length < 10 * 1024)
+                            try
                             {
-                                logBuilder.AppendLine(
-                                    $"[LaunchFlow] Warning: plugin DLL may be corrupted (size: {fileInfo.Length} bytes)");
-                                WeakReferenceMessenger.Default.Send(new NotificationMessage(
-                                    "LaunchErr_PluginDamagedTitle".GetLocalized(),
-                                    "LaunchErr_PluginDamagedMsg".GetLocalized(),
-                                    NotificationType.Warning,
-                                    6000));
-                            }
-                        }
-                        catch (Exception ex)
-                        {
-                            logBuilder.AppendLine($"[LaunchFlow] Plugin DLL size check failed: {ex.Message}");
-                        }
-
-                        try
-                        {
-                            var trustDecision = _modTrustGate.EvaluateForLoading(targetDllPath);
-                            logBuilder.AppendLine(trustDecision.Mode == CodeSigning.ModTrustEnforcement.Off
-                                ? "[LaunchFlow] Plugin signature verification disabled, skipping trust check"
-                                : $"[LaunchFlow] Signature trust decision: {trustDecision.Result.Status} - {trustDecision.Reason}");
-
-                            if (!trustDecision.Allowed)
-                            {
-                                logBuilder.AppendLine(
-                                    "[LaunchFlow] Strict trust mode blocked the DLL, injection cancelled");
-                                WeakReferenceMessenger.Default.Send(new NotificationMessage(
-                                    "ModTrust_BlockedTitle".GetLocalized(),
-                                    string.Format("ModTrust_BlockedMsg".GetLocalized(), trustDecision.Reason),
-                                    NotificationType.Warning,
-                                    8000));
-
-                                if (_registrySnapshot.HasSnapshot)
+                                var fileInfo = new FileInfo(entry.DllPath);
+                                if (fileInfo.Length < 10 * 1024)
                                 {
-                                    try
+                                    logBuilder.AppendLine(
+                                        $"[LaunchFlow] Warning: plugin DLL may be corrupted (size: {fileInfo.Length} bytes)");
+                                    WeakReferenceMessenger.Default.Send(new NotificationMessage(
+                                        "LaunchErr_PluginDamagedTitle".GetLocalized(),
+                                        "LaunchErr_PluginDamagedMsg".GetLocalized(),
+                                        NotificationType.Warning,
+                                        6000));
+                                }
+                            }
+                            catch (Exception ex)
+                            {
+                                logBuilder.AppendLine($"[LaunchFlow] Plugin DLL size check failed: {ex.Message}");
+                            }
+
+                            try
+                            {
+                                var trustDecision = _modTrustGate.EvaluateForLoading(entry.DllPath);
+                                logBuilder.AppendLine(trustDecision.Mode == CodeSigning.ModTrustEnforcement.Off
+                                    ? "[LaunchFlow] Plugin signature verification disabled, skipping trust check"
+                                    : $"[LaunchFlow] Signature trust decision: {trustDecision.Result.Status} - {trustDecision.Reason}");
+
+                                if (!trustDecision.Allowed)
+                                {
+                                    logBuilder.AppendLine(
+                                        "[LaunchFlow] Strict trust mode blocked the DLL, injection cancelled");
+                                    WeakReferenceMessenger.Default.Send(new NotificationMessage(
+                                        "ModTrust_BlockedTitle".GetLocalized(),
+                                        string.Format("ModTrust_BlockedMsg".GetLocalized(), trustDecision.Reason),
+                                        NotificationType.Warning,
+                                        8000));
+
+                                    if (_registrySnapshot.HasSnapshot)
                                     {
-                                        _registrySnapshot.RestoreSnapshot();
+                                        try
+                                        {
+                                            _registrySnapshot.RestoreSnapshot();
+                                        }
+                                        catch (Exception ex)
+                                        {
+                                            logBuilder.AppendLine(
+                                                $"[LaunchFlow] Registry snapshot restore failed: {ex.Message}");
+                                        }
                                     }
-                                    catch (Exception ex)
+
+                                    var blockedMessage = string.Format("ModTrust_BlockedMsg".GetLocalized(),
+                                        trustDecision.Reason);
+                                    var blockedResult = new LaunchResult
                                     {
-                                        logBuilder.AppendLine(
-                                            $"[LaunchFlow] Registry snapshot restore failed: {ex.Message}");
-                                    }
+                                        Success = false,
+                                        Cancelled = false,
+                                        ErrorMessage = blockedMessage,
+                                        DetailLog = logBuilder.ToString()
+                                    };
+                                    return blockedResult;
                                 }
 
-                                var blockedMessage = string.Format("ModTrust_BlockedMsg".GetLocalized(),
-                                    trustDecision.Reason);
-                                var blockedResult = new LaunchResult
+                                if (trustDecision.ShouldNotify)
                                 {
-                                    Success = false,
-                                    Cancelled = false,
-                                    ErrorMessage = blockedMessage,
-                                    DetailLog = logBuilder.ToString()
-                                };
-                                return blockedResult;
+                                    WeakReferenceMessenger.Default.Send(new NotificationMessage(
+                                        "ModTrust_WarnTitle".GetLocalized(),
+                                        trustDecision.Reason,
+                                        NotificationType.Warning,
+                                        6000));
+                                }
                             }
-
-                            if (trustDecision.ShouldNotify)
+                            catch (Exception ex)
                             {
-                                WeakReferenceMessenger.Default.Send(new NotificationMessage(
-                                    "ModTrust_WarnTitle".GetLocalized(),
-                                    trustDecision.Reason,
-                                    NotificationType.Warning,
-                                    6000));
+                                logBuilder.AppendLine(
+                                    $"[LaunchFlow] Signature trust check failed (launch continues): {ex.Message}");
                             }
                         }
-                        catch (Exception ex)
-                        {
-                            logBuilder.AppendLine(
-                                $"[LaunchFlow] Signature trust check failed (launch continues): {ex.Message}");
-                        }
 
-                        logBuilder.AppendLine($"[LaunchFlow] Preparing DLL injection: '{targetDllPath}'");
-                        var elevatedResult = await LaunchViaElevatedProcessAsync(gameExePath, targetDllPath,
+                        var primaryEntry = injectionPlan.Entries.FirstOrDefault(entry =>
+                                               entry.PluginId.Equals(PluginInjectionResolver.MainPluginFolderName,
+                                                   StringComparison.OrdinalIgnoreCase))
+                                           ?? injectionPlan.Entries[0];
+                        logBuilder.AppendLine(
+                            $"[LaunchFlow] Preparing DLL injection for {injectionPlan.Entries.Count} plugin(s); primary: '{primaryEntry.DllPath}'");
+                        var elevatedResult = await LaunchViaElevatedProcessAsync(gameExePath, primaryEntry.DllPath,
                             configMask, arguments, logBuilder, cancellationToken);
                         gameStarted = elevatedResult.Started;
                         if (!gameStarted && !string.IsNullOrWhiteSpace(elevatedResult.Failure))
                         {
                             result.ErrorMessage = elevatedResult.Failure!;
                         }
-                    }
-                    else
-                    {
-                        logBuilder.AppendLine(
-                            "[LaunchFlow] No usable injection DLL (default path invalid, no plugin), falling back to normal launch");
-                        gameStarted = StartGameNormally(gameExePath, arguments, gamePath, logBuilder);
                     }
                 }
             }

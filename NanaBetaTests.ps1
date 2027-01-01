@@ -38,6 +38,14 @@ function Assert-Throws($Block, $Note) {
     try { & $Block | Out-Null } catch { $errorSeen = $true }
     Assert-Case $errorSeen $Note
 }
+$hookManifest = Get-Content -Raw (Join-Path $folder 'Assets/Plugins/hooks-7.3.0.json') | ConvertFrom-Json
+$bundledPlugin = Join-Path $folder 'Plugins/FuFuPlugin/FufuLauncher.UnlockerIsland.dll'
+$bundledConfig = Join-Path $folder 'Plugins/FuFuPlugin/config.ini'
+Assert-Case ([IO.File]::Exists($bundledPlugin) -and
+    ((Get-FileHash -Algorithm SHA256 -LiteralPath $bundledPlugin).Hash -eq $hookManifest.sources.mainPlugin.sha256.ToUpperInvariant())) 'bundled 7.3 main plugin matches manifest'
+$bundledText = Get-Content -Raw -LiteralPath $bundledConfig
+Assert-Case ($bundledText -match '(?m)^\s*File\s*=\s*FufuLauncher\.UnlockerIsland\.dll\s*$' -and
+    $bundledText -match '(?m)^\s*GameVersion\s*=\s*7\.3\.\*\s*$') 'bundled main plugin has injection metadata'
 $handler = [TestSource]::new()
 $ctor = $store.GetConstructors([Reflection.BindingFlags]'Instance,NonPublic') | Where-Object {$_.GetParameters().Length -eq 1 -and $_.GetParameters()[0].ParameterType -eq [System.Net.Http.HttpMessageHandler]}
 $svc = $ctor.Invoke(@($handler))
@@ -63,6 +71,12 @@ $catalog=Catalog
 Assert-Case ($catalog.Total -eq 1 -and $catalog.Plugins[0].Id -eq 'demo' -and $handler.Last -ceq ($url+'plugins.json')) 'catalog deserialization'
 Assert-Case ($svc.GetPluginListAsync('test','Smoke','popular',1,10).GetAwaiter().GetResult().Total -eq 1) 'search by category and keyword'
 Assert-Case ($svc.GetPluginListAsync('other',$null,'popular',1,10).GetAwaiter().GetResult().Total -eq 0) 'category mismatch'
+$tagged=$item.Clone(); $tagged.game_versions='7.3.*'
+$handler.Catalog=@{plugins=@($tagged)} | ConvertTo-Json -Depth 7
+Assert-Case ((Catalog).Plugins[0].GameVersionRule -ceq '7.3.*') 'catalog reads game version rule'
+$invalid=$item.Clone(); $invalid.game_versions='not a version rule'
+$handler.Catalog=@{plugins=@($invalid)} | ConvertTo-Json -Depth 7
+Assert-Throws {Catalog} 'reject malformed game version rule'
 $handler.Catalog=@{plugins=@($item,$item)} | ConvertTo-Json -Depth 6
 Assert-Throws {Catalog} 'duplicate IDs'
 $handler.Catalog='{}'
@@ -150,5 +164,83 @@ try {
 } finally {
     if ($testDir.Parent.FullName -eq [IO.Path]::TrimEndingDirectorySeparator([IO.Path]::GetTempPath()) -and $testDir.Name.StartsWith('nana-guard-')) {
         Remove-Item -LiteralPath $testDir.FullName -Recurse -Force
+    }
+}
+
+function New-TestPe {
+    param([switch]$Dll)
+    $bytes = [byte[]]::new(1024)
+    $bytes[0] = 0x4d
+    $bytes[1] = 0x5a
+    [BitConverter]::GetBytes([int]0x80).CopyTo($bytes, 0x3c)
+    $bytes[0x80] = 0x50
+    $bytes[0x81] = 0x45
+    [BitConverter]::GetBytes([uint16]0x8664).CopyTo($bytes, 0x84)
+    [BitConverter]::GetBytes([uint16]0xf0).CopyTo($bytes, 0x94)
+    $characteristics = if ($Dll) { [uint16]0x2022 } else { [uint16]0x0022 }
+    [BitConverter]::GetBytes($characteristics).CopyTo($bytes, 0x96)
+    [BitConverter]::GetBytes([uint16]0x20b).CopyTo($bytes, 0x98)
+    [BitConverter]::GetBytes([int]0x1000).CopyTo($bytes, 0xd0)
+    return ,$bytes
+}
+
+$migration = $lib.GetType('FufuLauncher.Services.FufuMigrationService', $true)
+$planner = $lib.GetType('FufuLauncher.Services.PluginInjectionPlanService', $true)
+$fixture = [IO.Directory]::CreateTempSubdirectory('nana-fufu-migration-')
+try {
+    $ext = Join-Path $fixture.FullName 'old'
+    $extPlugins = Join-Path $ext 'Plugins'
+    $target = Join-Path $fixture.FullName 'new'
+    $state = Join-Path $fixture.FullName 'state'
+    $presets = Join-Path $target 'Data/PluginPresets'
+    $null = [IO.Directory]::CreateDirectory("$extPlugins/Sample")
+    $null = [IO.Directory]::CreateDirectory("$extPlugins/Old")
+    $null = [IO.Directory]::CreateDirectory("$extPlugins/Presets")
+    $null = [IO.Directory]::CreateDirectory($target)
+    Set-Content "$extPlugins/Sample/config.ini" @('[General]','Name = Example','Description = Demo')
+    Set-Content "$extPlugins/Old/config.ini" @('[General]','Name = Old','GameVersion = 7.2.*')
+    Set-Content "$extPlugins/Sample/heartbeat.log" 'runtime noise'
+    Set-Content "$extPlugins/Presets/sample.json" '{"Id":"sample","ConfigData":{}}'
+    Set-Content "$extPlugins/offset.json" '<html>not json</html>'
+    [IO.File]::WriteAllBytes("$extPlugins/Sample/sample.dll", (New-TestPe -Dll))
+    [IO.File]::WriteAllBytes("$extPlugins/Old/old.dll", (New-TestPe -Dll))
+    $loader = New-TestPe -Dll
+    [Text.Encoding]::ASCII.GetBytes('LaunchGameAndInject_GetDefaultDllPath_ValidateGamePath').CopyTo($loader, 0x200)
+    [IO.File]::WriteAllBytes("$ext/Launcher.dll", $loader)
+
+    $inspection = $migration::InspectCore($ext, $target, $presets, '7.3.0')
+    $sample = $inspection.Items | Where-Object FolderName -eq 'Sample'
+    $old = $inspection.Items | Where-Object FolderName -eq 'Old'
+    Assert-Case ($inspection.Items.Count -eq 2) 'lists only plugin payload candidates'
+    Assert-Case ($sample.Action.ToString() -eq 'Install' -and $sample.GameVersionRule -eq '7.3.*') 'assigns migrated payload to running game version'
+    Assert-Case ($old.Action.ToString() -eq 'SkipIncompatible') 'blocks declared incompatible plugin'
+    Assert-Case ($inspection.LoaderAction.ToString() -eq 'Install') 'detects Fufu native injector'
+    Assert-Case ($inspection.PresetFileCount -eq 1 -and !$inspection.OffsetJsonValid) 'detects presets and rejects invalid offset JSON'
+    Assert-Throws { $migration::InspectCore('relative', $target, $presets, '7.3.0') } 'reject relative Fufu path'
+
+    $plan = $planner::Build("$target/Plugins", '7.3.0', $false)
+    $result = $migration::MigrateCore($inspection, $state, $true, $true)
+    Assert-Case ($result.Success -and $result.MigratedItems.Count -eq 1) 'migrates compatible plugin only'
+    Assert-Case ($result.LoaderCopied -and $result.PresetFilesCopied -eq 1) 'migrates loader and presets'
+    Assert-Case (Test-Path "$target/Plugins/Sample/sample.dll") 'copies injectable DLL'
+    Assert-Case (!(Test-Path "$target/Plugins/Sample/heartbeat.log")) 'skips plugin log noise'
+    Assert-Case (!(Test-Path "$target/Plugins/offset.json")) 'does not copy invalid offset file'
+    $cfg = Get-Content -Raw "$target/Plugins/Sample/config.ini"
+    Assert-Case ($cfg -match 'File\s*=\s*sample\.dll' -and $cfg -match 'GameVersion\s*=\s*7\.3\.\*') 'writes Nana injection metadata into config'
+    Assert-Case (Test-Path "$target/Launcher.dll") 'installs optional native loader'
+    Assert-Case ([IO.File]::Exists($result.ReportPath) -and [IO.Directory]::Exists($result.BackupDirectory)) 'writes migration report and backup'
+    Assert-Case (Test-Path "$presets/sample.json") 'restores Fufu presets'
+
+    $again = $migration::InspectCore($ext, $target, $presets, '7.3.0')
+    Assert-Case (($again.Items | Where-Object FolderName -eq 'Sample').Action.ToString() -eq 'SkipSame') 'migration is idempotent'
+    $plan = $planner::Build("$target/Plugins", '7.3.0', $false)
+    Assert-Case ($plan.IsValid -and $plan.Entries.Count -eq 1 -and $plan.Entries[0].PluginId -eq 'Sample') 'plans active migrated DLLs'
+    $blockedPlan = $planner::Build("$target/Plugins", '7.4.0', $false)
+    Assert-Case ($blockedPlan.Entries.Count -eq 0 -and $blockedPlan.Warnings.Count -ge 1) 'version update disables unverified plugin'
+    $overridePlan = $planner::Build("$target/Plugins", '7.4.0', $true)
+    Assert-Case ($overridePlan.Entries.Count -eq 1) 'explicit version override still plans plugin'
+} finally {
+    if ($fixture.Parent.FullName -eq [IO.Path]::TrimEndingDirectorySeparator([IO.Path]::GetTempPath()) -and $fixture.Name.StartsWith('nana-fufu-migration-')) {
+        Remove-Item -LiteralPath $fixture.FullName -Recurse -Force
     }
 }

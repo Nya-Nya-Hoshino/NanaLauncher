@@ -25,6 +25,7 @@ public class PluginStoreItem : INotifyPropertyChanged
     private long _downloads;
     private long _sizeBytes;
     private string _minAppVersion = string.Empty;
+    private string _gameVersionRule = string.Empty;
     private DateTime _updatedAt;
     private string _luaInstallUrl = string.Empty;
     private string _luaUninstallUrl = string.Empty;
@@ -197,6 +198,17 @@ public class PluginStoreItem : INotifyPropertyChanged
         set
         {
             _minAppVersion = value;
+            OnPropertyChanged();
+        }
+    }
+
+    [JsonPropertyName("game_versions")]
+    public string GameVersionRule
+    {
+        get => _gameVersionRule;
+        set
+        {
+            _gameVersionRule = value;
             OnPropertyChanged();
         }
     }

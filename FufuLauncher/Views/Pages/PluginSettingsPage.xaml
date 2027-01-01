@@ -801,12 +801,16 @@
                                       FallbackColor="Transparent" />
                     </Grid.Background>
 
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
                     <TextBlock Text="{x:Bind ViewModel.OverlayWarningText, Mode=OneWay}" TextWrapping="Wrap" TextAlignment="Center" Margin="24"
                                Foreground="{ThemeResource TextFillColorPrimaryBrush}"
                                HorizontalAlignment="Center"
                                VerticalAlignment="Center"
                                FontSize="18"
                                FontWeight="SemiBold" />
+                    <TextBlock x:Name="ExternalSummary" TextWrapping="Wrap" TextAlignment="Center" Opacity="0.8" Margin="12,0,12,12" />
+                    <Button Content="从 Fufu 迁移" HorizontalAlignment="Center" Click="OnInventoryClick" />
+                    </StackPanel>
                 </Grid>
             </Grid>
         </Grid>

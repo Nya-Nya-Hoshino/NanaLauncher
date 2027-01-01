@@ -345,6 +345,7 @@
                 </Border>
             </AppBarElementContainer>
 
+            <AppBarButton Icon="Library" Label="从 Fufu 迁移" Click="OnInventoryClick" />
             <AppBarButton x:Name="GetPluginsBtn"
                           Icon="Download"
                           Label="{helpers:Loc Key=GetPluginsLabel}"

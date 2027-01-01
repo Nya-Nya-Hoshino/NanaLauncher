@@ -23,8 +23,13 @@ try {
     & dotnet @argsList
     if($LASTEXITCODE -ne 0){throw "dotnet publish failed ($LASTEXITCODE)"}
 } finally {Pop-Location}
-foreach($file in @('NanaLauncher.exe','NanaLauncher.pri','Assets/WindowIcon.ico','Strings/zh-CN/Resources.resw','LICENSE','Update.json')){
+foreach($file in @('NanaLauncher.exe','NanaLauncher.pri','Assets/WindowIcon.ico','Strings/zh-CN/Resources.resw','LICENSE','Update.json','Assets/Plugins/hooks-7.3.0.json','Plugins/FuFuPlugin/FufuLauncher.UnlockerIsland.dll','Plugins/FuFuPlugin/config.ini')){
     if(!(Test-Path (Join-Path $dist $file) -PathType Leaf)){throw "Missing $file"}
+}
+$mainPluginConfig = Get-Content -LiteralPath (Join-Path $dist 'Plugins/FuFuPlugin/config.ini') -Raw
+if($mainPluginConfig -notmatch '(?m)^\s*File\s*=\s*FufuLauncher\.UnlockerIsland\.dll\s*$' -or
+   $mainPluginConfig -notmatch '(?m)^\s*GameVersion\s*=\s*7\.3\.\*\s*$'){
+    throw 'Bundled main plugin config is missing File or GameVersion metadata.'
 }
 if($Repository){Set-Content -Encoding utf8NoBOM "$dist/github-repo.txt" -Value $Repository}
 Copy-Item "$PSScriptRoot/BETA.md" -Destination $dist

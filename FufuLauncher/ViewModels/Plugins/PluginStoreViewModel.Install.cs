@@ -45,6 +45,21 @@ public partial class PluginStoreViewModel
             return;
         }
 
+        if (!string.IsNullOrWhiteSpace(item.GameVersionRule))
+        {
+            var versionGuard = App.GetService<PluginGameVersionGuard>();
+            var gameVersion = versionGuard.GetGameVersion();
+            var status = PluginGameVersionGuard.Evaluate(item.GameVersionRule, gameVersion);
+            if (status.IsBlocked && !versionGuard.IsIgnoreEnabled())
+            {
+                await ShowGameVersionWarningAsync(item, gameVersion);
+                item.State = StorePluginState.Available;
+                item.InstallProgress = 0;
+                item.InstallStatusText = "插件不支持当前游戏版本";
+                return;
+            }
+        }
+
         var outcome = PluginInstallOutcome.Running;
         _installCancelRequested = false;
 

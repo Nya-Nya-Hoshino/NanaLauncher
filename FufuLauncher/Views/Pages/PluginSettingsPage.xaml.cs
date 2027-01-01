@@ -69,6 +69,7 @@ public sealed partial class PluginSettingsPage : Page
         InitializeConfigurationChrome();
         ViewModel.ActivateConfigurationLoading();
         StartMainPluginWatcher();
+        RefreshExternalSummary();
         if (ViewModel.IsPluginCorrupted())
         {
             var dialog = new ContentDialog

@@ -31,7 +31,7 @@
 
                 <StackPanel Grid.Column="0" VerticalAlignment="Center" Spacing="16">
                     <Image Source="/Assets/icon.png" Width="80" Height="80" HorizontalAlignment="Left" />
-                    <TextBlock Text="纳纳启动器 · Beta 3" FontSize="28" FontWeight="Bold" />
+                    <TextBlock Text="纳纳启动器 · Beta 4" FontSize="28" FontWeight="Bold" />
                     <TextBlock x:Name="VersionText" Text="Version ..." FontSize="14"
                                Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
                 </StackPanel>

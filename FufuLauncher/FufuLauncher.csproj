@@ -6,8 +6,8 @@
         <AssemblyName>NanaLauncher</AssemblyName>
         <RootNamespace>FufuLauncher</RootNamespace>
         <DefaultItemExcludes>$(DefaultItemExcludes);obj\**;bin\**</DefaultItemExcludes>
-        <Product>NanaLauncher · 纳纳启动器 Beta 3</Product>
-        <InformationalVersion>0.1.0-beta.3</InformationalVersion>
+        <Product>NanaLauncher · 纳纳启动器 Beta 5</Product>
+        <InformationalVersion>0.1.0-beta.5</InformationalVersion>
         <TargetFramework>net8.0-windows10.0.26100.0</TargetFramework>
         <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
         <ApplicationIcon>Assets/WindowIcon.ico</ApplicationIcon>
@@ -172,6 +172,10 @@
             <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
         </Content>
         <Content Include="Assets\Trust\**\*">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+            <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+        </Content>
+        <Content Include="Assets\Plugins\hooks-*.json">
             <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
             <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
         </Content>

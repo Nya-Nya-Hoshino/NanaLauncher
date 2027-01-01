@@ -56,6 +56,42 @@ public partial class PluginStoreViewModel
         });
     }
 
+    private static Task ShowGameVersionWarningAsync(PluginStoreItem item, string gameVersion)
+    {
+        if (App.MainWindow?.DispatcherQueue is not { } dispatcherQueue)
+        {
+            DebugLog.Info("PluginStoreViewModel.Dialogs",
+                "[PluginStoreVM] Cannot show game version warning: MainWindow or DispatcherQueue is null");
+            return Task.CompletedTask;
+        }
+
+        dispatcherQueue.TryEnqueue(async () =>
+        {
+            try
+            {
+                if (App.MainWindow?.Content?.XamlRoot is not { } xamlRoot) return;
+                var installed = string.IsNullOrWhiteSpace(gameVersion) ? "未检测到" : gameVersion;
+                var dialog = new ContentDialog
+                {
+                    Title = "插件与当前游戏版本不匹配",
+                    Content = $"{item.Name} 声明仅支持游戏版本 {item.GameVersionRule}，当前安装的是 {installed}。\n" +
+                              "为避免注入后游戏崩溃，本次安装已取消。请等待插件更新，或由维护者验证新版本后更新兼容规则。",
+                    CloseButtonText = "知道了",
+                    DefaultButton = ContentDialogButton.Close,
+                    XamlRoot = xamlRoot
+                };
+                await dialog.ShowAsync();
+            }
+            catch (Exception ex)
+            {
+                DebugLog.Info("PluginStoreViewModel.Dialogs",
+                    $"[PluginStoreVM] Error showing game version warning: {ex}");
+            }
+        });
+
+        return Task.CompletedTask;
+    }
+
     private static async Task<string?> ShowPrivateAccessDialogAsync(PluginStoreItem item)
     {
         var tcs = new TaskCompletionSource<string?>();

@@ -123,6 +123,12 @@ public class PluginStoreService
                 throw new InvalidDataException("插件缺少下载地址。");
             if (item.DownloadUrl == null || item.LuaInstallUrl == null || item.LuaUninstallUrl == null || item.Category == null)
                 throw new InvalidDataException("可选 URL 请留空字符串或省略。");
+            if (item.GameVersionRule == null)
+                throw new InvalidDataException("game_versions 请留空字符串或省略。");
+            if (!string.IsNullOrWhiteSpace(item.GameVersionRule) &&
+                PluginGameVersionGuard.Evaluate(item.GameVersionRule, "0.0").Support ==
+                PluginGameVersionSupport.Malformed)
+                throw new InvalidDataException("game_versions 规则格式错误。");
             if (!string.IsNullOrWhiteSpace(item.DownloadUrl)) NanaRelease.RequirePlugin(item.DownloadUrl, item.FileHash);
             if (!string.IsNullOrWhiteSpace(item.LuaInstallUrl)) NanaRelease.RequirePlugin(item.LuaInstallUrl, item.LuaHash);
             if (!string.IsNullOrEmpty(item.IconUrl) && !NanaRelease.IsAsset(item.IconUrl))
@@ -130,7 +136,7 @@ public class PluginStoreService
             if (item.Screenshots == null || item.Screenshots.Any(img => !NanaRelease.IsAsset(img)))
                 throw new InvalidDataException("插件截图地址无效。");
             if (!string.IsNullOrWhiteSpace(item.LuaUninstallUrl))
-                throw new InvalidDataException("Beta 3 暂不支持云端卸载脚本。");
+                throw new InvalidDataException("Beta 4 暂不支持云端卸载脚本。");
         }
         return data.Plugins;
     }
