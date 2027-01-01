@@ -1,0 +1,70 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net8.0-windows</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <IsPackable>false</IsPackable>
+        <IsTestProject>true</IsTestProject>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Include="..\NanaLauncher\Constants\ApiEndpoints.cs" Link="ApiEndpoints.cs" />
+        <Compile Include="..\NanaLauncher\Constants\NanaRelease.cs" Link="NanaRelease.cs" />
+        <Compile Include="..\NanaLauncher\Constants\MiHoYo\HeaderConstants.cs" Link="HeaderConstants.cs" />
+        <Compile Include="..\NanaLauncher\Constants\MiHoYo\HeaderSalts.cs" Link="HeaderSalts.cs" />
+        <Compile Include="..\NanaLauncher\Constants\MiHoYo\HeaderVersions.cs" Link="HeaderVersions.cs" />
+        <Compile Include="..\NanaLauncher\Models\MiHoYo\Identity\AccountContext.cs" Link="AccountContext.cs" />
+        <Compile Include="..\NanaLauncher\Models\MiHoYo\Passport\LoginResult.cs" Link="LoginResult.cs" />
+        <Compile Include="..\NanaLauncher\Models\MiHoYo\Passport\OverseaThirdPartyKind.cs" Link="OverseaThirdPartyKind.cs" />
+        <Compile Include="..\NanaLauncher\Models\MiHoYo\Passport\Risk.cs" Link="Risk.cs" />
+        <Compile Include="..\NanaLauncher\Models\MiHoYo\Passport\TokenModels.cs" Link="TokenModels.cs" />
+        <Compile Include="..\NanaLauncher\Contracts\Services\IBbsRequestBuilder.cs" Link="IBbsRequestBuilder.cs" />
+        <Compile Include="..\NanaLauncher\Services\MiHoYo\Networking\MiHoYoHeaderFactory.cs" Link="MiHoYoHeaderFactory.cs" />
+        <Compile Include="..\NanaLauncher\Services\MiHoYo\Passport\OverseaThirdPartyOAuth.cs" Link="OverseaThirdPartyOAuth.cs" />
+        <Compile Include="..\NanaLauncher\Services\MiHoYo\Passport\PassportTokenExchange.cs" Link="PassportTokenExchange.cs" />
+        <Compile Include="..\NanaLauncher\Services\MiHoYo\Transport\BbsRequestBuilder.cs" Link="BbsRequestBuilder.cs" />
+        <Compile Include="..\NanaLauncher\Helpers\AppVersionHelper.cs" Link="AppVersionHelper.cs" />
+        <Compile Include="..\NanaLauncher\Helpers\DebugLog.cs" Link="DebugLog.cs" />
+        <Compile Include="..\NanaLauncher\Helpers\HoyolabLanguageHelper.cs" Link="HoyolabLanguageHelper.cs" />
+        <Compile Include="..\NanaLauncher\Helpers\GameLocalizationOverlay.cs" Link="GameLocalizationOverlay.cs" />
+        <Content Include="..\NanaLauncher\Assets\Localization\achievements.vi-VN.json"
+                 Link="Assets\Localization\achievements.vi-VN.json" CopyToOutputDirectory="PreserveNewest" />
+        <Compile Include="..\NanaLauncher\Helpers\LanguagePreferenceResolver.cs" Link="LanguagePreferenceResolver.cs" />
+        <Compile Include="..\NanaLauncher\ViewModels\Settings\AppLanguage.cs" Link="AppLanguage.cs" />
+        <Compile Include="..\NanaLauncher\ViewModels\Common\AgreementDocument.cs" Link="AgreementDocument.cs" />
+        <Compile Include="..\NanaLauncher\Messages\NotificationMessage.cs" Link="NotificationMessage.cs" />
+        <Compile Include="..\NanaLauncher\Models\Checkin\MiyousheCheckinGame.cs" Link="MiyousheCheckinGame.cs" />
+        <Compile Include="..\NanaLauncher\Models\Game\ServerType.cs" Link="GameServerType.cs" />
+        <Compile Include="..\NanaLauncher\Models\MiHoYo\Passport\ActionTicketInfo.cs" Link="ActionTicketInfo.cs" />
+        <Compile Include="..\NanaLauncher\Models\MiHoYo\Passport\MobileCaptcha.cs" Link="MobileCaptcha.cs" />
+        <Compile Include="..\NanaLauncher\Models\MiHoYo\Passport\PassportProviders.cs" Link="PassportProviders.cs" />
+        <Compile Include="..\NanaLauncher\Models\MiHoYo\Passport\PassportResponse.cs" Link="PassportResponse.cs" />
+        <Compile Include="..\NanaLauncher\Models\MiHoYo\Passport\ThirdPartyToken.cs" Link="ThirdPartyToken.cs" />
+        <Compile Include="..\NanaLauncher\Services\Account\TokenRefreshService.cs" Link="TokenRefreshService.cs" />
+        <Compile Include="..\NanaLauncher\Contracts\Services\IUserInfoService.cs" Link="IUserInfoService.cs" />
+        <Compile Include="..\NanaLauncher\Models\Account\AccountEntry.cs" Link="AccountEntry.cs" />
+        <Compile Include="..\NanaLauncher\Services\Account\GameAccountStore.cs" Link="GameAccountStore.cs" />
+        <Compile Include="..\NanaLauncher\Services\Account\GameAccountRegistry.cs" Link="GameAccountRegistry.cs" />
+        <Compile Include="..\NanaLauncher\Views\Pages\GameSettingsPage.Models.cs" Link="GameSettingsPage.Models.cs" />
+        <Compile Include="..\NanaLauncher\Services\MiHoYo\Passport\PassportClient.cs" Link="PassportClient.cs" />
+        <Compile Include="..\NanaLauncher\Services\MiHoYo\Passport\OverseaPassportClient.cs" Link="OverseaPassportClient.cs" />
+        <Compile Include="..\NanaLauncher\Services\MiHoYo\Passport\PassportDeviceId.cs" Link="PassportDeviceId.cs" />
+        <Compile Include="..\NanaLauncher\Services\MiHoYo\Passport\PassportHttpUtil.cs" Link="PassportHttpUtil.cs" />
+        <Compile Include="..\NanaLauncher\Services\MiHoYo\Passport\PassportRsaCrypto.cs" Link="PassportRsaCrypto.cs" />
+        <Compile Include="..\NanaLauncher\Contracts\Services\ILocalSettingsService.cs" Link="ILocalSettingsService.cs" />
+        <Compile Include="..\NanaLauncher\Helpers\GameExeManager.cs" Link="GameExeManager.cs" />
+        <Compile Include="..\NanaLauncher\Helpers\GameProcessHelper.cs" Link="GameProcessHelper.cs" />
+        <Compile Include="..\NanaLauncher\Helpers\PluginInjectionResolver.cs" Link="PluginInjectionResolver.cs" />
+        <Compile Include="..\NanaLauncher\Helpers\QuickFpsKeyPressTracker.cs" Link="QuickFpsKeyPressTracker.cs" />
+        <Compile Include="..\NanaLauncher\Services\App\MemoryOptimizationService.cs" Link="MemoryOptimizationService.cs" />
+        <Compile Include="..\NanaLauncher\Services\GameServer\GameChunkCache.cs" Link="GameChunkCache.cs" />
+        <Compile Include="..\NanaLauncher\Services\GameServer\GameDirectoryLock.cs" Link="GameDirectoryLock.cs" />
+        <Compile Include="..\NanaLauncher\Services\Mcp\McpAgentConfigService.cs" Link="McpAgentConfigService.cs" />
+        <Compile Include="..\NanaLauncher\ViewModels\Home\HomePredownloadOffer.cs" Link="HomePredownloadOffer.cs" />
+        <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+        <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+        <PackageReference Include="YamlDotNet" Version="18.1.0" />
+        <PackageReference Include="xunit" Version="2.9.2" />
+        <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" PrivateAssets="all" />
+    </ItemGroup>
+</Project>

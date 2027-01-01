@@ -1,6 +1,6 @@
 # 纳纳启动器社区分支 · 维护与发布
 
-Beta 5 主项目位于 FufuLauncher/FufuLauncher.csproj，延续原工程的 C# 命名空间以兼容 WinUI 资源与现有服务。程序集、进程名、单实例标识、本地目录、启动项采用 NanaLauncher。原启动器独立安装，手动迁移前不读取它的配置或 DLL；迁移时只复制插件、预设和可选的注入器，不复制账号配置。
+Beta 5 主项目位于 NanaLauncher/NanaLauncher.csproj，C# 根命名空间、WinUI 类型和资源路径统一使用 NanaLauncher。程序集、进程名、单实例标识、本地目录、启动项采用 NanaLauncher。原启动器独立安装，手动迁移前不读取它的配置或 DLL；迁移时只复制插件、预设和可选的注入器，不复制账号配置。
 
 ## 在 Windows x64 构建
 
@@ -21,7 +21,7 @@ Beta 5 主项目位于 FufuLauncher/FufuLauncher.csproj，延续原工程的 C# 
 插件迁移/注入计划另有独立 x64 测试工程：
 
 ~~~powershell
-dotnet test FufuLauncher.PluginTests/FufuLauncher.PluginTests.csproj -c Release -p:Platform=x64 -p:RuntimeIdentifier=win-x64
+dotnet test NanaLauncher.PluginTests/NanaLauncher.PluginTests.csproj -c Release -p:Platform=x64 -p:RuntimeIdentifier=win-x64
 ~~~
 
 若测试工程使用只装了 .NET 10 运行时的本地 SDK，工程已声明 RollForward=Major。测试不启动游戏，只验证目录迁移、PE 校验、版本规则与多 DLL 注入计划。
@@ -96,7 +96,7 @@ NanaLauncher.exe --fufu-migrate E:\Game\Fufu\FufuLauncher .\stage .\state 7.3.0 
 `Assets/Plugins/hooks-7.3.0.json` 是 7.3 的钩子能力表，记录游戏/注入器哈希、主插件与 FPS 构建、插件自身版本检查字符串、每组配置节、钩子拥有者、地址解析策略和证据。地址由插件运行时 AOB 扫描，启动器不保存硬编码 RVA。游戏更新时：
 
 1. 先让版本规则禁用旧的 7.3 主插件；
-2. 用 `tools/plugin_maintenance.py --manifest FufuLauncher/Assets/Plugins/hooks-7.3.0.json --out report.json --upx <upx.exe>` 对照新版本、哈希、配置节和版本标记；
+2. 用 `tools/plugin_maintenance.py --manifest NanaLauncher/Assets/Plugins/hooks-7.3.0.json --out report.json --upx <upx.exe>` 对照新版本、哈希、配置节和版本标记；
 3. 确认新插件构建后再更新清单、迁移导入并重新测试；
 4. 只有实际验证过的游戏版本才能写进插件的 `GameVersion` 与清单，不能仅凭版本号相似放行。
 

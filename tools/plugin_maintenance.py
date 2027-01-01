@@ -127,7 +127,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--game", default=r"E:\Game\miHoYo Launcher\games\Genshin Impact Game")
     parser.add_argument("--plugin", default=str(Path(__file__).resolve().parent.parent /
-                                                "FufuLauncher" / "Plugins" / "NanaPlugin"))
+                                                "NanaLauncher" / "Plugins" / "NanaPlugin"))
     parser.add_argument("--manifest", required=True)
     parser.add_argument("--out", required=True)
     parser.add_argument("--upx")

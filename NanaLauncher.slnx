@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="NanaLauncher/NanaLauncher.csproj" />
+  <Folder Name="/Tests/">
+    <Project Path="NanaLauncher.Tests/NanaLauncher.Tests.csproj" />
+    <Project Path="NanaLauncher.PluginTests/NanaLauncher.PluginTests.csproj" />
+  </Folder>
+</Solution>

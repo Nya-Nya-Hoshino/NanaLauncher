@@ -3,9 +3,9 @@ param([Parameter(Mandatory)][string]$Package)
 $ErrorActionPreference = 'Stop'
 $folder = (Resolve-Path $Package).Path
 $lib = [Reflection.Assembly]::LoadFrom((Join-Path $folder 'NanaLauncher.dll'))
-$release = $lib.GetType('FufuLauncher.Constants.NanaRelease', $true)
-$store = $lib.GetType('FufuLauncher.Services.PluginStoreService', $true)
-$endpoints = $lib.GetType('FufuLauncher.Constants.ApiEndpoints', $true)
+$release = $lib.GetType('NanaLauncher.Constants.NanaRelease', $true)
+$store = $lib.GetType('NanaLauncher.Services.PluginStoreService', $true)
+$endpoints = $lib.GetType('NanaLauncher.Constants.ApiEndpoints', $true)
 Add-Type -TypeDefinition @"
 using System;
 using System.Net;
@@ -96,8 +96,8 @@ try {
 }
 
 # Exercise the actual Update.json reader without contacting an external account.
-$detect = [Activator]::CreateInstance($lib.GetType('FufuLauncher.Services.DevBuildDetectionService',$true))
-$updater = $lib.GetType('FufuLauncher.Services.UpdateService',$true)
+$detect = [Activator]::CreateInstance($lib.GetType('NanaLauncher.Services.DevBuildDetectionService',$true))
+$updater = $lib.GetType('NanaLauncher.Services.UpdateService',$true)
 $updates = $updater.GetConstructors()[0].Invoke(@($null,$detect))
 $field = $updater.GetField('_httpClient',[Reflection.BindingFlags]'Instance,NonPublic')
 $field.SetValue($updates,[System.Net.Http.HttpClient]::new($handler))
@@ -142,7 +142,7 @@ Assert-Case ($release::PackageUrl('Beta-Team/NanaLauncher',$testMirror,'0.1.0.2'
 Assert-Case ($release::PackageUrl('Beta-Team/NanaLauncher',$testMirror,'2.1') -ceq '') 'invalid version cannot produce a download link'
 Assert-Case ($release::PackageUrl('Beta-Team/NanaLauncher',$testMirror,'0.1.0.2/../../file') -ceq '') 'reject malformed ZIP paths'
 
-$guard = $lib.GetType('FufuLauncher.Services.HashValidationService', $true)
+$guard = $lib.GetType('NanaLauncher.Services.HashValidationService', $true)
 $testDir = [IO.Directory]::CreateTempSubdirectory('nana-guard-')
 try {
     $root = $testDir.FullName
@@ -184,8 +184,8 @@ function New-TestPe {
     return ,$bytes
 }
 
-$migration = $lib.GetType('FufuLauncher.Services.FufuMigrationService', $true)
-$planner = $lib.GetType('FufuLauncher.Services.PluginInjectionPlanService', $true)
+$migration = $lib.GetType('NanaLauncher.Services.FufuMigrationService', $true)
+$planner = $lib.GetType('NanaLauncher.Services.PluginInjectionPlanService', $true)
 $fixture = [IO.Directory]::CreateTempSubdirectory('nana-fufu-migration-')
 try {
     $ext = Join-Path $fixture.FullName 'old'

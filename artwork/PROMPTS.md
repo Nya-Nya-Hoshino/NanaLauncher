@@ -1,6 +1,6 @@
 # 纳纳启动器 · Beta 2 美术记录
 
-使用内置 imagegen 生成。图标和壁纸原图分别保存在 [icon.png](../FufuLauncher/Assets/icon.png) 和 [bg.png](../FufuLauncher/Assets/bg.png)。PNG 头像、多尺寸 ICO 由透明图标缩放打包。
+使用内置 imagegen 生成。图标和壁纸原图分别保存在 [icon.png](../NanaLauncher/Assets/icon.png) 和 [bg.png](../NanaLauncher/Assets/bg.png)。PNG 头像、多尺寸 ICO 由透明图标缩放打包。
 
 ## 猫猫纳西妲
 

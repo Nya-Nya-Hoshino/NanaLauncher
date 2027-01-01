@@ -6,7 +6,7 @@ param(
     [string]$LocalFeed
 )
 $ErrorActionPreference = 'Stop'
-$source = Join-Path $PSScriptRoot 'FufuLauncher'
+$source = Join-Path $PSScriptRoot 'NanaLauncher'
 $version = ([xml](Get-Content "$PSScriptRoot/Version.props" -Raw)).Project.PropertyGroup.LauncherVersion
 if ($Repository -and $Repository -notmatch '^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9_][A-Za-z0-9_.-]{0,99}$') {
     throw 'Expected an owner/repo. Public releases need no credential.'
@@ -14,7 +14,7 @@ if ($Repository -and $Repository -notmatch '^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za
 $assets = Join-Path $OutputFolder "v$version"
 $dist = Join-Path $assets 'NanaLauncher-win-x64'
 if (Test-Path -LiteralPath $dist) {throw "Choose an empty output directory for $dist"}
-$argsList = @('publish','FufuLauncher.csproj','-c','Release','-r','win-x64','-p:Platform=x64',
+$argsList = @('publish','NanaLauncher.csproj','-c','Release','-r','win-x64','-p:Platform=x64',
     '-p:RuntimeIdentifiers=win-x64','-p:PublishReadyToRun=false','-p:PublishSingleFile=false',
     '-p:SelfContained=true','-o',$dist)
 if($LocalFeed){ $argsList += "-p:RestoreSources=$((Resolve-Path $LocalFeed).Path)" }
