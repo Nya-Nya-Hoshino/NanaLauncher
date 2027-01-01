@@ -1,6 +1,6 @@
 # 纳纳启动器社区分支 · 维护与发布
 
-Beta 2 主项目位于 FufuLauncher/FufuLauncher.csproj，延续原工程的 C# 命名空间以兼容 WinUI 资源与现有服务。程序集、进程名、单实例标识、本地目录、启动项采用 NanaLauncher。原启动器独立安装，Beta 不使用它的配置或 DLL。
+Beta 3 主项目位于 FufuLauncher/FufuLauncher.csproj，延续原工程的 C# 命名空间以兼容 WinUI 资源与现有服务。程序集、进程名、单实例标识、本地目录、启动项采用 NanaLauncher。原启动器独立安装，Beta 不使用它的配置或 DLL。
 
 ## 在 Windows x64 构建
 
@@ -13,7 +13,7 @@ Beta 2 主项目位于 FufuLauncher/FufuLauncher.csproj，延续原工程的 C# 
 默认发布仓库为 Nya-Nya-Hoshino/NanaLauncher。维护自己的分支时请传入 -Repository owner/repo 覆盖默认值。切勿在该参数或 github-repo.txt 中写入密钥。脚本只创建本地文件。若有 NuGet 缓存文件夹，可传入 -LocalFeed 路径。
 
 ~~~powershell
-./NanaBetaTests.ps1 -Package ./artifacts/v0.1.0.2/NanaLauncher-win-x64
+./NanaBetaTests.ps1 -Package ./artifacts/v0.1.0.3/NanaLauncher-win-x64
 ~~~
 
 测试运行发布包中的托管代码，通过内存 HTTP 处理器读取模拟 GitHub 资源，覆盖仓库输入、版本检测、插件目录与哈希验证。测试目录应与正在运行的正式目录分开。

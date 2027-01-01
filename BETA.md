@@ -1,13 +1,13 @@
-# 纳纳启动器 Beta 2
+# 纳纳启动器 Beta 3
 
-Windows x64 · 0.1.0.2 · 基于 FufuLauncher 的社区分支
+Windows x64 · 0.1.0.3 · 基于 FufuLauncher 的社区分支
 
 ## 第一次测试
 
 1. 将整个压缩包解压到独立、可写的文件夹。启动 NanaLauncher.exe。请保留同目录下的 DLL、Assets、Strings、Plugins 等文件。
 2. 新配置位于 %LOCALAPPDATA%\NanaLauncher。首次打开后按向导选择独立数据目录，保留现有芙芙的数据和安装目录。
 3. 在设置中手动选取原神游戏路径。先测试普通启动、游戏公告、米游社账号和插件商城。账号操作和签到会直连对应服务，登录验证请在客户端内完成。
-4. Beta 2 未附带核心插件 DLL。Plugins\FuFuPlugin\config.ini 是源码附带的配置模板。旧版二进制与此快照的配置版本有差异，尚未完成游戏兼容性验证。
+4. Beta 3 未附带核心插件 DLL。Plugins\FuFuPlugin\config.ini 是源码附带的配置模板。旧版二进制与此快照的配置版本有差异，尚未完成游戏兼容性验证。
 
 ## 纳西妲主题与本地功能
 

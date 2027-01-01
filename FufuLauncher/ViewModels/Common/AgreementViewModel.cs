@@ -130,8 +130,8 @@ namespace FufuLauncher.ViewModels
             try
             {
                 var remoteText = IsSimplifiedChinese
-                    ? "纳纳启动器 · Beta 2 使用说明\n\n这是基于 FufuLauncher 的社区分支，独立维护。源码许可及原作者署名见随包附带的 LICENSE。\n\n设置和账号保存在本机。登录、查询角色与签到会直接连接对应游戏或社区服务。更新和公开插件由你指定的 GitHub 仓库提供，请核对来源。\n\n测试版请使用独立目录，保留原有数据备份。"
-                    : "NanaLauncher Beta 2 is an independently maintained community fork of FufuLauncher. See LICENSE for credits. Settings and accounts are stored locally. Sign-in and account queries connect to the game services. Updates and public plugins use your configured GitHub repository. Keep your backup before testing.";
+                    ? "纳纳启动器 · Beta 3 使用说明\n\n这是基于 FufuLauncher 的社区分支，独立维护。源码许可及原作者署名见随包附带的 LICENSE。\n\n设置和账号保存在本机。登录、查询角色与签到会直接连接对应游戏或社区服务。更新和公开插件由你指定的 GitHub 仓库提供，请核对来源。\n\n测试版请使用独立目录，保留原有数据备份。"
+                    : "NanaLauncher Beta 3 is an independently maintained community fork of FufuLauncher. See LICENSE for credits. Settings and accounts are stored locally. Sign-in and account queries connect to the game services. Updates and public plugins use your configured GitHub repository. Keep your backup before testing.";
                 await Task.CompletedTask;
 
                 if (IsUsableAgreement(remoteText))

@@ -122,8 +122,6 @@ public sealed partial class PluginSettingsPage
         RestartMainPluginWatcher();
         SyncModeTabs();
 
-        _hasShownMainPluginMissingWarning = false;
-        ShowMainPluginMissingWarningIfNeeded();
     }
 
     private async Task<bool> ConfirmModeSwitchAsync(string titleKey, string contentKey, string primaryKey)

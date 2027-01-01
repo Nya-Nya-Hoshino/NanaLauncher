@@ -36,6 +36,11 @@ public partial class PluginSettingsViewModel
     private bool _fpsPluginVersionBlocked;
     private string _fpsPluginVersionBlockMessage = string.Empty;
 
+    public bool HasMainPlugin => !IsMainPluginDllMissing();
+    public bool HasFpsPlugin => !IsFpsPluginDllMissing();
+    public bool HasSelectedPlugin => SelectedPluginIndex == 0 ? HasMainPlugin : HasFpsPlugin;
+    public string DisplayDescription => HasSelectedPlugin ? PluginDescription : "未安装 · 配置文件不代表已安装插件";
+
     public bool IsMainPluginEnabled
     {
         get => _isMainPluginEnabled;
@@ -77,6 +82,8 @@ public partial class PluginSettingsViewModel
         {
             if (SelectedPluginIndex == 0)
             {
+                if (!HasMainPlugin) return IsLightweightMode ? "轻量插件未安装，配置已保留。"
+                    : "主插件未安装。本地版仅附配置模板，已有配置会保留。";
                 if (_mainPluginVersionBlocked) return _mainPluginVersionBlockMessage;
 
                 return IsLightweightMode
@@ -86,6 +93,7 @@ public partial class PluginSettingsViewModel
 
             if (SelectedPluginIndex == 1)
             {
+                if (!HasFpsPlugin) return "帧率插件未安装，配置已保留。";
                 if (_fpsPluginVersionBlocked) return _fpsPluginVersionBlockMessage;
 
                 return "PluginSettings_FpsPluginDisabledOverlay".GetLocalized();
@@ -365,6 +373,10 @@ public partial class PluginSettingsViewModel
 
     private void RefreshUIState()
     {
+        OnPropertyChanged(nameof(HasMainPlugin));
+        OnPropertyChanged(nameof(HasFpsPlugin));
+        OnPropertyChanged(nameof(HasSelectedPlugin));
+        OnPropertyChanged(nameof(DisplayDescription));
         OnPropertyChanged(nameof(SettingsOverlayVisibility));
         OnPropertyChanged(nameof(IsSettingsInteractable));
         OnPropertyChanged(nameof(OverlayWarningText));

@@ -19,7 +19,6 @@ namespace FufuLauncher.Views;
 public sealed partial class PluginSettingsPage
 {
     private FileSystemWatcher _mainPluginWatcher;
-    private bool _hasShownMainPluginMissingWarning = false;
 
     private async void OnInjectionToggled(object sender, RoutedEventArgs e)
     {
@@ -164,32 +163,7 @@ public sealed partial class PluginSettingsPage
         {
             ViewModel.RefreshPluginStates();
 
-            if (!ViewModel.IsMainPluginDllMissing())
-            {
-                _hasShownMainPluginMissingWarning = false;
-                return;
-            }
-
-            ShowMainPluginMissingWarningIfNeeded();
         });
-    }
-
-    private void ShowMainPluginMissingWarningIfNeeded()
-    {
-        if (_hasShownMainPluginMissingWarning || !ViewModel.IsMainPluginDllMissing()) return;
-
-        _hasShownMainPluginMissingWarning = true;
-
-        bool lightweight = ViewModel.IsLightweightMode;
-        WeakReferenceMessenger.Default.Send(new NotificationMessage(
-            lightweight
-                ? "LightweightMode_LiteMissing_Title".GetLocalized()
-                : "Plugin_MainMissing_Title".GetLocalized(),
-            lightweight
-                ? "LightweightMode_LiteMissing_Content".GetLocalized()
-                : "Plugin_MainMissing_Content".GetLocalized(),
-            NotificationType.Error,
-            6000));
     }
 
     private async void OnDownloadPluginClick(object sender, RoutedEventArgs e)

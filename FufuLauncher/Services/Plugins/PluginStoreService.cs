@@ -130,7 +130,7 @@ public class PluginStoreService
             if (item.Screenshots == null || item.Screenshots.Any(img => !NanaRelease.IsAsset(img)))
                 throw new InvalidDataException("插件截图地址无效。");
             if (!string.IsNullOrWhiteSpace(item.LuaUninstallUrl))
-                throw new InvalidDataException("Beta 2 暂不支持云端卸载脚本。");
+                throw new InvalidDataException("Beta 3 暂不支持云端卸载脚本。");
         }
         return data.Plugins;
     }

@@ -265,11 +265,23 @@ public partial class GachaViewModel : ObservableRecipient
 
         try
         {
+            var capture = FufuLauncher.Services.HashValidationService.CapturePath;
+            if (!System.IO.File.Exists(capture))
+            {
+                StatusMessage = "本地版未附带祈愿记录自动获取组件，请手动导入记录。";
+                return;
+            }
+            var error = await FufuLauncher.Services.HashValidationService.CaptureErrorAsync(AppContext.BaseDirectory);
+            if (error != null)
+            {
+                StatusMessage = error;
+                return;
+            }
             _isManualStop = false;
 
             var startInfo = new ProcessStartInfo
             {
-                FileName = "CaptureApp.exe",
+                FileName = capture,
                 Arguments = "-run",
                 UseShellExecute = true
             };

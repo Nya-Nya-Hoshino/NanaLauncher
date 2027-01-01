@@ -48,7 +48,7 @@ public partial class PluginSettingsViewModel : ObservableObject
 
     [ObservableProperty] private string pluginName;
 
-    [ObservableProperty] private string pluginDescription;
+    [ObservableProperty, NotifyPropertyChangedFor(nameof(DisplayDescription))] private string pluginDescription;
 
     [ObservableProperty] private string pluginDeveloper;
 

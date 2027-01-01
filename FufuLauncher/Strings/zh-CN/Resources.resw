@@ -1350,7 +1350,7 @@
     <value>未找到文件，请确认启动器文件完整</value>
   </data>
   <data name="Plugin_MainMissing_Content" xml:space="preserve">
-    <value>未找到主插件DLL文件，插件可能未安装、被误删或被杀毒软件拦截。请重新下载插件，或将启动器目录加入杀毒软件白名单后再试。</value>
+    <value>本地版仅附配置模板，未检测到主插件文件。现有配置已保留。</value>
   </data>
   <data name="Plugin_MainMissing_Title" xml:space="preserve">
     <value>主插件缺失</value>
@@ -5283,7 +5283,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>私密插件</value>
   </data>
   <data name="PluginStorePrivatePluginTooltip" xml:space="preserve">
-    <value>Beta 2 仅支持 GitHub 公开插件。</value>
+    <value>Beta 3 仅支持 GitHub 公开插件。</value>
   </data>
   <data name="PluginStorePrivateBadge" xml:space="preserve">
     <value>私密</value>
@@ -5295,7 +5295,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>取消安装</value>
   </data>
   <data name="PluginStoreEmptyHint" xml:space="preserve">
-    <value>可在插件管理页查看本地插件。</value>
+    <value>GitHub 目录暂无匹配项。请检查筛选条件，或在插件管理页查看本地插件。</value>
   </data>
   <data name="PluginStoreResetFilters" xml:space="preserve">
     <value>重置筛选</value>

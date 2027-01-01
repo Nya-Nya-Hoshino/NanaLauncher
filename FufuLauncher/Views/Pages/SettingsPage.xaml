@@ -3207,7 +3207,7 @@
                                         <TextBlock Style="{StaticResource RowTitleStyle}"
                                                    Text="{helpers:Loc Key=Settings_Telemetry_Title}" />
                                         <TextBlock Style="{StaticResource RowCaptionStyle}"
-                                                   Text="Beta 2 不收集使用统计。" />
+                                                   Text="Beta 3 不收集使用统计。" />
                                     </StackPanel>
                                     <ToggleSwitch Grid.Column="2" Style="{StaticResource RowToggleStyle}"
                                                   IsOn="False" IsEnabled="False" />
@@ -3553,7 +3553,7 @@
                                            Margin="0,0,16,0"
                                            VerticalAlignment="Center" />
                                     <StackPanel Grid.Column="1" Style="{StaticResource RowTextStyle}">
-                                        <TextBlock Style="{StaticResource RowTitleStyle}" Text="纳纳启动器 · Beta 2" />
+                                        <TextBlock Style="{StaticResource RowTitleStyle}" Text="纳纳启动器 · Beta 3" />
                                         <TextBlock Style="{StaticResource RowCaptionStyle}"
                                                    Text="{x:Bind ViewModel.AppVersion, Mode=OneWay}" />
                                     </StackPanel>

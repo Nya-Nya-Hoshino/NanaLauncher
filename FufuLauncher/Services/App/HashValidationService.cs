@@ -12,40 +12,28 @@ namespace FufuLauncher.Services;
 
 public class HashValidationService
 {
+    public static string CapturePath => Path.Combine(AppContext.BaseDirectory, "CaptureApp.exe");
+
+    public static async Task<string?> CaptureErrorAsync(string directory)
+    {
+        var exe = Path.Combine(directory, "CaptureApp.exe");
+        var manifest = Path.Combine(directory, "Assets", "Launcher", "hash.txt");
+        var hashes = File.Exists(manifest) ? await File.ReadAllLinesAsync(manifest) : Array.Empty<string>();
+        // The community build ships an empty placeholder without the optional helper.
+        if (!File.Exists(exe) && hashes.All(string.IsNullOrWhiteSpace)) return null;
+        if (hashes.Length < 2 || hashes[1].Trim().Length != 128 || !hashes[1].Trim().All(Uri.IsHexDigit))
+            return "祈愿记录组件的 SHA-512 清单缺失或格式错误，已阻止运行。";
+        if (!File.Exists(exe)) return "祈愿记录组件 CaptureApp.exe 缺失，请检查安装包。";
+        return await VerifyFileHashAsync(exe, hashes[1].Trim()) ? null
+            : "祈愿记录组件 CaptureApp.exe 校验不通过，已阻止运行。";
+    }
+
     public static async Task ValidateFilesAsync()
     {
         try
         {
-            string baseDirectory = AppContext.BaseDirectory;
-            string hashFilePath = Path.Combine(baseDirectory, "Assets", "Launcher", "hash.txt");
-
-            if (!File.Exists(hashFilePath))
-            {
-                SendNotification("HashCheck_Failed".GetLocalized(), "HashCheck_FileNotFound".GetLocalized(),
-                    NotificationType.Error);
-                return;
-            }
-
-            string[] hashLines = await File.ReadAllLinesAsync(hashFilePath);
-            if (hashLines.Length < 2)
-            {
-                SendNotification("HashCheck_Failed".GetLocalized(), "HashCheck_FormatError".GetLocalized(),
-                    NotificationType.Error);
-                return;
-            }
-
-            string expectedCaptureAppHash = hashLines[1].Trim();
-
-            string captureAppPath = Path.Combine(baseDirectory, "CaptureApp.exe");
-
-            bool captureAppValid = await VerifyFileHashAsync(captureAppPath, expectedCaptureAppHash);
-
-            if (!captureAppValid)
-            {
-                string errorMessage = "HashCheck_ComponentModified".GetLocalized();
-                SendNotification("HashCheck_NotPassed".GetLocalized(), errorMessage.TrimEnd(),
-                    NotificationType.Warning);
-            }
+            var error = await CaptureErrorAsync(AppContext.BaseDirectory);
+            if (error != null) SendNotification("HashCheck_Failed".GetLocalized(), error, NotificationType.Error);
         }
         catch (Exception ex)
         {

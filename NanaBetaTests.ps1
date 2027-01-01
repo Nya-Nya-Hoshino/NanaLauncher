@@ -127,3 +127,28 @@ Assert-Case ($release::PackageUrl('Beta-Team/NanaLauncher','','0.1.0.2') -ceq 'h
 Assert-Case ($release::PackageUrl('Beta-Team/NanaLauncher',$testMirror,'0.1.0.2') -ceq ($testMirror+'/'+$release::PackageUrl('Beta-Team/NanaLauncher','','0.1.0.2'))) 'mirrored ZIP uses the selected route'
 Assert-Case ($release::PackageUrl('Beta-Team/NanaLauncher',$testMirror,'2.1') -ceq '') 'invalid version cannot produce a download link'
 Assert-Case ($release::PackageUrl('Beta-Team/NanaLauncher',$testMirror,'0.1.0.2/../../file') -ceq '') 'reject malformed ZIP paths'
+
+$guard = $lib.GetType('FufuLauncher.Services.HashValidationService', $true)
+$testDir = [IO.Directory]::CreateTempSubdirectory('nana-guard-')
+try {
+    $root = $testDir.FullName
+    $null = [IO.Directory]::CreateDirectory("$root/Assets/Launcher")
+    $hashFile = "$root/Assets/Launcher/hash.txt"
+    $exe = "$root/CaptureApp.exe"
+    [IO.File]::WriteAllBytes($hashFile,[byte[]](239,187,191))
+    Assert-Case (!$guard::CaptureErrorAsync($root).GetAwaiter().GetResult()) 'absent optional helper with BOM-only placeholder'
+    Set-Content $exe 'sample'
+    Assert-Case ($guard::CaptureErrorAsync($root).GetAwaiter().GetResult() -like '*SHA-512*') 'block unexpected helper with empty manifest'
+    Set-Content $hashFile @('header',('z'*128))
+    Assert-Case ($guard::CaptureErrorAsync($root).GetAwaiter().GetResult() -like '*SHA-512*') 'block malformed checksum'
+    Set-Content $hashFile @('header',(Get-FileHash $exe -Algorithm SHA512).Hash)
+    Assert-Case (!$guard::CaptureErrorAsync($root).GetAwaiter().GetResult()) 'valid helper hash'
+    Add-Content $exe 'changed'
+    Assert-Case ($guard::CaptureErrorAsync($root).GetAwaiter().GetResult() -like '*校验不通过*') 'block changed helper'
+    Remove-Item -LiteralPath $exe
+    Assert-Case ($guard::CaptureErrorAsync($root).GetAwaiter().GetResult() -like '*缺失*') 'detect missing expected helper'
+} finally {
+    if ($testDir.Parent.FullName -eq [IO.Path]::TrimEndingDirectorySeparator([IO.Path]::GetTempPath()) -and $testDir.Name.StartsWith('nana-guard-')) {
+        Remove-Item -LiteralPath $testDir.FullName -Recurse -Force
+    }
+}
