@@ -1000,7 +1000,7 @@ Pull Requestを送信することは、コード開発能力を持つユーザ�
   <data name="ConfigTargetLabel" xml:space="preserve">
     <value>設定対象:</value>
   </data>
-  <data name="PluginFuFuMain" xml:space="preserve">
+  <data name="PluginNanaMain" xml:space="preserve">
     <value>NanaPlugin（メイン）</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">

@@ -1023,7 +1023,7 @@
   <data name="ConfigTargetLabel" xml:space="preserve">
     <value>Mục tiêu cấu hình:</value>
   </data>
-  <data name="PluginFuFuMain" xml:space="preserve">
+  <data name="PluginNanaMain" xml:space="preserve">
     <value>NanaPlugin (Plugin chính)</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">

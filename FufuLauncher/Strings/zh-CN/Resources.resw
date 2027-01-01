@@ -1020,7 +1020,7 @@
   <data name="ConfigTargetLabel" xml:space="preserve">
     <value>配置目标:</value>
   </data>
-  <data name="PluginFuFuMain" xml:space="preserve">
+  <data name="PluginNanaMain" xml:space="preserve">
     <value>NanaPlugin (主插件)</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">

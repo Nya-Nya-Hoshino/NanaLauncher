@@ -918,7 +918,7 @@
   <data name="ConfigTargetLabel" xml:space="preserve">
     <value>कॉन्फ़िगरेशन लक्ष्य:</value>
   </data>
-  <data name="PluginFuFuMain" xml:space="preserve">
+  <data name="PluginNanaMain" xml:space="preserve">
     <value>NanaPlugin (मुख्य प्लगइन)</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">

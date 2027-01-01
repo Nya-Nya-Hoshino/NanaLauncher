@@ -1000,7 +1000,7 @@ Jika tetap melanjutkan, peringatan ini akan diabaikan dan Hash preset akan diper
   <data name="ConfigTargetLabel" xml:space="preserve">
     <value>Target Konfigurasi:</value>
   </data>
-  <data name="PluginFuFuMain" xml:space="preserve">
+  <data name="PluginNanaMain" xml:space="preserve">
     <value>NanaPlugin (Plugin Utama)</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">

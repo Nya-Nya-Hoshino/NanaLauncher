@@ -1023,7 +1023,7 @@
   <data name="ConfigTargetLabel" xml:space="preserve">
     <value>Configuration Target:</value>
   </data>
-  <data name="PluginFuFuMain" xml:space="preserve">
+  <data name="PluginNanaMain" xml:space="preserve">
     <value>NanaPlugin (Main Plugin)</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">

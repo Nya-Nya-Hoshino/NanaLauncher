@@ -1000,7 +1000,7 @@ Se continuar, este aviso será ignorado e o Hash desta predefinição será atua
   <data name="ConfigTargetLabel" xml:space="preserve">
     <value>Alvo de configuração:</value>
   </data>
-  <data name="PluginFuFuMain" xml:space="preserve">
+  <data name="PluginNanaMain" xml:space="preserve">
     <value>NanaPlugin (Plugin principal)</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">

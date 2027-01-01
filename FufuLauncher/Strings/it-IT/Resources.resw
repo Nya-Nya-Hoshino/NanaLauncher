@@ -3352,7 +3352,7 @@ Se puoi aiutare, usa il pulsante qui sotto per visitare il repository di codice 
   <data name="PluginConfigPage_Title" xml:space="preserve">
     <value>Configurazione Plugin</value>
   </data>
-  <data name="PluginFuFuMain" xml:space="preserve">
+  <data name="PluginNanaMain" xml:space="preserve">
     <value>NanaPlugin (Plugin Principale)</value>
   </data>
   <data name="PluginAvatar" xml:space="preserve">

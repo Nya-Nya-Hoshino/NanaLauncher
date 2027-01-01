@@ -41,7 +41,7 @@ public partial class PluginSettingsViewModel : ObservableObject
         SelectedPluginIndex == 0 ? Microsoft.UI.Xaml.Visibility.Visible : Microsoft.UI.Xaml.Visibility.Collapsed;
 
     public string SelectedPluginComboLabel =>
-        IsLightweightMode ? "LightweightMode_PluginComboLabel".GetLocalized() : "PluginFuFuMain".GetLocalized();
+        IsLightweightMode ? "LightweightMode_PluginComboLabel".GetLocalized() : "PluginNanaMain".GetLocalized();
 
     public string PluginToggleLabel =>
         IsLightweightMode ? "LightweightMode_LiteEnabledLabel".GetLocalized() : "MainPluginEnabledLabel".GetLocalized();

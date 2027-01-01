@@ -1000,7 +1000,7 @@ Wenn du fortfährst, wird diese Warnung ignoriert und der Hash dieser Vorgabe au
   <data name="ConfigTargetLabel" xml:space="preserve">
     <value>Konfigurationsziel:</value>
   </data>
-  <data name="PluginFuFuMain" xml:space="preserve">
+  <data name="PluginNanaMain" xml:space="preserve">
     <value>NanaPlugin (Haupt-Plugin)</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">
