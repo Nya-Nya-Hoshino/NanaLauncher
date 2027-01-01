@@ -1024,7 +1024,7 @@
     <value>Mục tiêu cấu hình:</value>
   </data>
   <data name="PluginFuFuMain" xml:space="preserve">
-    <value>FuFuPlugin (Plugin chính)</value>
+    <value>NanaPlugin (Plugin chính)</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">
     <value>FPS (Plugin khung hình)</value>
@@ -7273,7 +7273,7 @@ Xem chi tiết tại Cài đặt → Bảo mật → Độ tin cậy chữ ký m
     <value>Chỉ kiểm tra plugin chính</value>
   </data>
   <data name="PluginConflictMainOnlyCaption" xml:space="preserve">
-    <value>Chỉ kiểm tra FufuLauncher.UnlockerIsland.dll; tắt để kiểm tra mọi plugin DLL</value>
+    <value>Chỉ kiểm tra NanaLauncher.UnlockerIsland.dll; tắt để kiểm tra mọi plugin DLL</value>
   </data>
   <data name="ModTrust_ModeTitle" xml:space="preserve">
     <value>Hành động khi chữ ký không hợp lệ</value>
@@ -8157,8 +8157,8 @@ Chi tiết: {0}</value>
   <data name="PluginStore_LuaSecurityFailed_Format" xml:space="preserve">
     <value>Kiểm tra bảo mật Lua không đạt: {0}.</value>
   </data>
-  <data name="PluginSettings_FuFuPluginNotInstalled" xml:space="preserve">
-    <value>Chưa cài đặt FuFuPlugin</value>
+  <data name="PluginSettings_NanaPluginNotInstalled" xml:space="preserve">
+    <value>Chưa cài đặt NanaPlugin</value>
   </data>
   <data name="Gacha_Bucket_NearSoft" xml:space="preserve">
     <value>Gần bảo hiểm mềm</value>

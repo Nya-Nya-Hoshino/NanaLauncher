@@ -134,6 +134,10 @@ public sealed record FufuMigrationResult(
 public static class FufuMigrationService
 {
     public const string DefaultFufuRoot = @"E:\Game\Fufu\FufuLauncher";
+    private const string LegacyMainPluginFolderName = "FuFuPlugin";
+    private const string LegacyMainPluginDllName = "FufuLauncher.UnlockerIsland.dll";
+    private const string LegacyMainPluginDisplayName = "FufuLauncher-Plugin";
+    private const string MainPluginDisplayName = "NanaLauncher-Plugin";
     private const int MaxPluginBytes = 512 * 1024 * 1024;
     private const int MaxVersionScanBytes = 32 * 1024 * 1024;
 
@@ -147,7 +151,7 @@ public static class FufuMigrationService
     private static readonly IReadOnlyDictionary<string, string> KnownGameVersionRules =
         new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
         {
-            // FufuLauncher.UnlockerIsland.dll build checked for Genshin 7.3 (UPX packed).
+            // NanaLauncher.UnlockerIsland.dll build checked for Genshin 7.3 (UPX packed).
             ["481675B3E3DBD6979DF03CF4988326A741A676E4DD51424645FF6823196F3045"] = "7.3.*",
             // DX11 general overlay plugin, not tied to a game content version.
             ["78F08FD138F25FA6EB33FC4BFF5E40EECEC149FED49F1A63F2B14F93AACD84F8"] = "*"
@@ -363,6 +367,7 @@ public static class FufuMigrationService
 
                     var stagedDirectory = Path.Combine(stagingRoot, "Plugins", item.FolderName);
                     CopyDirectory(item.SourceDirectory, stagedDirectory, skipLogs: true);
+                    RenameLegacyMainPluginPayload(stagedDirectory, item);
                     ApplyMigrationConfig(stagedDirectory, item);
                     ValidateStagedPlugin(stagedDirectory, item);
 
@@ -436,7 +441,7 @@ public static class FufuMigrationService
                     {
                         try
                         {
-                            var relative = Path.GetRelativePath(sourcePresets, sourceFile);
+                            var relative = MapPresetRelativePath(Path.GetRelativePath(sourcePresets, sourceFile));
                             var targetFile = Path.Combine(inspection.PresetsTargetDirectory, relative);
                             Directory.CreateDirectory(Path.GetDirectoryName(targetFile)!);
                             if (File.Exists(targetFile) &&
@@ -564,7 +569,9 @@ public static class FufuMigrationService
         string? gameVersion)
     {
         var folder = Path.GetFileName(sourceDirectory);
-        var targetDirectory = Path.Combine(targetPlugins, folder);
+        var isLegacyMainPlugin = folder.Equals(LegacyMainPluginFolderName, StringComparison.OrdinalIgnoreCase);
+        var targetFolder = isLegacyMainPlugin ? PluginInjectionResolver.MainPluginFolderName : folder;
+        var targetDirectory = Path.Combine(targetPlugins, targetFolder);
         Dictionary<string, Dictionary<string, string>> config = new(StringComparer.OrdinalIgnoreCase);
         var configPath = Path.Combine(sourceDirectory, "config.ini");
         var hasConfig = File.Exists(configPath);
@@ -592,13 +599,19 @@ public static class FufuMigrationService
             .ToList();
         var bytes = files.Sum(path => new FileInfo(Path.Combine(sourceDirectory, path)).Length);
         var displayName = string.IsNullOrWhiteSpace(general?.GetValueOrDefault("Name"))
-            ? folder
+            ? targetFolder
             : general!["Name"].Trim();
+        if (isLegacyMainPlugin &&
+            displayName.Equals(LegacyMainPluginDisplayName, StringComparison.OrdinalIgnoreCase))
+        {
+            displayName = MainPluginDisplayName;
+        }
+
         var configVersion = general?.GetValueOrDefault("Version")?.Trim();
 
         if (resolution.DllPath == null)
         {
-            return new FufuMigrationItem(folder, displayName, sourceDirectory, targetDirectory, null,
+            return new FufuMigrationItem(targetFolder, displayName, sourceDirectory, targetDirectory, null,
                 hasConfig ? configPath : null, configVersion, null, false, false, resolution.Action, null,
                 files, bytes);
         }
@@ -610,9 +623,15 @@ public static class FufuMigrationService
             if (!dllFileName.EndsWith(".dll", StringComparison.OrdinalIgnoreCase)) dllFileName += ".dll";
         }
 
+        if (isLegacyMainPlugin &&
+            dllFileName.Equals(LegacyMainPluginDllName, StringComparison.OrdinalIgnoreCase))
+        {
+            dllFileName = PluginInjectionResolver.MainPluginDllName;
+        }
+
         if (!PortableExecutableInspector.IsX64Dll(resolution.DllPath, out var dllError))
         {
-            return new FufuMigrationItem(folder, displayName, sourceDirectory, targetDirectory,
+            return new FufuMigrationItem(targetFolder, displayName, sourceDirectory, targetDirectory,
                 dllFileName, hasConfig ? configPath : null, configVersion, null,
                 resolution.Enabled, false, FufuMigrationAction.SkipInvalid, null, files, bytes);
         }
@@ -653,7 +672,7 @@ public static class FufuMigrationService
                 : FufuMigrationAction.Update;
         }
 
-        return new FufuMigrationItem(folder, displayName, sourceDirectory, targetDirectory,
+        return new FufuMigrationItem(targetFolder, displayName, sourceDirectory, targetDirectory,
             dllFileName, hasConfig ? configPath : null, configVersion, rule,
             resolution.Enabled, compatible, action, hash, files, bytes);
     }
@@ -786,6 +805,7 @@ public static class FufuMigrationService
         {
             ["General"] = new(StringComparer.OrdinalIgnoreCase)
             {
+                ["Name"] = item.DisplayName,
                 ["File"] = item.DllFileName!
             }
         };
@@ -797,6 +817,51 @@ public static class FufuMigrationService
         var ini = new IniFile(configPath);
         ini.UpdateMultiple(updates);
         if (File.Exists(configPath)) File.SetAttributes(configPath, FileAttributes.Normal);
+    }
+
+    private static void RenameLegacyMainPluginPayload(string stagedDirectory, FufuMigrationItem item)
+    {
+        if (!string.Equals(item.DllFileName, PluginInjectionResolver.MainPluginDllName,
+                StringComparison.OrdinalIgnoreCase))
+        {
+            return;
+        }
+
+        var oldEnabled = Path.Combine(stagedDirectory, LegacyMainPluginDllName);
+        var newEnabled = Path.Combine(stagedDirectory, PluginInjectionResolver.MainPluginDllName);
+        if (File.Exists(oldEnabled) && !File.Exists(newEnabled))
+        {
+            File.Move(oldEnabled, newEnabled);
+        }
+
+        var legacyBase = Path.GetFileNameWithoutExtension(LegacyMainPluginDllName);
+        var newBase = Path.GetFileNameWithoutExtension(PluginInjectionResolver.MainPluginDllName);
+        foreach (var (oldName, newName) in new[]
+                 {
+                     (LegacyMainPluginDllName + ".disabled", PluginInjectionResolver.MainPluginDllName + ".disabled"),
+                     (legacyBase + ".disabled", newBase + ".disabled")
+                 })
+        {
+            var oldPath = Path.Combine(stagedDirectory, oldName);
+            var newPath = Path.Combine(stagedDirectory, newName);
+            if (File.Exists(oldPath) && !File.Exists(newPath))
+            {
+                File.Move(oldPath, newPath);
+            }
+        }
+    }
+
+    private static string MapPresetRelativePath(string relative)
+    {
+        var parts = relative.Split(new[] { Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar },
+            StringSplitOptions.RemoveEmptyEntries);
+        if (parts.Length > 0 &&
+            parts[0].Equals(LegacyMainPluginFolderName, StringComparison.OrdinalIgnoreCase))
+        {
+            parts[0] = PluginInjectionResolver.MainPluginFolderName;
+        }
+
+        return Path.Combine(parts);
     }
 
     private static void ValidateStagedPlugin(string stagedDirectory, FufuMigrationItem item)
@@ -906,7 +971,7 @@ public static class FufuMigrationService
             var count = 0;
             foreach (var sourceFile in EnumerateMigratableFiles(sourceDirectory))
             {
-                var relative = Path.GetRelativePath(sourceDirectory, sourceFile);
+                var relative = MapPresetRelativePath(Path.GetRelativePath(sourceDirectory, sourceFile));
                 var targetFile = Path.Combine(targetRoot, relative);
                 if (!File.Exists(targetFile) ||
                     !string.Equals(HashFile(sourceFile), HashFile(targetFile),

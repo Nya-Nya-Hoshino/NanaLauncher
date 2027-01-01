@@ -34,7 +34,7 @@ public sealed partial class PluginPage
         try
         {
             var folderName = new DirectoryInfo(item.DirectoryPath).Name;
-            var isOfficialPlugin = folderName.Contains("FuFuPlugin", StringComparison.OrdinalIgnoreCase) ||
+            var isOfficialPlugin = folderName.Contains("NanaPlugin", StringComparison.OrdinalIgnoreCase) ||
                                    folderName.Contains("FPS", StringComparison.OrdinalIgnoreCase) ||
                                    folderName.Contains(LightweightPluginService.LitePluginFolderName,
                                        StringComparison.OrdinalIgnoreCase);

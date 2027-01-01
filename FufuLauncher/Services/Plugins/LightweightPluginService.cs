@@ -18,8 +18,8 @@ namespace FufuLauncher.Services
         public const string LitePluginFolderName = "YuanShen-UnlockerLite";
         public const string LitePluginDllName = "YuanShen-UnlockerLite.dll";
         public const string LitePluginConfigName = "Config.ini";
-        public const string MainPluginFolderName = "FuFuPlugin";
-        public const string MainPluginDllName = "FufuLauncher.UnlockerIsland.dll";
+        public const string MainPluginFolderName = "NanaPlugin";
+        public const string MainPluginDllName = "NanaLauncher.UnlockerIsland.dll";
 
         private static string ReleaseApiUrl => ApiEndpoints.UnlockerLiteReleaseApiUrl;
 

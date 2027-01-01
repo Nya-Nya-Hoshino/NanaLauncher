@@ -8,7 +8,8 @@
   ],
   "pluginSubmodules": [],
   "bundledPluginFiles": [
-    "Plugins/FuFuPlugin/config.ini"
+    "Plugins/NanaPlugin/config.ini",
+    "Plugins/NanaPlugin/NanaLauncher.UnlockerIsland.dll"
   ],
   "nativeBuildVerified": false,
   "gameVerified": false

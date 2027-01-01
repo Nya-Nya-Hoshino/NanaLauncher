@@ -207,7 +207,7 @@ public sealed partial class PluginSettingsPage
         var fileName = proxyUrl.Split('/').Last();
         if (fileName.Contains("?")) fileName = fileName.Split('?')[0];
         if (string.IsNullOrEmpty(fileName) || !fileName.EndsWith(".zip", StringComparison.OrdinalIgnoreCase))
-            fileName = "FuFuPlugin.zip";
+            fileName = "NanaPlugin.zip";
 
         var rawGithubUrl = proxyUrl.Replace(ApiEndpoints.GhProxyBase + "/", "");
         if (rawGithubUrl.Contains(ApiEndpoints.GithubHost) && rawGithubUrl.Contains("/blob/") &&
@@ -304,7 +304,7 @@ public sealed partial class PluginSettingsPage
 
             await Task.Run(() => ZipFile.ExtractToDirectory(tempPath, extractPath));
 
-            var targetFolderName = "FuFuPlugin";
+            var targetFolderName = "NanaPlugin";
             var finalDestDir = Path.Combine(pluginsDir, targetFolderName);
 
             var subDirs = Directory.GetDirectories(extractPath);

@@ -1001,7 +1001,7 @@ Jika tetap melanjutkan, peringatan ini akan diabaikan dan Hash preset akan diper
     <value>Target Konfigurasi:</value>
   </data>
   <data name="PluginFuFuMain" xml:space="preserve">
-    <value>FuFuPlugin (Plugin Utama)</value>
+    <value>NanaPlugin (Plugin Utama)</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">
     <value>FPS (Plugin Frame Rate)</value>
@@ -6162,7 +6162,7 @@ Klik tombol di bawah untuk membuka browser dan mengunduh secara manual.</value>
     <value>Hanya plugin utama</value>
   </data>
   <data name="PluginConflictMainOnlyCaption" xml:space="preserve">
-    <value>Hanya memeriksa FufuLauncher.UnlockerIsland.dll; matikan untuk memeriksa semua DLL plugin</value>
+    <value>Hanya memeriksa NanaLauncher.UnlockerIsland.dll; matikan untuk memeriksa semua DLL plugin</value>
   </data>
   <data name="PluginDllConflict_DeleteBtn" xml:space="preserve">
     <value>Hapus</value>
@@ -7991,8 +7991,8 @@ Detail: {0}</value>
   <data name="PluginStore_LuaSecurityFailed_Format" xml:space="preserve">
     <value>Pemeriksaan keamanan Lua gagal: {0}.</value>
   </data>
-  <data name="PluginSettings_FuFuPluginNotInstalled" xml:space="preserve">
-    <value>FuFuPlugin belum terpasang</value>
+  <data name="PluginSettings_NanaPluginNotInstalled" xml:space="preserve">
+    <value>NanaPlugin belum terpasang</value>
   </data>
   <data name="Gacha_Bucket_NearSoft" xml:space="preserve">
     <value>Mendekati Soft Pity</value>

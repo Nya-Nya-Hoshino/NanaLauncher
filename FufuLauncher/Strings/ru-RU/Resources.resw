@@ -1001,7 +1001,7 @@
     <value>Цель конфигурации:</value>
   </data>
   <data name="PluginFuFuMain" xml:space="preserve">
-    <value>FuFuPlugin (Основной)</value>
+    <value>NanaPlugin (Основной)</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">
     <value>FPS (Плагин частоты кадров)</value>
@@ -6166,7 +6166,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Только основной плагин</value>
   </data>
   <data name="PluginConflictMainOnlyCaption" xml:space="preserve">
-    <value>Проверяется только FufuLauncher.UnlockerIsland.dll; отключите, чтобы проверять все DLL плагинов</value>
+    <value>Проверяется только NanaLauncher.UnlockerIsland.dll; отключите, чтобы проверять все DLL плагинов</value>
   </data>
   <data name="PluginDllConflict_DeleteBtn" xml:space="preserve">
     <value>Удалить</value>
@@ -6805,7 +6805,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>Путь к базе данных: {0}. Убедитесь, что каталог доступен для записи, а диск доступен.</value>
   </data>
   <data name="Launcher_DllNotFound" xml:space="preserve">
-    <value>Файл Launcher.dll отсутствует, внедрение (инжекция) недоступно. Убедитесь, что файл скомпилирован из FufuLauncher.UnlockerIsland, или переустановите лаунчер.</value>
+    <value>Файл Launcher.dll отсутствует, внедрение (инжекция) недоступно. Убедитесь, что файл скомпилирован из NanaLauncher.UnlockerIsland, или переустановите лаунчер.</value>
   </data>
   <data name="AdvancedServerSwitch_TargetServer" xml:space="preserve">
     <value>Целевой сервер</value>
@@ -7993,8 +7993,8 @@ UIGF v4.x/3.0/2.x</value>
   <data name="PluginStore_LuaSecurityFailed_Format" xml:space="preserve">
     <value>Проверка безопасности Lua не пройдена: {0}.</value>
   </data>
-  <data name="PluginSettings_FuFuPluginNotInstalled" xml:space="preserve">
-    <value>FuFuPlugin не установлен</value>
+  <data name="PluginSettings_NanaPluginNotInstalled" xml:space="preserve">
+    <value>NanaPlugin не установлен</value>
   </data>
   <data name="Gacha_Bucket_NearSoft" xml:space="preserve">
     <value>Около софт-гаранта</value>

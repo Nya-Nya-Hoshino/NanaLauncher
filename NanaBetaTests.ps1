@@ -39,12 +39,12 @@ function Assert-Throws($Block, $Note) {
     Assert-Case $errorSeen $Note
 }
 $hookManifest = Get-Content -Raw (Join-Path $folder 'Assets/Plugins/hooks-7.3.0.json') | ConvertFrom-Json
-$bundledPlugin = Join-Path $folder 'Plugins/FuFuPlugin/FufuLauncher.UnlockerIsland.dll'
-$bundledConfig = Join-Path $folder 'Plugins/FuFuPlugin/config.ini'
+$bundledPlugin = Join-Path $folder 'Plugins/NanaPlugin/NanaLauncher.UnlockerIsland.dll'
+$bundledConfig = Join-Path $folder 'Plugins/NanaPlugin/config.ini'
 Assert-Case ([IO.File]::Exists($bundledPlugin) -and
     ((Get-FileHash -Algorithm SHA256 -LiteralPath $bundledPlugin).Hash -eq $hookManifest.sources.mainPlugin.sha256.ToUpperInvariant())) 'bundled 7.3 main plugin matches manifest'
 $bundledText = Get-Content -Raw -LiteralPath $bundledConfig
-Assert-Case ($bundledText -match '(?m)^\s*File\s*=\s*FufuLauncher\.UnlockerIsland\.dll\s*$' -and
+Assert-Case ($bundledText -match '(?m)^\s*File\s*=\s*NanaLauncher\.UnlockerIsland\.dll\s*$' -and
     $bundledText -match '(?m)^\s*GameVersion\s*=\s*7\.3\.\*\s*$') 'bundled main plugin has injection metadata'
 $handler = [TestSource]::new()
 $ctor = $store.GetConstructors([Reflection.BindingFlags]'Instance,NonPublic') | Where-Object {$_.GetParameters().Length -eq 1 -and $_.GetParameters()[0].ParameterType -eq [System.Net.Http.HttpMessageHandler]}
@@ -63,7 +63,7 @@ Assert-Case ($release::ValidRepository('Beta-Team/NanaLauncher')) 'public reposi
 $repo.SetValue($null,'Beta-Team/NanaLauncher')
 $url='https://github.com/Beta-Team/NanaLauncher/releases/latest/download/'
 Assert-Case ($endpoints::UpdateJsonUrl -ceq ($url+'Update.json')) 'update manifest'
-Assert-Case ($endpoints::PluginProxyUrl -ceq ($url+'FuFuPlugin.zip')) 'main plugin asset'
+Assert-Case ($endpoints::PluginProxyUrl -ceq ($url+'NanaPlugin.zip')) 'main plugin asset'
 $sha=[Convert]::ToHexString([Security.Cryptography.SHA256]::HashData($handler.Payload))
 $item=@{id='demo';name='Smoke';category='test';developer='Beta';version='1.0';download_url=($url+'demo.zip');file_hash=$sha}
 $handler.Catalog=@{plugins=@($item)} | ConvertTo-Json -Depth 7

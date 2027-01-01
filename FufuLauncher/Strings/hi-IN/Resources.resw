@@ -919,7 +919,7 @@
     <value>कॉन्फ़िगरेशन लक्ष्य:</value>
   </data>
   <data name="PluginFuFuMain" xml:space="preserve">
-    <value>FuFuPlugin (मुख्य प्लगइन)</value>
+    <value>NanaPlugin (मुख्य प्लगइन)</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">
     <value>FPS (फ़्रेम दर प्लगइन)</value>
@@ -6656,7 +6656,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>केवल मुख्य प्लगइन</value>
   </data>
   <data name="PluginConflictMainOnlyCaption" xml:space="preserve">
-    <value>केवल FufuLauncher.UnlockerIsland.dll की जाँच करता है; बंद करने पर सभी प्लगइन DLL की जाँच होती है</value>
+    <value>केवल NanaLauncher.UnlockerIsland.dll की जाँच करता है; बंद करने पर सभी प्लगइन DLL की जाँच होती है</value>
   </data>
   <data name="PluginDllConflict_DeleteBtn" xml:space="preserve">
     <value>हटाएँ</value>
@@ -7984,8 +7984,8 @@ Bilibili समर्थित; Miyoushe लॉगिन आवश्यक न�
   <data name="PluginStore_LuaSecurityFailed_Format" xml:space="preserve">
     <value>Lua सुरक्षा जांच विफल: {0}।</value>
   </data>
-  <data name="PluginSettings_FuFuPluginNotInstalled" xml:space="preserve">
-    <value>FuFuPlugin स्थापित नहीं है</value>
+  <data name="PluginSettings_NanaPluginNotInstalled" xml:space="preserve">
+    <value>NanaPlugin स्थापित नहीं है</value>
   </data>
   <data name="Gacha_Bucket_NearSoft" xml:space="preserve">
     <value>सॉफ्ट पिटी के निकट</value>

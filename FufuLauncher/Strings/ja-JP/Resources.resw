@@ -1001,7 +1001,7 @@ Pull Requestを送信することは、コード開発能力を持つユーザ�
     <value>設定対象:</value>
   </data>
   <data name="PluginFuFuMain" xml:space="preserve">
-    <value>FuFuPlugin（メイン）</value>
+    <value>NanaPlugin（メイン）</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">
     <value>FPS（フレームレート）</value>
@@ -6162,7 +6162,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>メインプラグインのみ</value>
   </data>
   <data name="PluginConflictMainOnlyCaption" xml:space="preserve">
-    <value>FufuLauncher.UnlockerIsland.dll のみを確認します。オフにするとすべてのプラグイン DLL を確認します</value>
+    <value>NanaLauncher.UnlockerIsland.dll のみを確認します。オフにするとすべてのプラグイン DLL を確認します</value>
   </data>
   <data name="PluginDllConflict_DeleteBtn" xml:space="preserve">
     <value>削除</value>
@@ -7995,8 +7995,8 @@ Bilibili サーバー対応・Miyoushe ログイン不要</value>
   <data name="PluginStore_LuaSecurityFailed_Format" xml:space="preserve">
     <value>Lua セキュリティチェックに不合格でした: {0}。</value>
   </data>
-  <data name="PluginSettings_FuFuPluginNotInstalled" xml:space="preserve">
-    <value>FuFuPlugin がインストールされていません</value>
+  <data name="PluginSettings_NanaPluginNotInstalled" xml:space="preserve">
+    <value>NanaPlugin がインストールされていません</value>
   </data>
   <data name="Gacha_Bucket_NearSoft" xml:space="preserve">
     <value>仮天井手前</value>

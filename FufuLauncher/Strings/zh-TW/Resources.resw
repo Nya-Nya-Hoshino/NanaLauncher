@@ -1001,7 +1001,7 @@
     <value>設定目標:</value>
   </data>
   <data name="PluginFuFuMain" xml:space="preserve">
-    <value>FuFuPlugin (主插件)</value>
+    <value>NanaPlugin (主插件)</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">
     <value>FPS (幀率插件)</value>
@@ -6162,7 +6162,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>僅偵測主外掛</value>
   </data>
   <data name="PluginConflictMainOnlyCaption" xml:space="preserve">
-    <value>只檢查 FufuLauncher.UnlockerIsland.dll。關閉後檢查所有外掛 DLL</value>
+    <value>只檢查 NanaLauncher.UnlockerIsland.dll。關閉後檢查所有外掛 DLL</value>
   </data>
   <data name="PluginDllConflict_DeleteBtn" xml:space="preserve">
     <value>刪除</value>
@@ -7991,8 +7991,8 @@ UIGF v4.x/3.0/2.x</value>
   <data name="PluginStore_LuaSecurityFailed_Format" xml:space="preserve">
     <value>Lua 安全檢查未通過: {0}。</value>
   </data>
-  <data name="PluginSettings_FuFuPluginNotInstalled" xml:space="preserve">
-    <value>未安裝 FuFuPlugin</value>
+  <data name="PluginSettings_NanaPluginNotInstalled" xml:space="preserve">
+    <value>未安裝 NanaPlugin</value>
   </data>
   <data name="Gacha_Bucket_NearSoft" xml:space="preserve">
     <value>接近軟保底</value>

@@ -44,7 +44,7 @@ public static class AppPaths
     public static string PluginConfigBaselineDir => Path.Combine(DataDir, "PluginConfigBaseline");
 
     public static string MainPluginConfigBaselineFile =>
-        Path.Combine(PluginConfigBaselineDir, "FuFuPlugin.config.bin");
+        Path.Combine(PluginConfigBaselineDir, "NanaPlugin.config.bin");
 
     static AppPaths()
     {

@@ -79,7 +79,7 @@ public sealed class PluginPresetInjectionTests : IDisposable
         var mainDir = Path.Combine(pluginsDir, PluginInjectionResolver.MainPluginFolderName);
         CreateFile(Path.Combine(fpsDir, "config.ini"), "[General]\nFile = FPS.dll\n");
         var mainIni = CreateFile(Path.Combine(mainDir, "config.ini"),
-            "[General]\nFile = FufuLauncher.UnlockerIsland.dll\n[TouchScreen]\nValue = 0\n");
+            "[General]\nFile = NanaLauncher.UnlockerIsland.dll\n[TouchScreen]\nValue = 0\n");
 
         var presetsRoot = Path.Combine(_tempRoot, "Data", "PluginPresets");
         var presetId = "0f1a77e0-8e52-409b-8fc6-71161b4305b0";

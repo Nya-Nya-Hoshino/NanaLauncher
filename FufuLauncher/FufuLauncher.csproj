@@ -134,7 +134,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <Content Include="Plugins\**\*" Exclude="Plugins\FuFuPlugin\config.ini">
+        <Content Include="Plugins\**\*" Exclude="Plugins\NanaPlugin\config.ini">
             <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
             <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
         </Content>
@@ -210,7 +210,7 @@
 
     <Target Name="GenerateVersionedContent" BeforeTargets="AssignTargetPaths">
         <ItemGroup>
-            <_VersionedFile Include="Update.json;Plugins\FuFuPlugin\config.ini" />
+            <_VersionedFile Include="Update.json;Plugins\NanaPlugin\config.ini" />
         </ItemGroup>
         <WriteLinesToFile File="$(IntermediateOutputPath)Versioned\%(_VersionedFile.Identity)"
                           Lines="$([System.IO.File]::ReadAllText('%(_VersionedFile.FullPath)').Replace('@LauncherVersion@', '$(Version)').TrimEnd())"

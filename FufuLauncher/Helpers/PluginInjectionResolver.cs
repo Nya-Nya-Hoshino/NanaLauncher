@@ -17,8 +17,8 @@ public readonly record struct PresetApplyResult(
 
 public static class PluginInjectionResolver
 {
-    public const string MainPluginFolderName = "FuFuPlugin";
-    public const string MainPluginDllName = "FufuLauncher.UnlockerIsland.dll";
+    public const string MainPluginFolderName = "NanaPlugin";
+    public const string MainPluginDllName = "NanaLauncher.UnlockerIsland.dll";
     public const string LitePluginFolderName = "YuanShen-UnlockerLite";
     public const string LitePluginDllName = "YuanShen-UnlockerLite.dll";
     public const string LitePluginConfigName = "Config.ini";

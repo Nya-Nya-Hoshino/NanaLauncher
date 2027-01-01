@@ -1,6 +1,6 @@
 # 纳纳启动器 Beta 5
 
-Beta 5 发行包已内置 7.3 主插件 `FufuLauncher.UnlockerIsland.dll` 及其配置。其它插件（例如 FPS 悬浮窗）、预设和可选的 `Launcher.dll` 仍可通过插件管理顶部的「从 Fufu 迁移」从本机 FufuLauncher 导入。缺省位置是 `E:\Game\Fufu\FufuLauncher`，也可在对话框中指定。迁移只覆盖同名插件，替换前先备份；不会读取 Fufu 的账号、Cookie 或登录配置。
+Beta 5 发行包已内置 7.3 主插件 `NanaLauncher.UnlockerIsland.dll` 及其配置。其它插件（例如 FPS 悬浮窗）、预设和可选的 `Launcher.dll` 仍可通过插件管理顶部的「从 Fufu 迁移」从本机 FufuLauncher 导入。缺省位置是 `E:\Game\Fufu\FufuLauncher`，也可在对话框中指定。迁移只覆盖同名插件，替换前先备份；不会读取 Fufu 的账号、Cookie 或登录配置。
 
 Windows x64 · 0.1.0.5 · 基于 FufuLauncher 的社区分支
 
@@ -9,7 +9,7 @@ Windows x64 · 0.1.0.5 · 基于 FufuLauncher 的社区分支
 1. 将整个压缩包解压到独立、可写的文件夹。启动 NanaLauncher.exe。请保留同目录下的 DLL、Assets、Strings、Plugins 等文件。
 2. 新配置位于 %LOCALAPPDATA%\NanaLauncher。首次打开后按向导选择独立数据目录，保留现有芙芙的数据和安装目录。
 3. 在设置中手动选取原神游戏路径。先测试普通启动、游戏公告、米游社账号和插件商城。账号操作和签到会直连对应服务，登录验证请在客户端内完成。
-4. Beta 5 已内置 7.3 主插件，`Plugins\FuFuPlugin\config.ini` 带有 `File` 与 `GameVersion = 7.3.*`。其它插件（例如 FPS）可从本机 FufuLauncher 迁移；迁移器也会为它们补上版本元数据。
+4. Beta 5 已内置 7.3 主插件，`Plugins\NanaPlugin\config.ini` 带有 `File` 与 `GameVersion = 7.3.*`。其它插件（例如 FPS）可从本机 FufuLauncher 迁移；迁移器也会为它们补上版本元数据。
 5. 到「设置中心 → 游戏设置」手动选取原神目录。启动前可检查插件卡片上的适用版本提示。游戏更新到新的大版本后，主插件会因 `GameVersion` 规则被禁用，等待维护者验证新的钩子构建。
 
 ## 迁移与注入

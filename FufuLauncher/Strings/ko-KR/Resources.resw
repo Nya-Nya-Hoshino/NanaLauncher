@@ -1001,7 +1001,7 @@ Pull Request 제출은 코딩 능력이 있는 사용자가 개발 진행을 돕
     <value>설정 대상:</value>
   </data>
   <data name="PluginFuFuMain" xml:space="preserve">
-    <value>FuFuPlugin (메인 플러그인)</value>
+    <value>NanaPlugin (메인 플러그인)</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">
     <value>FPS (프레임 레이트 플러그인)</value>
@@ -6162,7 +6162,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>메인 플러그인만</value>
   </data>
   <data name="PluginConflictMainOnlyCaption" xml:space="preserve">
-    <value>FufuLauncher.UnlockerIsland.dll만 확인합니다. 끄면 모든 플러그인 DLL을 확인합니다</value>
+    <value>NanaLauncher.UnlockerIsland.dll만 확인합니다. 끄면 모든 플러그인 DLL을 확인합니다</value>
   </data>
   <data name="PluginDllConflict_DeleteBtn" xml:space="preserve">
     <value>삭제</value>
@@ -7993,8 +7993,8 @@ Bilibili 서버 지원, Miyoushe 로그인 불필요</value>
   <data name="PluginStore_LuaSecurityFailed_Format" xml:space="preserve">
     <value>Lua 보안 검사를 통과하지 못했습니다: {0}.</value>
   </data>
-  <data name="PluginSettings_FuFuPluginNotInstalled" xml:space="preserve">
-    <value>FuFuPlugin이 설치되지 않았습니다</value>
+  <data name="PluginSettings_NanaPluginNotInstalled" xml:space="preserve">
+    <value>NanaPlugin이 설치되지 않았습니다</value>
   </data>
   <data name="Gacha_Bucket_NearSoft" xml:space="preserve">
     <value>소프트 천장 근접</value>

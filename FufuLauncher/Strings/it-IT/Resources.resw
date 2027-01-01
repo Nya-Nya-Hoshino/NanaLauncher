@@ -3353,7 +3353,7 @@ Se puoi aiutare, usa il pulsante qui sotto per visitare il repository di codice 
     <value>Configurazione Plugin</value>
   </data>
   <data name="PluginFuFuMain" xml:space="preserve">
-    <value>FuFuPlugin (Plugin Principale)</value>
+    <value>NanaPlugin (Plugin Principale)</value>
   </data>
   <data name="PluginAvatar" xml:space="preserve">
     <value>Avatar (Plugin Avatar QianXing)</value>
@@ -6168,7 +6168,7 @@ Fai clic sul pulsante qui sotto per aprire il browser e scaricare manualmente.</
     <value>Solo plugin principale</value>
   </data>
   <data name="PluginConflictMainOnlyCaption" xml:space="preserve">
-    <value>Controlla solo FufuLauncher.UnlockerIsland.dll; disattiva per controllare tutte le DLL dei plugin</value>
+    <value>Controlla solo NanaLauncher.UnlockerIsland.dll; disattiva per controllare tutte le DLL dei plugin</value>
   </data>
   <data name="PluginDllConflict_DeleteBtn" xml:space="preserve">
     <value>Elimina</value>
@@ -7999,8 +7999,8 @@ Dettagli: {0}</value>
   <data name="PluginStore_LuaSecurityFailed_Format" xml:space="preserve">
     <value>Controllo di sicurezza Lua non riuscito: {0}.</value>
   </data>
-  <data name="PluginSettings_FuFuPluginNotInstalled" xml:space="preserve">
-    <value>FuFuPlugin non è installato</value>
+  <data name="PluginSettings_NanaPluginNotInstalled" xml:space="preserve">
+    <value>NanaPlugin non è installato</value>
   </data>
   <data name="Gacha_Bucket_NearSoft" xml:space="preserve">
     <value>Vicino alla soft pity</value>

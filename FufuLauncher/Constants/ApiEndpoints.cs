@@ -62,9 +62,9 @@ namespace FufuLauncher.Constants
         public const string MihoyoBbsIsSignUrl = MihoyoBbsWebApi + "/event/luna/info";
         public const string MihoyoBbsSignUrl = MihoyoBbsWebApi + "/event/luna/sign";
 
-        public static string PluginProxyUrl => NanaRelease.Assets + "FuFuPlugin.zip";
+        public static string PluginProxyUrl => NanaRelease.Assets + "NanaPlugin.zip";
 
-        public static string PluginRawUrl => NanaRelease.Assets + "FuFuPlugin.zip";
+        public static string PluginRawUrl => NanaRelease.Assets + "NanaPlugin.zip";
 
         public static string AnnouncementUrl => NanaRelease.Assets + "announcement.json";
         public static string AnnouncementFallbackUrl => NanaRelease.Assets + "announcement.json";

@@ -43,7 +43,7 @@ public partial class PluginSettingsViewModel
             {
                 PluginName = IsLightweightMode
                     ? "LightweightMode_LiteNotInstalled".GetLocalized()
-                    : "PluginSettings_FuFuPluginNotInstalled".GetLocalized();
+                    : "PluginSettings_NanaPluginNotInstalled".GetLocalized();
             }
             else
             {

@@ -30,7 +30,7 @@ Beta 采用纳西妲主题。首次启动显示内置须弥森林壁纸。切换
 
 - 已构建 Windows x64 主程序并通过迁移/注入计划测试。受管注入器已用本地 x64 测试进程加载 FPS 插件；完整游戏内钩子表现需要在真实 7.3 客户端上验证。
 - 程序从 GitHub 获取版本清单和公开插件目录。新版通过浏览器下载，原站云同步和开发者申请服务已停用。商城条目可声明 `game_versions`，安装前会拦截明显不兼容的构建。
-- 发布包已带 7.3 主插件 `FufuLauncher.UnlockerIsland.dll` 与对应配置；FPS 等其它插件仍可从用户自己的 FufuLauncher 安装迁移。当前公开插件目录为空。独立组件核对记录见 [BetaSource.json](BetaSource.json)。
+- 发布包已带 7.3 主插件 `NanaLauncher.UnlockerIsland.dll` 与对应配置；FPS 等其它插件仍可从用户自己的 FufuLauncher 安装迁移。当前公开插件目录为空。独立组件核对记录见 [BetaSource.json](BetaSource.json)。
 - 7.3 主插件的钩子证据、游戏/注入器 SHA-256 和维护流程见 `Assets/Plugins/hooks-7.3.0.json` 与 [开发说明](NANA-DEVELOPMENT.md)。
 
 ## 开发

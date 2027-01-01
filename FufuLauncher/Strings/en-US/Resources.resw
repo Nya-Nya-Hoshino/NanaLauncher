@@ -1024,7 +1024,7 @@
     <value>Configuration Target:</value>
   </data>
   <data name="PluginFuFuMain" xml:space="preserve">
-    <value>FuFuPlugin (Main Plugin)</value>
+    <value>NanaPlugin (Main Plugin)</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">
     <value>FPS (Frame Rate Plugin)</value>
@@ -7273,7 +7273,7 @@ See Settings -&gt; Security -&gt; Code signing trust for details.</value>
     <value>Main plugin only</value>
   </data>
   <data name="PluginConflictMainOnlyCaption" xml:space="preserve">
-    <value>Only checks FufuLauncher.UnlockerIsland.dll; turn off to check every plugin DLL</value>
+    <value>Only checks NanaLauncher.UnlockerIsland.dll; turn off to check every plugin DLL</value>
   </data>
   <data name="ModTrust_ModeTitle" xml:space="preserve">
     <value>Action for invalid signatures</value>
@@ -8157,8 +8157,8 @@ Details: {0}</value>
   <data name="PluginStore_LuaSecurityFailed_Format" xml:space="preserve">
     <value>Lua security check failed: {0}.</value>
   </data>
-  <data name="PluginSettings_FuFuPluginNotInstalled" xml:space="preserve">
-    <value>FuFuPlugin is not installed</value>
+  <data name="PluginSettings_NanaPluginNotInstalled" xml:space="preserve">
+    <value>NanaPlugin is not installed</value>
   </data>
   <data name="Gacha_Bucket_NearSoft" xml:space="preserve">
     <value>Near Soft Pity</value>

@@ -1021,7 +1021,7 @@
     <value>配置目标:</value>
   </data>
   <data name="PluginFuFuMain" xml:space="preserve">
-    <value>FuFuPlugin (主插件)</value>
+    <value>NanaPlugin (主插件)</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">
     <value>FPS (帧率插件)</value>
@@ -7273,7 +7273,7 @@ UIGF v4.x/3.0/2.x</value>
     <value>仅检测主插件</value>
   </data>
   <data name="PluginConflictMainOnlyCaption" xml:space="preserve">
-    <value>只检查FufuLauncher.UnlockerIsland.dll。关闭后检查所有插件 DLL</value>
+    <value>只检查NanaLauncher.UnlockerIsland.dll。关闭后检查所有插件 DLL</value>
   </data>
   <data name="ModTrust_ModeTitle" xml:space="preserve">
     <value>签名无效时的处理</value>
@@ -8157,8 +8157,8 @@ UIGF v4.x/3.0/2.x</value>
   <data name="PluginStore_LuaSecurityFailed_Format" xml:space="preserve">
     <value>Lua 安全检查未通过: {0}。</value>
   </data>
-  <data name="PluginSettings_FuFuPluginNotInstalled" xml:space="preserve">
-    <value>未安装 FuFuPlugin</value>
+  <data name="PluginSettings_NanaPluginNotInstalled" xml:space="preserve">
+    <value>未安装 NanaPlugin</value>
   </data>
   <data name="Gacha_Bucket_NearSoft" xml:space="preserve">
     <value>接近软保底</value>

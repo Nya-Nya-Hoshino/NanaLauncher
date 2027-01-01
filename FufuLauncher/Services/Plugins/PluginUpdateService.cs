@@ -80,9 +80,9 @@ namespace FufuLauncher.Services
         private async Task<bool> InstallOrUpdateMainPluginCoreAsync(StringBuilder? logBuilder,
             CancellationToken cancellationToken)
         {
-            string tempPath = Path.Combine(Path.GetTempPath(), $"FuFuPlugin_Install_{Guid.NewGuid():N}.zip");
-            string extractPath = Path.Combine(Path.GetTempPath(), $"FuFuPlugin_Install_Extract_{Guid.NewGuid():N}");
-            string backupConfigPath = Path.Combine(Path.GetTempPath(), $"FuFuPlugin_Config_{Guid.NewGuid():N}.ini");
+            string tempPath = Path.Combine(Path.GetTempPath(), $"NanaPlugin_Install_{Guid.NewGuid():N}.zip");
+            string extractPath = Path.Combine(Path.GetTempPath(), $"NanaPlugin_Install_Extract_{Guid.NewGuid():N}");
+            string backupConfigPath = Path.Combine(Path.GetTempPath(), $"NanaPlugin_Config_{Guid.NewGuid():N}.ini");
 
             try
             {

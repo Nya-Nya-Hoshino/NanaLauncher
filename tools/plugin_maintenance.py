@@ -126,7 +126,8 @@ def scan_guard(data: bytes, markers: list[str]) -> dict[str, bool]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--game", default=r"E:\Game\miHoYo Launcher\games\Genshin Impact Game")
-    parser.add_argument("--plugin", default=r"E:\Game\Fufu\FufuLauncher\Plugins\FuFuPlugin")
+    parser.add_argument("--plugin", default=str(Path(__file__).resolve().parent.parent /
+                                                "FufuLauncher" / "Plugins" / "NanaPlugin"))
     parser.add_argument("--manifest", required=True)
     parser.add_argument("--out", required=True)
     parser.add_argument("--upx")
@@ -153,7 +154,7 @@ def main() -> int:
     plugin_general = plugin_config.get("General", {})
 
     main_source = manifest.get("sources", {}).get("mainPlugin", {})
-    plugin_dll_name = main_source.get("dll") or plugin_general.get("File") or "FufuLauncher.UnlockerIsland.dll"
+    plugin_dll_name = main_source.get("dll") or plugin_general.get("File") or "NanaLauncher.UnlockerIsland.dll"
     plugin_dll = plugin_dir / plugin_dll_name
     if not plugin_dll.exists():
         issue("error", "plugin-missing", f"plugin DLL not found: {plugin_dll}")

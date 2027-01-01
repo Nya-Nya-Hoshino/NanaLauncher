@@ -1001,7 +1001,7 @@ Si vous continuez, cet avertissement sera ignoré et le Hash de ce préréglage 
     <value>Cible de configuration :</value>
   </data>
   <data name="PluginFuFuMain" xml:space="preserve">
-    <value>FuFuPlugin (plugin principal)</value>
+    <value>NanaPlugin (plugin principal)</value>
   </data>
   <data name="PluginFPS" xml:space="preserve">
     <value>FPS (plugin de fréquence d'images)</value>
@@ -6161,7 +6161,7 @@ Cliquez sur le bouton ci-dessous pour ouvrir votre navigateur et télécharger m
     <value>Plugin principal uniquement</value>
   </data>
   <data name="PluginConflictMainOnlyCaption" xml:space="preserve">
-    <value>Ne vérifie que FufuLauncher.UnlockerIsland.dll ; désactivez pour vérifier toutes les DLL de plugin</value>
+    <value>Ne vérifie que NanaLauncher.UnlockerIsland.dll ; désactivez pour vérifier toutes les DLL de plugin</value>
   </data>
   <data name="PluginDllConflict_DeleteBtn" xml:space="preserve">
     <value>Supprimer</value>
@@ -7992,8 +7992,8 @@ Détails : {0}</value>
   <data name="PluginStore_LuaSecurityFailed_Format" xml:space="preserve">
     <value>Le contrôle de sécurité Lua a échoué : {0}.</value>
   </data>
-  <data name="PluginSettings_FuFuPluginNotInstalled" xml:space="preserve">
-    <value>FuFuPlugin n'est pas installé</value>
+  <data name="PluginSettings_NanaPluginNotInstalled" xml:space="preserve">
+    <value>NanaPlugin n'est pas installé</value>
   </data>
   <data name="Gacha_Bucket_NearSoft" xml:space="preserve">
     <value>Proche de la soft pity</value>

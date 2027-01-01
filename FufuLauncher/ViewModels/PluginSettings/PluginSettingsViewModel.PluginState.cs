@@ -402,8 +402,8 @@ public partial class PluginSettingsViewModel
             _iniPath = Path.Combine(_pluginDir, "config.ini");
             if (SelectedPluginIndex == 0)
             {
-                string mainEnabledPath = Path.Combine(_pluginDir, "FufuLauncher.UnlockerIsland.dll");
-                string mainDisabledPath = Path.Combine(_pluginDir, "FufuLauncher.UnlockerIsland.disabled");
+                string mainEnabledPath = Path.Combine(_pluginDir, "NanaLauncher.UnlockerIsland.dll");
+                string mainDisabledPath = Path.Combine(_pluginDir, "NanaLauncher.UnlockerIsland.disabled");
                 _dllPath = File.Exists(mainDisabledPath) ? mainDisabledPath : mainEnabledPath;
             }
             else

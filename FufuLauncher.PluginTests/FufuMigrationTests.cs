@@ -98,6 +98,44 @@ public sealed class FufuMigrationTests : IDisposable
     }
 
     [Fact]
+    public void Legacy_fufu_main_plugin_is_migrated_to_nana_names()
+    {
+        var sourceRoot = Path.Combine(_fixture, "fufu-legacy");
+        var sourcePlugin = Path.Combine(sourceRoot, "Plugins", "FuFuPlugin");
+        Directory.CreateDirectory(sourcePlugin);
+        Directory.CreateDirectory(Path.Combine(sourceRoot, "Plugins", "Presets", "FuFuPlugin"));
+        File.WriteAllText(Path.Combine(sourcePlugin, "config.ini"),
+            "[General]\nName = FufuLauncher-Plugin\nFile = FufuLauncher.UnlockerIsland.dll\nGameVersion = 7.3.*\n",
+            new UTF8Encoding(false));
+        File.WriteAllBytes(Path.Combine(sourcePlugin, "FufuLauncher.UnlockerIsland.dll"),
+            CreatePe(isDll: true));
+        File.WriteAllText(Path.Combine(sourceRoot, "Plugins", "Presets", "FuFuPlugin", "sample.json"),
+            "{\"Id\":\"sample\",\"ConfigData\":{}}");
+
+        var target = Path.Combine(_fixture, "target-legacy");
+        var presets = Path.Combine(target, "Data", "PluginPresets");
+        Directory.CreateDirectory(target);
+        var inspection = FufuMigrationService.InspectCore(sourceRoot, target, presets, "7.3.0");
+        var item = Assert.Single(inspection.Items);
+        Assert.Equal("NanaPlugin", item.FolderName);
+        Assert.Equal("NanaLauncher-Plugin", item.DisplayName);
+        Assert.Equal("NanaLauncher.UnlockerIsland.dll", item.DllFileName);
+
+        var result = FufuMigrationService.MigrateCore(inspection, Path.Combine(_fixture, "state-legacy"),
+            includeLoader: false, includePresets: true);
+        Assert.True(result.Success, string.Join(Environment.NewLine, result.Errors));
+        var targetPlugin = Path.Combine(target, "Plugins", "NanaPlugin");
+        Assert.True(File.Exists(Path.Combine(targetPlugin, "NanaLauncher.UnlockerIsland.dll")));
+        Assert.False(File.Exists(Path.Combine(targetPlugin, "FufuLauncher.UnlockerIsland.dll")));
+        Assert.False(Directory.Exists(Path.Combine(target, "Plugins", "FuFuPlugin")));
+        var config = File.ReadAllText(Path.Combine(targetPlugin, "config.ini"));
+        Assert.Contains("Name = NanaLauncher-Plugin", config);
+        Assert.Contains("File = NanaLauncher.UnlockerIsland.dll", config);
+        Assert.True(File.Exists(Path.Combine(presets, "NanaPlugin", "sample.json")));
+        Assert.False(Directory.Exists(Path.Combine(presets, "FuFuPlugin")));
+    }
+
+    [Fact]
     public void Paths_and_dll_ambiguity_are_rejected()
     {
         var sourceRoot = Path.Combine(_fixture, "fufu-invalid");
@@ -147,7 +185,7 @@ public sealed class FufuMigrationTests : IDisposable
         Assert.Contains(markers, marker => marker.Contains("GenshinImpact 7.3", StringComparison.Ordinal));
         Assert.Equal(3, root.GetProperty("sources").EnumerateObject().Count());
 
-        var config = Path.Combine(repository, "FufuLauncher", "Plugins", "FuFuPlugin", "config.ini");
+        var config = Path.Combine(repository, "FufuLauncher", "Plugins", "NanaPlugin", "config.ini");
         Assert.True(File.Exists(config));
         var sections = new IniFile(config).ReadAll().Keys.Where(key => key is not "General" and not "DEV")
             .ToHashSet(StringComparer.OrdinalIgnoreCase);

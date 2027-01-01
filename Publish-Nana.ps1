@@ -23,11 +23,11 @@ try {
     & dotnet @argsList
     if($LASTEXITCODE -ne 0){throw "dotnet publish failed ($LASTEXITCODE)"}
 } finally {Pop-Location}
-foreach($file in @('NanaLauncher.exe','NanaLauncher.pri','Assets/WindowIcon.ico','Strings/zh-CN/Resources.resw','LICENSE','Update.json','Assets/Plugins/hooks-7.3.0.json','Plugins/FuFuPlugin/FufuLauncher.UnlockerIsland.dll','Plugins/FuFuPlugin/config.ini')){
+foreach($file in @('NanaLauncher.exe','NanaLauncher.pri','Assets/WindowIcon.ico','Strings/zh-CN/Resources.resw','LICENSE','Update.json','Assets/Plugins/hooks-7.3.0.json','Plugins/NanaPlugin/NanaLauncher.UnlockerIsland.dll','Plugins/NanaPlugin/config.ini')){
     if(!(Test-Path (Join-Path $dist $file) -PathType Leaf)){throw "Missing $file"}
 }
-$mainPluginConfig = Get-Content -LiteralPath (Join-Path $dist 'Plugins/FuFuPlugin/config.ini') -Raw
-if($mainPluginConfig -notmatch '(?m)^\s*File\s*=\s*FufuLauncher\.UnlockerIsland\.dll\s*$' -or
+$mainPluginConfig = Get-Content -LiteralPath (Join-Path $dist 'Plugins/NanaPlugin/config.ini') -Raw
+if($mainPluginConfig -notmatch '(?m)^\s*File\s*=\s*NanaLauncher\.UnlockerIsland\.dll\s*$' -or
    $mainPluginConfig -notmatch '(?m)^\s*GameVersion\s*=\s*7\.3\.\*\s*$'){
     throw 'Bundled main plugin config is missing File or GameVersion metadata.'
 }
@@ -36,10 +36,10 @@ Copy-Item "$PSScriptRoot/BETA.md" -Destination $dist
 Copy-Item -LiteralPath "$source/Licenses" -Destination $dist -Recurse -Force
 Copy-Item "$dist/Update.json" -Destination $assets
 Copy-Item "$PSScriptRoot/ReleaseFiles/*" -Destination $assets
-Copy-Item "$source/Plugins/FuFuPlugin/config.ini" -Destination "$assets/config.ini"
+Copy-Item "$source/Plugins/NanaPlugin/config.ini" -Destination "$assets/config.ini"
 (Get-Content "$assets/config.ini" -Raw).Replace('@LauncherVersion@', $version).TrimEnd() | Set-Content "$assets/config.ini" -Encoding utf8NoBOM
-$pluginArchive = Join-Path $assets 'FuFuPlugin.zip'
-$pluginSource = Join-Path $source 'Plugins/FuFuPlugin'
+$pluginArchive = Join-Path $assets 'NanaPlugin.zip'
+$pluginSource = Join-Path $source 'Plugins/NanaPlugin'
 if (!(Test-Path $pluginArchive)) {
     [IO.Compression.ZipFile]::CreateFromDirectory($pluginSource, $pluginArchive,
         [IO.Compression.CompressionLevel]::Optimal, $true)

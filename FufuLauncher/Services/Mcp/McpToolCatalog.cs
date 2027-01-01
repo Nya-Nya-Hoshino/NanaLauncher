@@ -24,7 +24,7 @@ internal static class McpToolCatalog
     } =
     [
         new("list_plugins", McpToolCategories.Plugins, "McpTool_ListPlugins", "McpTool_ListPluginsCaption",
-            "List every plugin installed under the launcher Plugins directory, including official launcher plugins (FuFuPlugin / YuanShen-UnlockerLite) and third-party plugins. Returns folder id, display name, enabled state, config path and version.",
+            "List every plugin installed under the launcher Plugins directory, including official launcher plugins (NanaPlugin / YuanShen-UnlockerLite) and third-party plugins. Returns folder id, display name, enabled state, config path and version.",
             EmptySchema),
 
         new("set_plugin_enabled", McpToolCategories.Plugins, "McpTool_SetPluginEnabled",

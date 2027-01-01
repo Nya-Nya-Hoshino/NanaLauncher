@@ -225,7 +225,7 @@ public partial class PluginSettingsViewModel
                     ? "PluginSettings_FpsUnlockNotInstalled".GetLocalized()
                     : request.LightweightMode
                         ? "LightweightMode_LiteNotInstalled".GetLocalized()
-                        : "PluginSettings_FuFuPluginNotInstalled".GetLocalized();
+                        : "PluginSettings_NanaPluginNotInstalled".GetLocalized();
                 PluginDescription = "PluginSettings_EnsurePluginDirConfigHint".GetLocalized();
                 return;
             }
